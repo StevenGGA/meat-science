@@ -3,7 +3,7 @@ schema_version: 1
 id: experiment-template-observations
 title: 实验观察模板
 type: guide
-status: published
+status: draft
 summary: 用于记录计划外事件、照片、设备波动和不能放入表格的观察。
 citation_ids: []
 ---

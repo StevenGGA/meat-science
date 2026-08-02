@@ -34,7 +34,9 @@ collagen_conversion_potential: low
 
 ## 适合切块
 
-适合低胶原、厚度可控的牛排、鸡胸、去骨鸡腿和薄切肉。高胶原大块可以用间接烤或烟熏长时处理，但后段通常需要另行管理蒸发。
+适合低胶原、厚度可控的[腰脊牛排](../cuts/beef-loin-sirloin-round.md)、[鸡胸和去骨鸡腿](../cuts/chicken-breast-and-thigh.md)、[猪排与里脊](../cuts/pork-loin-tenderloin.md)及薄切肉。高胶原大块可以用间接烤或烟熏长时处理，但后段通常需要另行管理蒸发。
+
+选择干热时要把两个目标拆开：[加热与蛋白质](../science/heat-and-proteins.md)决定内部梯度，[褐变](../science/browning-resting.md)决定表面风味。厚肉常用[反向煎或先煎后烤](compound-strategies.md)让两者分阶段完成。表面[盐处理](../ingredients/salt-brines-injection.md)会改变水分状态，[糖](../ingredients/sugar-browning.md)则缩短强火容错时间，因此调料必须和火力一起设计。
 
 ## 失败模式
 

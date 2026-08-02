@@ -34,7 +34,9 @@ collagen_conversion_potential: high
 
 ## 适合切块
 
-牛胸、牛肩、牛颊、厚短肋、猪肩和富结缔组织部位。鸡腿也适合，但时间应与牛肩类切块分开设计。
+[牛胸](../cuts/brisket.md)、[牛肩、牛颊与厚短肋](../cuts/chuck-and-ribs.md)、[猪肩](../cuts/pork-shoulder-and-ribs.md)和[猪头、颊、蹄](../cuts/pork-head-jowl-feet.md)等富结缔组织部位适合湿热。鸡腿也适合，但时间应与牛肩类切块分开设计。
+
+湿热减少的是表面蒸发，不是让肌纤维免于失水。[结缔组织软化](../science/connective-tissue.md)、[蛋白质收缩](../science/heat-and-proteins.md)和[水盐 pH](../science/water-salt-ph.md)仍同步发生。锅内使用[盐或盐水](../ingredients/salt-brines-injection.md)以及[酱油等发酵酱料](../ingredients/umami-fermented-sauces.md)时，收汁会改变最终浓度。需要脆面时，可按[压力/湿热后转干热](compound-strategies.md)分阶段完成。
 
 ## 失败模式
 

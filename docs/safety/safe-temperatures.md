@@ -24,9 +24,13 @@ citation_ids: [fsis-safe-temperature]
 
 在最厚、预计最冷的可食部位测量；避开骨、锅面和大的脂肪缝。颜色、汁液颜色、触感或时间都不能替代温度计。
 
+具体插针和多点记录方法见[质量、尺寸与温度测量](../protocols/measurement.md)。[牛胸](../cuts/brisket.md)、[整羊腿](../cuts/lamb-shoulder-leg-rack-shank.md)和[带骨鸡腿](../cuts/chicken-breast-and-thigh.md)的冷点位置并不相同。
+
 ## 安全与口感
 
 高胶原切块为了获得目标质构，烹饪终点可能远高于最低安全温度；这是质构选择，不表示较低官方安全温度无效。相反，某些低温慢煮流程依赖时间—温度共同杀菌，不能只把水浴温度与本表单点互换。
+
+[低温慢煮](../methods/sous-vide.md)、香肠、腌制与冷熏的额外边界见[高风险处理](high-risk-processes.md)。
 
 ## 高风险人群
 

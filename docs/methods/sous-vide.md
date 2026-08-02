@@ -34,7 +34,9 @@ collagen_conversion_potential: time-dependent
 
 ## 适合切块
 
-厚度均匀的牛排、鸡胸、鸡腿以及需要长时软化的牛肩类切块。不同切块不能套同一时间温度表。
+厚度均匀的[牛排与 round](../cuts/beef-loin-sirloin-round.md)、[鸡胸和鸡腿](../cuts/chicken-breast-and-thigh.md)、[猪里脊](../cuts/pork-loin-tenderloin.md)以及需要长时软化的牛肩类切块都可研究。不同切块不能套同一时间温度表。
+
+低温慢煮把环境温度控制得更窄，却没有取消[蛋白质的时间—温度历史](../science/heat-and-proteins.md)或[胶原的时间依赖](../science/connective-tissue.md)。袋内高湿也不保证零失水，[盐处理](../ingredients/salt-brines-injection.md)和原料 pH 仍会改变结果。出袋后要擦干并快速建立表面，完整路线见[低温慢煮后煎封](compound-strategies.md)；安全判断还必须结合[即食温度与时间](../safety/safe-temperatures.md)。
 
 ## 失败模式
 

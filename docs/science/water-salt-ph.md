@@ -37,6 +37,12 @@ citation_ids: [salt-myofibrillar-2021, salt-transport-2022, bicarbonate-2022]
 
 “盐只会抽水”错误地忽略了后续扩散与蛋白质效应。“腌料的所有风味都会像盐一样深入”也不成立；不同分子的尺寸、溶解性和反应性不同。
 
+## 从保水机制连接到厨房
+
+[鸡胸](../cuts/chicken-breast-and-thigh.md)和[猪里脊](../cuts/pork-loin-tenderloin.md)低脂、容错小，容易观察盐处理与过热之间的区别；[香肠](sausage-science.md)则把盐溶蛋白用于颗粒黏结。[干热](../methods/dry-heat.md)、[湿热](../methods/moist-heat.md)和[低温慢煮](../methods/sous-vide.md)改变表面蒸发，却都不能让蛋白收缩消失。
+
+[盐水与注射](../ingredients/salt-brines-injection.md)改变盐和水的分布；[小苏打上浆](../ingredients/alkaline-velveting.md)提高近表层 pH；[磷酸盐](../ingredients/fats-starches-phosphates.md)属于功能性更强、配方和法规边界更明确的处理。比较时必须把添加量、增重和最终成品率分别记录。
+
 ## 实践建议
 
 干腌优先按肉质量称盐。比较湿腌时记录盐水总质量和腌后增重，不要只记录“泡了一夜”。

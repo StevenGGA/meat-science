@@ -46,6 +46,12 @@ evidence_level: context-dependent
 
 用等厚鸡片比较裸肉、薄淀粉浆和淀粉+蛋清三组，固定盐、锅温与中心终点；测熟重、表面脆度、肉内多汁感和油吸收。
 
+## 三类物质分别在什么场景工作
+
+外加油可改善[鸡胸或薄肉](../cuts/chicken-breast-and-thigh.md)的表面接触，却不会进入中心替代失去的水；[猪腹](../cuts/pork-belly-ham-hock.md)自身已有分层脂肪，控制问题不同。[脂肪与多汁感](../science/fat-flavor-juiciness.md)、[水盐 pH](../science/water-salt-ph.md)和[加热蛋白](../science/heat-and-proteins.md)应一起阅读。
+
+淀粉常用于[短时干热](../methods/dry-heat.md)的表层浆衣，磷酸盐更常进入工业或标准化增强型配方；两者都不是“锁汁膜”。在[湿热](../methods/moist-heat.md)中淀粉还会改变汤汁黏度，进入[香肠](../science/sausage-science.md)后水、脂肪和蛋白网络的配方边界又不同。
+
 ## 参考
 
 参见 [磷酸盐腌料与牛肉质量研究](../references.md#phosphate-beef-2025)及 [USDA 肉禽添加剂说明](../references.md#fsis-additives)。

@@ -51,6 +51,12 @@ MSG 本身主要是调味，不是胶原溶解剂、蛋白酶或深层保水处�
 
 做三组肉汤或肉片：固定总盐的纯盐组、盐+MSG 组、酱油组。分开评价咸度、鲜味、肉香和嫩度，不用一个“好吃”总分替代全部指标。
 
+## 把鲜味、盐和方法拆开
+
+[短肋](../cuts/chuck-and-ribs.md)与[猪肩](../cuts/pork-shoulder-and-ribs.md)常使用酱油、味噌或鱼露风格调味，但它们的厚度和方法不同。酱料中的盐要计入[水盐 pH](../science/water-salt-ph.md)，谷氨酸和核苷酸主要改变味觉，[脂肪与风味](../science/fat-flavor-juiciness.md)则影响香气释放和口腔体验。
+
+在[炖与收汁](../methods/moist-heat.md)中，液体减少会提高盐度；在[直接烧烤](../methods/dry-heat.md)中，糖和固形物可能先焦；在[烟熏](../methods/smoking.md)中，表面干燥和烟味又会改变感知。使用前先查看[盐、盐水与注射](salt-brines-injection.md)，按完整配方计算总盐。
+
 ## 参考
 
 参见 [FDA 的 MSG 问答](../references.md#fda-msg)和[盐对肉蛋白的研究](../references.md#salt-myofibrillar-2021)。

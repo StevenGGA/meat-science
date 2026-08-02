@@ -39,6 +39,12 @@ citation_ids: [sarcomere-shear-2013, beef-palatability-2020]
 
 “中心温度完全决定嫩度”也不成立。两块肉到达同一中心终温，升温速度、停留时间、肉厚度和结构仍可能不同。
 
+## 从原理走到部位和方法
+
+[flank 与 skirt](../cuts/beef-plate-flank-skirt-shank.md)最直接展示逆纹切的几何效果；[牛胸](../cuts/brisket.md)还要求分别识别 flat 和 point 的纤维转向；[猪肩](../cuts/pork-shoulder-and-ribs.md)则常在熟后沿肌间自然分离。低胶原部位可用[干热](../methods/dry-heat.md)快速完成，高胶原多肌群更常进入[湿热或压力](../methods/moist-heat.md)。
+
+[植物蛋白酶](../ingredients/enzymes.md)会化学切割蛋白，[盐](../ingredients/salt-brines-injection.md)会改变肌原纤维蛋白功能，但二者都不能替代正确切片。判断“变嫩”时应说明来自纤维被切短、胶原变化、蛋白水解，还是水分和润滑改变。
+
 ## 实践建议
 
 烹饪前拍一张纤维方向照片；熟后标记方向，再垂直纤维切片。比较嫩度时统一切片厚度、温度和评价方向。

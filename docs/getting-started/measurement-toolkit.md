@@ -21,6 +21,8 @@ citation_ids: [fsis-safe-temperature]
 
 食品安全温度必须在目标肉块合适位置测量，而不是根据表面颜色或流出汁液颜色判断。参见 [安全温度](../safety/safe-temperatures.md)。
 
+工具只是入口；具体称量时间点、厚度位置和成品率公式见[质量、尺寸与温度测量协议](../protocols/measurement.md)。准备比较两组时，再用[对照实验设计](../protocols/controlled-experiments.md)提前定义主要结果。
+
 ## 记录优先级
 
 如果不想写很多，至少记录：肉的名称与来源、原始质量、最大厚度、盐量、设备设定、实际环境温度范围、中心终温、总时间、静置后质量和切法。

@@ -23,6 +23,8 @@ citation_ids: [heat-chicken-proteins-2021, connective-whc-2022, beef-palatabilit
 - 脂肪软化或流出；
 - 干燥表面发生褐变并产生挥发性风味物质。
 
+在 BBQ 烤炉里，这套材料变化还与[火、燃料、氧气和烟气流动](fire-smoke-pit-control.md)耦合；进入绞肉制品后，原来的肌肉结构会被重新组织成[香肠的颗粒—蛋白—脂肪网络](sausage-science.md)。
+
 ## 结果为什么会冲突
 
 提高温度可能加快胶原相关变化，却也可能增加肌纤维收缩和质量损失。延长时间可能软化富含结缔组织的切块，却让低胶原、低脂切块越来越干。所谓“最佳温度”必须先回答：什么肉、什么厚度、什么目标、多久、怎样验证。
@@ -35,3 +37,5 @@ citation_ids: [heat-chicken-proteins-2021, connective-whc-2022, beef-palatabilit
 - [加热与蛋白质](heat-and-proteins.md)
 - [脂肪、风味与多汁感](fat-flavor-juiciness.md)
 - [褐变与静置](browning-resting.md)
+- [火、燃料、烟与烤炉控制](fire-smoke-pit-control.md)
+- [香肠科学](sausage-science.md)

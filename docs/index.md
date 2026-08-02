@@ -27,12 +27,15 @@ citation_ids: []
 
 | 我的问题 | 从这里开始 |
 | --- | --- |
+| 想系统学到能独立诊断 BBQ | [BBQ 理论大师学习路径](getting-started/bbq-mastery-path.md) |
 | 为什么肉会硬、柴或有筋？ | [肌肉结构与嫩度](science/muscle-and-tenderness.md) |
 | 为什么长时间炖煮能改变牛胸和猪肩？ | [结缔组织、胶原与明胶](science/connective-tissue.md) |
 | 盐、盐水和注射有什么区别？ | [盐、盐水与注射](ingredients/salt-brines-injection.md) |
 | 酱油、醋、酸奶、小苏打和菠萝分别做什么？ | [调料作用矩阵](ingredients/index.md) |
 | 煎、烤、炖、烟熏和低温慢煮怎么选？ | [方法矩阵](methods/index.md) |
-| 牛胸、排骨、猪肩、鸡胸和鸡腿怎么理解？ | [切块索引](cuts/index.md) |
+| 牛、猪、羊、鸡的部位怎么理解？ | [切块索引](cuts/index.md)、[牛肉地图](cuts/beef-map.md)、[猪肉地图](cuts/pork-map.md) |
+| 烟熏、包裹、反向煎怎么组合？ | [复合烹饪策略](methods/compound-strategies.md) |
+| 绞肉为什么能变成有弹性的香肠？ | [香肠科学](science/sausage-science.md) |
 | 食品安全温度是多少？ | [即食安全温度](safety/safe-temperatures.md) |
 | 想自己做对照实验 | [常见实验](examples/common-experiments.md) |
 

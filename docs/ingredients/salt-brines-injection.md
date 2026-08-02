@@ -51,6 +51,12 @@ evidence_level: well-supported
 
 比较 0.6%、0.9%、1.2% 干腌，使用等厚同部位样本。记录腌制时间、表面渗液、熟后成品率、咸度、多汁感和质构。
 
+## 在不同肉和方法中的位置
+
+[鸡胸](../cuts/chicken-breast-and-thigh.md)和[猪里脊](../cuts/pork-loin-tenderloin.md)适合观察按肉重干腌与过热的区别；[牛胸](../cuts/brisket.md)厚、区域复杂，盐分布和表面形成必须分开理解。进入[香肠](../science/sausage-science.md)后，盐还承担蛋白提取与颗粒黏结功能。
+
+[烟熏](../methods/smoking.md)会继续蒸发并浓缩表面盐，[炖与收汁](../methods/moist-heat.md)则把盐重新分配到肉和液体。[水、盐与 pH](../science/water-salt-ph.md)解释共同机制，[复合烹饪](../methods/compound-strategies.md)帮助计算多个阶段的累计盐与失重。
+
 ## 参考
 
 参见 [盐与肌原纤维蛋白](../references.md#salt-myofibrillar-2021)及[盐迁移研究](../references.md#salt-transport-2022)。

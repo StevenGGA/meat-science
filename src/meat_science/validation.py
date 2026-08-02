@@ -16,6 +16,15 @@ from .schemas import load_schema, schema_errors
 
 LINK_RE = re.compile(r"(?<!!)\[[^\]]+\]\(([^)]+)\)")
 
+CORE_PAGE_LINK_RULES = {
+    "science": {"minimum": 6, "sections": {"cuts", "methods", "ingredients"}},
+    "cut": {"minimum": 6, "sections": {"science", "methods", "ingredients"}},
+    "method": {"minimum": 6, "sections": {"science", "cuts", "ingredients"}},
+    "ingredient": {"minimum": 6, "sections": {"science", "cuts", "methods"}},
+}
+PUBLISHED_MINIMUM_LINKS = 2
+LINK_COVERAGE_EXEMPT_TYPES = {"reference"}
+
 RESULT_REQUIRED_COLUMNS = {
     "trial_id",
     "group_id",
@@ -92,6 +101,51 @@ def _validate_internal_links(
             report.errors.append(f"{path}: 内部链接越出 docs 目录: {target}")
         elif not resolved.exists():
             report.errors.append(f"{path}: 内部链接不存在: {target}")
+
+
+def _validate_link_coverage(
+    path: Path,
+    body: str,
+    docs_dir: Path,
+    page_type: str,
+    status: str,
+    report: ValidationReport,
+) -> None:
+    """Require core encyclopedia pages to participate in the knowledge graph."""
+    rule = CORE_PAGE_LINK_RULES.get(page_type)
+    if rule is None and (
+        status != "published" or page_type in LINK_COVERAGE_EXEMPT_TYPES
+    ):
+        return
+
+    targets: set[Path] = set()
+    linked_sections: set[str] = set()
+    for raw_target in LINK_RE.findall(body):
+        target = raw_target.split()[0].strip("<>")
+        if target.startswith(("http://", "https://", "mailto:", "#")):
+            continue
+        relative = unquote(target.split("#", maxsplit=1)[0])
+        if not relative:
+            continue
+        resolved = (path.parent / relative).resolve()
+        if resolved.exists() and resolved != path.resolve():
+            targets.add(resolved)
+            try:
+                section = resolved.relative_to(docs_dir.resolve()).parts[0]
+            except ValueError:
+                continue
+            linked_sections.add(section)
+
+    minimum = int(rule["minimum"]) if rule else PUBLISHED_MINIMUM_LINKS
+    if len(targets) < minimum:
+        report.errors.append(
+            f"{path}: {page_type} 页面只有 {len(targets)} 个不同内部链接，至少需要 {minimum} 个"
+        )
+    missing_sections = sorted(set(rule["sections"]) - linked_sections) if rule else []
+    if missing_sections:
+        report.errors.append(
+            f"{path}: {page_type} 页面缺少跨知识域链接: {', '.join(missing_sections)}"
+        )
 
 
 def _validate_result_csv(
@@ -188,6 +242,14 @@ def validate_repository(root: Path, strict: bool = False) -> ValidationReport:
             if not re.search(rf"^##+\s+{re.escape(section)}(?:\s|$)", body, re.MULTILINE):
                 report.errors.append(f"{path}: {page_type} 页面缺少章节“{section}”")
         _validate_internal_links(path, body, docs_dir, report)
+        _validate_link_coverage(
+            path,
+            body,
+            docs_dir,
+            page_type,
+            str(metadata.get("status", "")),
+            report,
+        )
 
     experiment_ids: set[str] = set()
     for experiment_path in sorted((docs_dir / "experiments").glob("EXP-*/experiment.yaml")):

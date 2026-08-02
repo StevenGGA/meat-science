@@ -35,6 +35,12 @@ citation_ids: [heat-chicken-proteins-2021, connective-whc-2022, chicken-sous-vid
 
 “蛋白质在精确 X°C 变性”把实验峰值当作普遍开关。“低温慢煮永远更多汁”也忽略了处理时间、切块和食品安全要求。
 
+## 用不同切块观察温度历史
+
+[鸡胸](../cuts/chicken-breast-and-thigh.md)适合观察小温差带来的失水，[厚牛排](../cuts/beef-loin-sirloin-round.md)适合观察表面—中心梯度，[牛胸](../cuts/brisket.md)则把长时间胶原变化也加入系统。[干热](../methods/dry-heat.md)、[低温慢煮](../methods/sous-vide.md)和[复合烹饪](../methods/compound-strategies.md)是在重新安排热通量与时间，不是改变物理定律。
+
+表面[糖](../ingredients/sugar-browning.md)与[小苏打](../ingredients/alkaline-velveting.md)会改变着色速度，但不能证明中心完成；[盐处理](../ingredients/salt-brines-injection.md)会影响蛋白功能，却也不能补救严重过热。
+
 ## 实践建议
 
 至少记录设备设定、实际环境温度范围、肉最大厚度、中心终温和总时间。大块肉离火后继续测几分钟，观察余热而不是套固定补偿值。

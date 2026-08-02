@@ -36,6 +36,12 @@ citation_ids: [resting-beef-2025]
 
 “煎封锁汁”混淆了表面风味和总质量损失。“静置让纤维把所有汁重新吸回去”缺乏对持续滴液、冷却和总质量守恒的描述。
 
+## 褐变和静置在具体流程中的位置
+
+[厚牛排](../cuts/beef-loin-sirloin-round.md)常把内部升温和表面褐变拆成[反向煎](../methods/compound-strategies.md)；[猪肋](../cuts/pork-shoulder-and-ribs.md)要防甜酱在长时间辐射下烧焦；[带皮鸡腿](../cuts/chicken-breast-and-thigh.md)则把皮面干燥与肉内完成分开。[干热](../methods/dry-heat.md)和[烟熏](../methods/smoking.md)提供不同表面环境。
+
+[糖](../ingredients/sugar-browning.md)增加可反应底物，[小苏打](../ingredients/alkaline-velveting.md)通过 pH 改变表面反应条件，[香辛料](../ingredients/spices-aromatics.md)又可能在高热下产生自己的烘烤或焦苦气味。静置阶段继续发生余热传导，不能只按固定分钟数处理。
+
 ## 实践建议
 
 把静置当作温度管理、上桌节奏和切片流汁管理工具。厚肉先测余热曲线，再决定提前离火量；不要复制固定的“升温 5°C”。

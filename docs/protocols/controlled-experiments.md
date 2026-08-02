@@ -20,6 +20,8 @@ citation_ids: []
 6. 尽量重复；区分技术重复和不同动物/批次的生物重复。
 7. 无论成功、失败或无差异，都保存结果。
 
+可从[十二个可复现实验](../examples/common-experiments.md)选择问题，再用[质量、尺寸与温度协议](measurement.md)定义客观指标、用[感官评分协议](sensory-scoring.md)定义主观指标。测试牛胸包裹时还可直接复制 [EXP-001](../experiments/EXP-001-covered-vs-uncovered-brisket/README.md) 的结构，但不要预填结果。
+
 ## 常见混淆
 
 - 比较干腌和湿腌却没有让总盐接近；

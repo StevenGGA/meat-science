@@ -25,6 +25,8 @@ citation_ids: [beef-palatability-2020, sarcomere-shear-2013]
 
 “咸度 9”不是“盐平衡 9”。强度和喜好必须分开。
 
+[肌肉结构](../science/muscle-and-tenderness.md)影响嫩度，[脂肪与水](../science/fat-flavor-juiciness.md)共同影响多汁感，[香辛料](../ingredients/spices-aromatics.md)和烟会改变香气；因此这些维度必须分别评分。评分样本还应按[测量协议](measurement.md)统一切片厚度和上桌温度。
+
 ## 操作
 
 - 样本切成相同厚度、以相近温度上桌。
@@ -36,3 +38,5 @@ citation_ids: [beef-palatability-2020, sarcomere-shear-2013]
 ## 局限
 
 一个家庭成员的一次评分是观察，不是人群结论。知道处理方式会制造预期偏差；辣、酸、温度和香气也可能改变对嫩度和多汁感的判断。
+
+把量表嵌入[对照实验](controlled-experiments.md)，并参考[常见实验](../examples/common-experiments.md)使用随机三位码，才能把“我更喜欢”与“处理改变了什么”分开。
