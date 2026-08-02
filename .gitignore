@@ -5,6 +5,7 @@ __pycache__/
 .venv/
 venv/
 site/
+site-*/
 build/
 *.egg-info/
 .DS_Store
