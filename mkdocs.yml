@@ -34,6 +34,7 @@ markdown_extensions:
   - admonition
   - attr_list
   - footnotes
+  - md_in_html
   - tables
   - toc:
       permalink: true
@@ -42,8 +43,19 @@ markdown_extensions:
   - pymdownx.tabbed:
       alternate_style: true
 
+extra_css:
+  - assets/stylesheets/extra.css
+  - assets/stylesheets/atlas.css
+  - assets/stylesheets/mastery.css
+
+extra_javascript:
+  - assets/javascripts/atlas.js
+  - assets/javascripts/mastery.js
+
 nav:
   - 首页: index.md
+  - 互动探索:
+      - BBQ 知识图: explore/knowledge-map.md
   - 开始阅读:
       - 阅读方法: getting-started/how-to-read.md
       - BBQ 理论大师学习路径: getting-started/bbq-mastery-path.md
