@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://stevengga.github.io/meat-science/schemas/method.schema.json",
+  "title": "Cooking method page metadata",
+  "type": "object",
+  "required": ["schema_version", "id", "title", "type", "status", "summary", "citation_ids", "heat_transfer", "surface_humidity", "browning_potential", "moisture_loss_risk", "collagen_conversion_potential"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "title": {"type": "string", "minLength": 2},
+    "type": {"const": "method"},
+    "status": {"enum": ["draft", "reviewed", "published"]},
+    "summary": {"type": "string", "minLength": 8},
+    "citation_ids": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "heat_transfer": {
+      "type": "array",
+      "items": {"enum": ["conduction", "convection", "radiation"]},
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "surface_humidity": {"enum": ["low", "moderate", "high", "variable"]},
+    "browning_potential": {"enum": ["low", "moderate", "high", "variable"]},
+    "moisture_loss_risk": {"enum": ["low", "moderate", "high", "variable"]},
+    "collagen_conversion_potential": {"enum": ["low", "moderate", "high", "time-dependent", "variable"]}
+  },
+  "additionalProperties": true
+}

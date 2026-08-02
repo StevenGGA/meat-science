@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://stevengga.github.io/meat-science/schemas/cut.schema.json",
+  "title": "Meat cut page metadata",
+  "type": "object",
+  "required": ["schema_version", "id", "title", "type", "status", "summary", "citation_ids", "species", "anatomy_region", "collagen_level", "fat_level", "suitable_methods"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "title": {"type": "string", "minLength": 2},
+    "type": {"const": "cut"},
+    "status": {"enum": ["draft", "reviewed", "published"]},
+    "summary": {"type": "string", "minLength": 8},
+    "citation_ids": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "species": {"enum": ["beef", "pork", "chicken", "lamb", "other"]},
+    "anatomy_region": {"type": "string", "minLength": 2},
+    "collagen_level": {"enum": ["low", "moderate", "high", "variable", "unknown"]},
+    "fat_level": {"enum": ["low", "moderate", "high", "variable", "unknown"]},
+    "suitable_methods": {"type": "array", "items": {"type": "string"}, "minItems": 1, "uniqueItems": true}
+  },
+  "additionalProperties": true
+}

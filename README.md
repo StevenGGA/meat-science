@@ -1,0 +1,58 @@
+# 肉类科学百科 / Meat Science
+
+一个面向家庭厨师、程序员和工程思维学习者的开源肉类科学与烹饪百科。
+
+它不是普通菜谱合集。项目把每个问题拆成可检查的层次：肉的生物结构、烹饪中的化学变化、传热与传质、调料中的活性物质、可测量的控制变量，以及可以复现的家庭实验。
+
+## 你可以在这里查什么
+
+- 为什么同一温度不代表同一嫩度；
+- 盐、酸、碱、糖、酶、MSG、酱油、油和淀粉分别做了什么；
+- 胶原、肌原纤维蛋白、脂肪与水如何共同决定口感；
+- 煎、烤、炖、烟熏、压力锅和低温慢煮各自控制什么；
+- 牛胸、牛肩、排骨、猪肩、鸡胸和鸡腿为什么要用不同策略；
+- 如何记录质量、厚度、温度、时间、成品率和感官评分；
+- 怎样把一次做肉变成能复现、能比较的实验。
+
+## 内容规则
+
+1. 机制、实践近似和个人经验分开标注。
+2. 不把某个温度写成适用于所有肉的“生物开关”。
+3. 风味增强、嫩化、保水、褐变和食品安全是不同问题。
+4. 定量或因果性科学结论需要可追溯来源。
+5. 原始测量与计算结果分开保存。
+6. 失败实验同样有价值。
+
+## 本地运行
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -e ".[dev,docs]"
+python scripts/validate_content.py --strict
+pytest
+mkdocs serve
+```
+
+浏览器访问 `http://127.0.0.1:8000`。
+
+## 实验工作流
+
+```powershell
+Copy-Item -Recurse docs/experiments/_template docs/experiments/EXP-002-example
+python scripts/validate_content.py --strict
+python scripts/calculate_metrics.py docs/experiments/EXP-002-example/results.csv --write
+python scripts/build_experiment_index.py
+pytest
+```
+
+## 安全声明
+
+本项目是教育资料，不替代当地法规、食品安全机构指导或医疗建议。低温慢煮、发酵、干腌、亚硝酸盐、真空包装和长期保存属于高风险主题；不要根据一篇百科页面自行推导商业加工或长期保存工艺。
+
+## 许可证
+
+- 代码：MIT，见 `LICENSE`。
+- 文档与结构化内容：CC BY 4.0，见 `LICENSE-CONTENT.md`。
+
+项目借鉴清晰 Markdown 组织的思路，但不复制 HowToCook 的文字、菜谱或内容结构。

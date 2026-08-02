@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://stevengga.github.io/meat-science/schemas/content.schema.json",
+  "title": "Encyclopedia content metadata",
+  "type": "object",
+  "required": ["schema_version", "id", "title", "type", "status", "summary", "citation_ids"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "title": {"type": "string", "minLength": 2, "maxLength": 120},
+    "type": {
+      "enum": ["home", "index", "guide", "science", "protocol", "safety", "example", "reference", "experiment"]
+    },
+    "status": {"enum": ["draft", "reviewed", "published"]},
+    "summary": {"type": "string", "minLength": 8, "maxLength": 300},
+    "citation_ids": {
+      "type": "array",
+      "items": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+      "uniqueItems": true
+    }
+  },
+  "additionalProperties": true
+}

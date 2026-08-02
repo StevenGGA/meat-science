@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://stevengga.github.io/meat-science/schemas/citation.schema.json",
+  "title": "Citation registry",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "title", "url", "source_type", "year", "used_for"],
+    "properties": {
+      "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+      "title": {"type": "string", "minLength": 5},
+      "authors_or_organization": {"type": "string", "minLength": 2},
+      "url": {"type": "string", "format": "uri", "pattern": "^https://"},
+      "doi": {"type": ["string", "null"]},
+      "source_type": {"enum": ["government", "research-article", "standard", "project"]},
+      "year": {"type": ["integer", "null"], "minimum": 1900, "maximum": 2100},
+      "used_for": {"type": "string", "minLength": 5}
+    },
+    "additionalProperties": false
+  }
+}

@@ -1,0 +1,234 @@
+"""Cross-file validation for encyclopedia content and experiments."""
+
+from __future__ import annotations
+
+import csv
+import re
+from dataclasses import dataclass, field
+from pathlib import Path
+from urllib.parse import unquote
+
+import yaml
+
+from .frontmatter import read_frontmatter
+from .metrics import DERIVED_COLUMNS
+from .schemas import load_schema, schema_errors
+
+LINK_RE = re.compile(r"(?<!!)\[[^\]]+\]\(([^)]+)\)")
+
+RESULT_REQUIRED_COLUMNS = {
+    "trial_id",
+    "group_id",
+    "raw_mass_g",
+    "post_marination_mass_g",
+    "post_rest_mass_g",
+    "initial_thickness_mm",
+    "final_thickness_mm",
+    *DERIVED_COLUMNS,
+}
+
+REQUIRED_SECTIONS = {
+    "science": [
+        "摘要",
+        "机制",
+        "为什么重要",
+        "关键变量",
+        "常见误解",
+        "实践建议",
+        "建议实验",
+        "参考",
+    ],
+    "cut": [
+        "生物结构",
+        "脂肪与胶原",
+        "纹理",
+        "推荐方法",
+        "主要失败模式",
+        "测量建议",
+    ],
+    "method": ["传热", "表面环境", "控制变量", "适合切块", "失败模式", "示例协议"],
+    "ingredient": [
+        "主要成分",
+        "对肉的作用",
+        "关键变量",
+        "常见误解",
+        "常见例子",
+        "失败模式",
+        "建议实验",
+        "参考",
+    ],
+}
+
+
+@dataclass
+class ValidationReport:
+    errors: list[str] = field(default_factory=list)
+    warnings: list[str] = field(default_factory=list)
+
+    @property
+    def ok(self) -> bool:
+        return not self.errors
+
+
+def _load_yaml(path: Path) -> object:
+    try:
+        return yaml.safe_load(path.read_text(encoding="utf-8"))
+    except yaml.YAMLError as exc:
+        raise ValueError(f"{path}: YAML 无法解析: {exc}") from exc
+
+
+def _validate_internal_links(
+    path: Path, body: str, docs_dir: Path, report: ValidationReport
+) -> None:
+    for raw_target in LINK_RE.findall(body):
+        target = raw_target.split()[0].strip("<>")
+        if target.startswith(("http://", "https://", "mailto:", "#")):
+            continue
+        relative = unquote(target.split("#", maxsplit=1)[0])
+        if not relative:
+            continue
+        resolved = (path.parent / relative).resolve()
+        if docs_dir.resolve() not in resolved.parents and resolved != docs_dir.resolve():
+            report.errors.append(f"{path}: 内部链接越出 docs 目录: {target}")
+        elif not resolved.exists():
+            report.errors.append(f"{path}: 内部链接不存在: {target}")
+
+
+def _validate_result_csv(
+    path: Path, group_ids: set[str], report: ValidationReport, require_rows: bool
+) -> None:
+    with path.open(encoding="utf-8-sig", newline="") as handle:
+        reader = csv.DictReader(handle)
+        columns = set(reader.fieldnames or [])
+        missing = sorted(RESULT_REQUIRED_COLUMNS - columns)
+        if missing:
+            report.errors.append(f"{path}: CSV 缺少列: {', '.join(missing)}")
+        seen_trials: set[str] = set()
+        rows = list(reader)
+        if require_rows and not rows:
+            report.errors.append(f"{path}: 完成状态的实验必须至少有一行结果")
+        for row_number, row in enumerate(rows, start=2):
+            trial_id = (row.get("trial_id") or "").strip()
+            group_id = (row.get("group_id") or "").strip()
+            if not trial_id:
+                report.errors.append(f"{path}: 第 {row_number} 行缺少 trial_id")
+            elif trial_id in seen_trials:
+                report.errors.append(f"{path}: 第 {row_number} 行 trial_id 重复: {trial_id}")
+            seen_trials.add(trial_id)
+            if group_id not in group_ids:
+                report.errors.append(f"{path}: 第 {row_number} 行引用未知 group_id: {group_id}")
+            for field_name in (
+                "raw_mass_g",
+                "post_marination_mass_g",
+                "post_rest_mass_g",
+                "initial_thickness_mm",
+                "final_thickness_mm",
+            ):
+                raw = (row.get(field_name) or "").strip()
+                if not raw:
+                    continue
+                try:
+                    value = float(raw)
+                except ValueError:
+                    report.errors.append(
+                        f"{path}: 第 {row_number} 行 {field_name} 不是数字: {raw!r}"
+                    )
+                    continue
+                if value <= 0:
+                    report.errors.append(
+                        f"{path}: 第 {row_number} 行 {field_name} 必须大于 0，实际为 {raw}"
+                    )
+
+
+def validate_repository(root: Path, strict: bool = False) -> ValidationReport:
+    report = ValidationReport()
+    docs_dir = root / "docs"
+    schema_dir = root / "schemas"
+
+    citations_path = root / "data" / "citations.yaml"
+    citations = _load_yaml(citations_path)
+    for message in schema_errors(citations, load_schema(schema_dir, "citation.schema.json")):
+        report.errors.append(f"{citations_path}: {message}")
+    citation_ids: set[str] = set()
+    if isinstance(citations, list):
+        for item in citations:
+            if isinstance(item, dict):
+                citation_id = str(item.get("id", ""))
+                if citation_id in citation_ids:
+                    report.errors.append(f"{citations_path}: 引用 ID 重复: {citation_id}")
+                citation_ids.add(citation_id)
+
+    page_ids: set[str] = set()
+    cut_ids: set[str] = set()
+    schema_by_type = {
+        "cut": "cut.schema.json",
+        "method": "method.schema.json",
+        "ingredient": "ingredient.schema.json",
+    }
+    for path in sorted(docs_dir.rglob("*.md")):
+        try:
+            metadata, body = read_frontmatter(path)
+        except ValueError as exc:
+            report.errors.append(str(exc))
+            continue
+        page_type = str(metadata.get("type", ""))
+        schema_name = schema_by_type.get(page_type, "content.schema.json")
+        for message in schema_errors(metadata, load_schema(schema_dir, schema_name)):
+            report.errors.append(f"{path}: {message}")
+        page_id = str(metadata.get("id", ""))
+        if page_id in page_ids:
+            report.errors.append(f"{path}: 页面 ID 重复: {page_id}")
+        page_ids.add(page_id)
+        if page_type == "cut":
+            cut_ids.add(page_id)
+        for citation_id in metadata.get("citation_ids", []) or []:
+            if citation_id not in citation_ids:
+                report.errors.append(f"{path}: 引用了不存在的 citation_id: {citation_id}")
+        for section in REQUIRED_SECTIONS.get(page_type, []):
+            if not re.search(rf"^##+\s+{re.escape(section)}(?:\s|$)", body, re.MULTILINE):
+                report.errors.append(f"{path}: {page_type} 页面缺少章节“{section}”")
+        _validate_internal_links(path, body, docs_dir, report)
+
+    experiment_ids: set[str] = set()
+    for experiment_path in sorted((docs_dir / "experiments").glob("EXP-*/experiment.yaml")):
+        data = _load_yaml(experiment_path)
+        for message in schema_errors(data, load_schema(schema_dir, "experiment.schema.json")):
+            report.errors.append(f"{experiment_path}: {message}")
+        if not isinstance(data, dict):
+            continue
+        experiment_id = str(data.get("experiment_id", ""))
+        if experiment_id in experiment_ids:
+            report.errors.append(f"{experiment_path}: 实验 ID 重复: {experiment_id}")
+        experiment_ids.add(experiment_id)
+        for citation_id in data.get("citation_ids", []) or []:
+            if citation_id not in citation_ids:
+                report.errors.append(
+                    f"{experiment_path}: 引用了不存在的 citation_id: {citation_id}"
+                )
+        sample = data.get("sample")
+        if isinstance(sample, dict) and sample.get("cut_id") not in cut_ids:
+            report.errors.append(
+                f"{experiment_path}: 引用了不存在的 cut_id: {sample.get('cut_id')}"
+            )
+        groups = (
+            data.get("design", {}).get("groups", [])
+            if isinstance(data.get("design"), dict)
+            else []
+        )
+        group_ids = {str(group.get("id")) for group in groups if isinstance(group, dict)}
+        if len(group_ids) != len(groups):
+            report.errors.append(f"{experiment_path}: group id 必须唯一")
+        results_path = experiment_path.parent / str(data.get("results_file", "results.csv"))
+        if not results_path.exists():
+            report.errors.append(f"{experiment_path}: results_file 不存在: {results_path.name}")
+        else:
+            _validate_result_csv(
+                results_path,
+                group_ids,
+                report,
+                require_rows=data.get("status") == "complete",
+            )
+
+    if strict:
+        report.errors.extend(f"严格模式: {warning}" for warning in report.warnings)
+    return report

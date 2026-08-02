@@ -1,0 +1,96 @@
+site_name: 肉类科学百科
+site_description: 从肌肉结构、调料机制到可复现实验的肉类科学与烹饪百科
+site_url: https://stevengga.github.io/meat-science/
+repo_url: https://github.com/StevenGGA/meat-science
+repo_name: StevenGGA/meat-science
+edit_uri: edit/main/docs/
+copyright: 文档采用 CC BY 4.0；代码采用 MIT
+
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - content.action.edit
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: brown
+      accent: deep orange
+      toggle:
+        icon: material/weather-night
+        name: 切换到深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: brown
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: 切换到浅色模式
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - footnotes
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - 首页: index.md
+  - 开始阅读:
+      - 阅读方法: getting-started/how-to-read.md
+      - 测量工具: getting-started/measurement-toolkit.md
+  - 肉的科学:
+      - 总览: science/index.md
+      - 肌肉结构与嫩度: science/muscle-and-tenderness.md
+      - 结缔组织、胶原与明胶: science/connective-tissue.md
+      - 水、盐与 pH: science/water-salt-ph.md
+      - 加热与蛋白质: science/heat-and-proteins.md
+      - 脂肪、风味与多汁感: science/fat-flavor-juiciness.md
+      - 褐变与静置: science/browning-resting.md
+  - 切块百科:
+      - 切块索引: cuts/index.md
+      - 牛胸: cuts/brisket.md
+      - 牛肩与牛肋: cuts/chuck-and-ribs.md
+      - 猪肩与猪肋: cuts/pork-shoulder-and-ribs.md
+      - 鸡胸与鸡腿: cuts/chicken-breast-and-thigh.md
+  - 烹饪方法:
+      - 方法矩阵: methods/index.md
+      - 煎、烤、烧烤与空气炸: methods/dry-heat.md
+      - 带盖烤、炖、煮与压力锅: methods/moist-heat.md
+      - 烟熏: methods/smoking.md
+      - 低温慢煮: methods/sous-vide.md
+  - 调料与处理剂:
+      - 成分作用矩阵: ingredients/index.md
+      - 盐、盐水与注射: ingredients/salt-brines-injection.md
+      - 酸、乳制品与酒: ingredients/acids-dairy-alcohol.md
+      - 碱与上浆: ingredients/alkaline-velveting.md
+      - 植物蛋白酶: ingredients/enzymes.md
+      - 糖与褐变: ingredients/sugar-browning.md
+      - 鲜味与发酵酱料: ingredients/umami-fermented-sauces.md
+      - 香辛料与芳香物: ingredients/spices-aromatics.md
+      - 油、淀粉与磷酸盐: ingredients/fats-starches-phosphates.md
+      - 腌制盐与烟: ingredients/curing-salts-and-smoke.md
+  - 常见实例:
+      - 问题索引: examples/index.md
+      - 可复现实验: examples/common-experiments.md
+  - 测量协议:
+      - 质量、尺寸与温度: protocols/measurement.md
+      - 感官评分: protocols/sensory-scoring.md
+      - 对照实验设计: protocols/controlled-experiments.md
+  - 食品安全:
+      - 即食安全温度: safety/safe-temperatures.md
+      - 高风险处理: safety/high-risk-processes.md
+  - 实验库:
+      - 实验索引: experiments/index.md
+      - EXP-001 带盖与不带盖牛胸: experiments/EXP-001-covered-vs-uncovered-brisket/README.md
+  - 参考文献: references.md
+
+strict: true

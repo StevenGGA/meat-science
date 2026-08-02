@@ -1,0 +1,41 @@
+schema_version: 1
+experiment_id: EXP-000
+title: Replace with a falsifiable experiment title
+status: planned
+date: null
+hypothesis:
+  statement: Replace with a prediction that names the treatment and measurable outcome.
+design:
+  design_type: controlled-comparison
+  independent_variable:
+    name: treatment
+    levels: [control, treatment]
+  dependent_variables: [yield_raw_basis_percent]
+  controlled_variables: [cut, thickness, salt_percent, set_temperature_c, finish_criterion]
+  groups:
+    - id: control
+      label: Control
+      treatment: No treatment
+    - id: treatment
+      label: Treatment
+      treatment: Describe one changed variable
+  planned_replicates_per_group: 2
+  randomization: Randomly assign matched samples.
+  blinding: Use three-digit codes for sensory samples.
+sample:
+  species: beef
+  cut_id: replace-me
+  grade: null
+  selection_notes: Record source, batch, shape, and pairing.
+pretreatment:
+  salt_percent: 0
+  dry_brine_hours: 0
+  injection_percent: 0
+  notes: null
+cooking:
+  device: replace-me
+  set_temperature_c: 150
+  finish_criterion: Define before cooking
+  rest_time_minutes: 10
+results_file: results.csv
+citation_ids: []

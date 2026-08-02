@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://stevengga.github.io/meat-science/schemas/result-row.schema.json",
+  "title": "Experiment result row",
+  "type": "object",
+  "required": ["trial_id", "group_id", "raw_mass_g"],
+  "properties": {
+    "trial_id": {"type": "string", "minLength": 1},
+    "group_id": {"type": "string", "minLength": 1},
+    "raw_mass_g": {"type": "number", "exclusiveMinimum": 0},
+    "post_marination_mass_g": {"type": ["number", "null"], "exclusiveMinimum": 0},
+    "post_rest_mass_g": {"type": ["number", "null"], "exclusiveMinimum": 0},
+    "initial_thickness_mm": {"type": ["number", "null"], "exclusiveMinimum": 0},
+    "final_thickness_mm": {"type": ["number", "null"], "exclusiveMinimum": 0}
+  },
+  "additionalProperties": true
+}

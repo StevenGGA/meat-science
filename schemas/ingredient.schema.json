@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://stevengga.github.io/meat-science/schemas/ingredient.schema.json",
+  "title": "Ingredient mechanism page metadata",
+  "type": "object",
+  "required": ["schema_version", "id", "title", "type", "status", "summary", "citation_ids", "active_components", "primary_effects", "evidence_level"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "title": {"type": "string", "minLength": 2},
+    "type": {"const": "ingredient"},
+    "status": {"enum": ["draft", "reviewed", "published"]},
+    "summary": {"type": "string", "minLength": 8},
+    "citation_ids": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "active_components": {"type": "array", "items": {"type": "string"}, "minItems": 1, "uniqueItems": true},
+    "primary_effects": {
+      "type": "array",
+      "items": {"enum": ["flavor", "tenderness", "water-holding", "browning", "color", "surface-coating", "preservation", "safety"]},
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "evidence_level": {"enum": ["well-supported", "context-dependent", "practical-approximation", "anecdotal"]}
+  },
+  "additionalProperties": true
+}

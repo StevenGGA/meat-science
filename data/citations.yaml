@@ -1,0 +1,188 @@
+- id: fsis-safe-temperature
+  title: Safe Minimum Internal Temperature Chart
+  authors_or_organization: USDA Food Safety and Inspection Service
+  url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart
+  doi: null
+  source_type: government
+  year: null
+  used_for: 家庭即食肉类的最低中心温度与静置要求
+
+- id: fsis-smoking
+  title: Smoking Meat and Poultry
+  authors_or_organization: USDA Food Safety and Inspection Service
+  url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/smoking-meat-and-poultry
+  doi: null
+  source_type: government
+  year: null
+  used_for: 家庭烟熏过程、温度计和交叉污染安全
+
+- id: fsis-additives
+  title: Additives in Meat and Poultry Products
+  authors_or_organization: USDA Food Safety and Inspection Service
+  url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/additives-meat-and-poultry
+  doi: null
+  source_type: government
+  year: null
+  used_for: 肉制品添加剂用途及监管背景
+
+- id: fda-msg
+  title: Questions and Answers on Monosodium glutamate MSG
+  authors_or_organization: U.S. Food and Drug Administration
+  url: https://www.fda.gov/food/food-additives-petitions/questions-and-answers-monosodium-glutamate-msg
+  doi: null
+  source_type: government
+  year: 2012
+  used_for: MSG 的化学身份、标签、鲜味作用和安全背景
+
+- id: salt-myofibrillar-2021
+  title: The effects of sodium chloride on proteins aggregation conformation and gel properties of pork myofibrillar protein
+  authors_or_organization: Zhang and colleagues
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8076348/
+  doi: null
+  source_type: research-article
+  year: 2021
+  used_for: 氯化钠、肌原纤维蛋白溶解、凝胶与保水
+
+- id: salt-transport-2022
+  title: Application of simultaneous ultrasonic curing on pork mass transport of NaCl physical characteristics and microstructure
+  authors_or_organization: Barretto and colleagues
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9793306/
+  doi: null
+  source_type: research-article
+  year: 2022
+  used_for: 盐迁移、干腌、盐水与注射处理的传质背景
+
+- id: bicarbonate-2022
+  title: Changes in Gel Characteristics Rheological Properties and Water Migration of PSE Meat Myofibrillar Proteins with Sodium Bicarbonate
+  authors_or_organization: Li and colleagues
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9782526/
+  doi: null
+  source_type: research-article
+  year: 2022
+  used_for: 碳酸氢钠、pH、保水、质构和颜色变化
+
+- id: bromelain-2015
+  title: Efficacy of reverse micellar extracted fruit bromelain in meat tenderization
+  authors_or_organization: Chaurasiya Sakhare and Bhaskar
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4444899/
+  doi: 10.1007/s13197-014-1454-z
+  source_type: research-article
+  year: 2015
+  used_for: 菠萝蛋白酶对剪切力、蛋白水解和保水的实验结果
+
+- id: vinegar-marinade-2022
+  title: The Effects of Marination with Different Vinegar Varieties on Quality Criteria and Heterocyclic Aromatic Amine Formation in Beef Steak
+  authors_or_organization: Ipek and colleagues
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9602021/
+  doi: null
+  source_type: research-article
+  year: 2022
+  used_for: 酸性腌料效果的情境依赖性
+
+- id: sous-vide-beef-2018
+  title: The alternative approach of low temperature long time cooking on bovine semitendinosus meat quality
+  authors_or_organization: Ismail and colleagues
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6325383/
+  doi: null
+  source_type: research-article
+  year: 2018
+  used_for: 低温长时加热对剪切力、失水和胶原溶解的影响
+
+- id: chicken-sous-vide-2023
+  title: Physicochemical Properties of Chicken Breast and Thigh as Affected by Sous-Vide Cooking Conditions
+  authors_or_organization: Park and colleagues
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10340550/
+  doi: null
+  source_type: research-article
+  year: 2023
+  used_for: 鸡胸鸡腿在时间温度组合下的差异
+
+- id: heat-chicken-proteins-2021
+  title: Effect of meat temperature on moisture loss water properties and protein profiles of broiler pectoralis major
+  authors_or_organization: Bowker and Zhuang
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7858045/
+  doi: null
+  source_type: research-article
+  year: 2021
+  used_for: 加热、肌球蛋白与肌动蛋白变性和水分损失
+
+- id: connective-whc-2022
+  title: Role of Intramuscular Connective Tissue in Water Holding Capacity of Porcine Muscles
+  authors_or_organization: Purslow and colleagues
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9738884/
+  doi: null
+  source_type: research-article
+  year: 2022
+  used_for: 结缔组织收缩、蛋白变性与熟肉保水
+
+- id: beef-palatability-2020
+  title: Evaluation of the contribution of tenderness juiciness and flavor to the overall consumer beef eating experience
+  authors_or_organization: OQuinn and colleagues
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7200910/
+  doi: null
+  source_type: research-article
+  year: 2020
+  used_for: 嫩度、多汁感、风味和肌内脂肪与消费者评分
+
+- id: resting-beef-2025
+  title: Effect of resting time on beef roast moisture retention and palatability
+  authors_or_organization: Prieto Zawadski Schmidt and Lopez-Campos
+  url: https://doi.org/10.1016/j.meatsci.2025.109864
+  doi: 10.1016/j.meatsci.2025.109864
+  source_type: research-article
+  year: 2025
+  used_for: 静置与切片汁液、总损失和感官结果
+
+- id: sarcomere-shear-2013
+  title: Study of Warner Bratzler Shear Force Sensory Analysis and Sarcomere Length as Indicators of Tenderness
+  authors_or_organization: Salviano and colleagues
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6270496/
+  doi: null
+  source_type: research-article
+  year: 2013
+  used_for: 剪切力、感官评价和肌小节长度测量
+
+- id: spice-volatiles-2015
+  title: The Influence of Spices on the Volatile Compounds of Cooked Beef Patty
+  authors_or_organization: Kim and colleagues
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4597846/
+  doi: null
+  source_type: research-article
+  year: 2015
+  used_for: 洋葱、蒜、黑胡椒等香辛料对熟牛肉挥发物的影响
+
+- id: searing-beef-2020
+  title: Effects of Searing Cooking on Sensory and Physicochemical Properties of Beef Steak
+  authors_or_organization: Kim and colleagues
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6957442/
+  doi: null
+  source_type: research-article
+  year: 2020
+  used_for: 煎封、还原糖、褐变产物、风味和成品汁液
+
+- id: garlic-pork-2015
+  title: Effect of Fresh Garlic on Lipid Oxidation and Microbiological Changes of Pork Patties during Refrigerated Storage
+  authors_or_organization: Kim and colleagues
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4662226/
+  doi: null
+  source_type: research-article
+  year: 2015
+  used_for: 鲜蒜含硫化合物、切碎后的变化及肉饼挥发物
+
+- id: smoke-aroma-2020
+  title: Characterization of the Key Aroma Compounds in Traditional Hunan Smoke-Cured Pork Leg
+  authors_or_organization: Wang and colleagues
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7231236/
+  doi: null
+  source_type: research-article
+  year: 2020
+  used_for: 烟熏肉中的酚类、羰基和关键气味物质
+
+- id: phosphate-beef-2025
+  title: Influence of Phosphate Marinades on the Quality and Flavor Characteristics of Prepared Beef
+  authors_or_organization: Zhang and colleagues
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11721332/
+  doi: null
+  source_type: research-article
+  year: 2025
+  used_for: 磷酸盐腌料对保水、氧化、风味和质构的情境性影响
