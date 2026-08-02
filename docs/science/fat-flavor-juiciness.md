@@ -34,6 +34,12 @@ citation_ids: [beef-palatability-2020]
 
 “脂肪盖朝上会把汁浇进肉里”没有说明跨组织传质路径。表面脂肪能影响遮蔽、蒸发、滴落和表面风味，但不能默认其大规模深入瘦肉。
 
+## 从脂肪位置连接到 BBQ
+
+[牛胸 flat 与 point](../cuts/brisket.md)、[猪腹](../cuts/pork-belly-ham-hock.md)和[羊肩羊排](../cuts/lamb-shoulder-leg-rack-shank.md)展示了三种不同脂肪布局。用[干热](../methods/dry-heat.md)时要观察滴油、火焰和表面；用[烟熏](../methods/smoking.md)时还要观察脂肪盖对蒸发与烟气沉积的影响；进入[香肠](sausage-science.md)后，脂肪被切成颗粒或微滴，需要蛋白网络稳定。
+
+[外加油与淀粉](../ingredients/fats-starches-phosphates.md)主要改变表面润滑、传热或汁液黏附，[香辛料](../ingredients/spices-aromatics.md)改变脂溶性与挥发性香气，[盐](../ingredients/salt-brines-injection.md)则作用于味道和蛋白。把它们都称为“锁汁”会失去诊断能力。
+
 ## 实践建议
 
 记录修脂前后质量和脂肪盖厚度。评价多汁感时同时记录成品率，不要把两个指标合并成一句“更好吃”。

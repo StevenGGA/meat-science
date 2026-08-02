@@ -49,6 +49,12 @@ evidence_level: context-dependent
 
 设置水对照、调至等盐的醋腌料和同 pH 的柠檬酸溶液，比较表层与中心 pH、成品率和剪切/感官嫩度。
 
+## 从“醋能嫩肉”走到具体边界
+
+在长纤维的[flank 或 skirt](../cuts/beef-plate-flank-skirt-shank.md)上，酸腌不能替代[逆纹切片](../science/muscle-and-tenderness.md)；薄[鸡胸](../cuts/chicken-breast-and-thigh.md)的表层又比整块牛肉更容易过度变化。[结缔组织](../science/connective-tissue.md)和[水、盐、pH](../science/water-salt-ph.md)说明酸化不是单一路径。
+
+酸性酱汁在[直接烧烤](../methods/dry-heat.md)时还会带来表面水分和糖分；若先酸腌再烟熏或煎封，应按[复合方法](../methods/compound-strategies.md)分别控制腌制、擦干和高热阶段。含酒腌料也不能假定酒精会把所有香味带进肉中心。
+
 ## 参考
 
 参见 [不同醋腌牛排研究](../references.md#vinegar-marinade-2022)和 [USDA 烟熏与冷藏腌制安全](../references.md#fsis-smoking)。

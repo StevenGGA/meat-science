@@ -43,6 +43,12 @@ evidence_level: context-dependent
 
 用等厚牛肉片比较 0%、0.2%、0.4% 小苏打，其他上浆材料保持一致；记录处理后 pH、熟后质量、褐变和盲测质构。
 
+## 适用场景与不可外推范围
+
+[鸡肉薄片](../cuts/chicken-breast-and-thigh.md)和薄[猪里脊](../cuts/pork-loin-tenderloin.md)能在短时高热中利用表层 pH 与淀粉层；这不等于整块牛胸或猪肩也该使用相同比例。[水、盐与 pH](../science/water-salt-ph.md)解释保水变化，[褐变](../science/browning-resting.md)解释碱性表面为何更快着色。
+
+上浆通常和[煎炒等干热](../methods/dry-heat.md)绑定，若改成[低温慢煮](../methods/sous-vide.md)或长时湿热，淀粉层和碱暴露的行为会不同。淀粉与油的表面功能可继续阅读[油、淀粉与磷酸盐](fats-starches-phosphates.md)，肉内蛋白的热变化见[加热与蛋白质](../science/heat-and-proteins.md)。
+
 ## 参考
 
 参见 [碳酸氢钠与肌原纤维蛋白凝胶研究](../references.md#bicarbonate-2022)。研究对象和家庭肉片不同，因此具体剂量仍需验证。

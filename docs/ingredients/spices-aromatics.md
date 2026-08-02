@@ -55,6 +55,12 @@ evidence_level: context-dependent
 
 比较同质量鲜蒜、蒜粉和无蒜肉饼，固定盐与熟度，分别评价含硫香、肉香、苦味和总体喜好；不要把嫩度作为预设变化。
 
+## 香辛料如何进入 BBQ 知识网
+
+[羊肩与羊排](../cuts/lamb-shoulder-leg-rack-shank.md)、[猪肩](../cuts/pork-shoulder-and-ribs.md)和[牛胸](../cuts/brisket.md)常使用不同香料组合，但香料选择不能改变切块结构。[脂肪与风味](../science/fat-flavor-juiciness.md)影响脂溶性香气释放，[褐变](../science/browning-resting.md)和高热又会产生新的烘烤气味。
+
+在[烟熏](../methods/smoking.md)中，颗粒大小、rub 湿度和表面干燥共同塑造树皮；在[直接干热](../methods/dry-heat.md)中，细粉香料可能先焦；进入[香肠](../science/sausage-science.md)后，香料会被分散到整个肉糜，但仍需和盐、水及脂肪比例一起计算。
+
 ## 参考
 
 参见 [香辛料对熟牛肉挥发物的研究](../references.md#spice-volatiles-2015)和[鲜蒜猪肉饼研究](../references.md#garlic-pork-2015)。

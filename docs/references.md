@@ -147,3 +147,29 @@ Wang 等，2020。
 
 Zhang 等，2025。
 [PMC 全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11721332/)
+
+## 分割与肉制品标准
+
+<a id="usda-imps-beef-100"></a>
+### USDA IMPS 新鲜牛肉 Series 100
+
+USDA Agricultural Marketing Service，2014。用于牛胴体原始分割、采购切块名称和规格术语。
+[USDA PDF](https://www.ams.usda.gov/sites/default/files/media/IMPS_100_Fresh_Beef%5B1%5D.pdf)
+
+<a id="usda-imps-pork-400"></a>
+### USDA IMPS 新鲜猪肉 Series 400
+
+USDA Agricultural Marketing Service，2014。用于猪胴体原始分割、采购切块名称和规格术语。
+[USDA PDF](https://www.ams.usda.gov/sites/default/files/media/IMPS_400_Fresh_Pork%5B1%5D.pdf)
+
+<a id="usda-imps-sausage-800"></a>
+### USDA IMPS 香肠产品 Series 800
+
+USDA Agricultural Marketing Service。用于香肠肉种配方、鲜制或腌制、熟制、烟熏、肠衣和产品形态分类。
+[USDA PDF](https://www.ams.usda.gov/sites/default/files/media/LSimps800.pdf)
+
+<a id="fsis-sausage-safety"></a>
+### 香肠与食品安全
+
+USDA Food Safety and Inspection Service。用于鲜香肠、熟香肠、烟熏香肠、干与半干香肠的标签和家庭安全边界。
+[USDA FSIS 页面](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/meat-catfish/sausages-and-food-safety)

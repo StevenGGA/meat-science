@@ -36,6 +36,12 @@ citation_ids: [connective-whc-2022, sous-vide-beef-2018]
 
 “胶原越多，久煮后一定越嫩”也不成立；交联更稳定的组织可能难溶，肌纤维又可能在长时高温中失水。
 
+## 从胶原推导具体路线
+
+[牛胸](../cuts/brisket.md)、[猪肩与猪肋](../cuts/pork-shoulder-and-ribs.md)和[羊肩羊腱](../cuts/lamb-shoulder-leg-rack-shank.md)都含较多结缔组织，但尺寸、脂肪和表面积不同。[湿热与压力](../methods/moist-heat.md)提供高湿环境，[烟熏](../methods/smoking.md)提供开放表面，[低温慢煮](../methods/sous-vide.md)则把温度控制与时间拉开；三者不能只按“软化胶原”视为等价。
+
+[酸性腌料](../ingredients/acids-dairy-alcohol.md)多先影响表层，[植物蛋白酶](../ingredients/enzymes.md)可能同时作用于肌肉与结缔蛋白，但剂量和扩散仍有限。任何“嫩化剂”都不能取消肌纤维在加热中的失水成本。
+
 ## 实践建议
 
 高胶原切块同时记录中心温度和在目标区间停留的时间，并用探针阻力、成品率和冷却汤汁凝胶程度作为不同维度的观察。

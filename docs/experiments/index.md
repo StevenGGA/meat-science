@@ -16,4 +16,6 @@ citation_ids: []
 | --- | --- | --- |
 | EXP-001 | [Covered versus uncovered brisket flat](EXP-001-covered-vs-uncovered-brisket/README.md) | 计划中 |
 
-新实验请复制 `_template/`，填写 YAML 与 CSV 后运行验证和指标计算。
+新实验请复制 `_template/`，先定义假设与组别，详见
+[对照实验设计](../protocols/controlled-experiments.md)；
+再按[测量协议](../protocols/measurement.md)填写 YAML 与 CSV，最后运行验证和指标计算。

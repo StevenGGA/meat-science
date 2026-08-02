@@ -27,6 +27,8 @@ citation_ids: [fsis-safe-temperature]
 
 探针尖端进入预计最冷的可食部分；薄肉可从侧面插入。避开骨头、锅面和巨大脂肪缝。大块肉记录环境探针和至少两个肉内位置。
 
+[牛胸 flat 与 point](../cuts/brisket.md)需要分区，[整羊腿](../cuts/lamb-shoulder-leg-rack-shank.md)和大块猪腿需要多点，[鸡胸](../cuts/chicken-breast-and-thigh.md)则常要从侧面插入薄肉。安全终点应对照[即食安全温度](../safety/safe-temperatures.md)，而不是由本协议自行发明。
+
 ## 公式
 
 ```text
@@ -38,3 +40,5 @@ citation_ids: [fsis-safe-temperature]
 ```
 
 质量损失包含水、脂肪和溶出物，不能自动叫作“水分损失”。
+
+将这些原始值写入实验前，先按[对照实验设计](controlled-experiments.md)固定主要结果；入口感受另用[感官评分](sensory-scoring.md)，不要拿成品率替代多汁感。

@@ -46,6 +46,7 @@ nav:
   - 首页: index.md
   - 开始阅读:
       - 阅读方法: getting-started/how-to-read.md
+      - BBQ 理论大师学习路径: getting-started/bbq-mastery-path.md
       - 测量工具: getting-started/measurement-toolkit.md
   - 肉的科学:
       - 总览: science/index.md
@@ -55,18 +56,29 @@ nav:
       - 加热与蛋白质: science/heat-and-proteins.md
       - 脂肪、风味与多汁感: science/fat-flavor-juiciness.md
       - 褐变与静置: science/browning-resting.md
+      - 火、燃料、烟与烤炉控制: science/fire-smoke-pit-control.md
+      - 香肠科学: science/sausage-science.md
   - 切块百科:
       - 切块索引: cuts/index.md
+      - 牛肉完整部位地图: cuts/beef-map.md
       - 牛胸: cuts/brisket.md
       - 牛肩与牛肋: cuts/chuck-and-ribs.md
+      - 牛腰脊、里脊、西冷与后腿: cuts/beef-loin-sirloin-round.md
+      - 牛腹板、腹肉、裙边与牛腱: cuts/beef-plate-flank-skirt-shank.md
+      - 猪肉完整部位地图: cuts/pork-map.md
       - 猪肩与猪肋: cuts/pork-shoulder-and-ribs.md
+      - 猪腰脊、猪排与里脊: cuts/pork-loin-tenderloin.md
+      - 猪腹、鲜火腿与蹄膀: cuts/pork-belly-ham-hock.md
+      - 猪头、颊、耳、尾与蹄: cuts/pork-head-jowl-feet.md
       - 鸡胸与鸡腿: cuts/chicken-breast-and-thigh.md
+      - 羊肩、羊腿、羊排与羊腱: cuts/lamb-shoulder-leg-rack-shank.md
   - 烹饪方法:
       - 方法矩阵: methods/index.md
       - 煎、烤、烧烤与空气炸: methods/dry-heat.md
       - 带盖烤、炖、煮与压力锅: methods/moist-heat.md
       - 烟熏: methods/smoking.md
       - 低温慢煮: methods/sous-vide.md
+      - 复合烹饪策略: methods/compound-strategies.md
   - 调料与处理剂:
       - 成分作用矩阵: ingredients/index.md
       - 盐、盐水与注射: ingredients/salt-brines-injection.md

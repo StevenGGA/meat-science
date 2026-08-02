@@ -34,7 +34,9 @@ collagen_conversion_potential: time-dependent
 
 ## 适合切块
 
-牛胸、牛肋和猪肩适合长时间烟熏。猪肋和鸡腿时间更短。瘦鸡胸需要更严格防止过度失水。
+[牛胸](../cuts/brisket.md)、牛肋和[猪肩](../cuts/pork-shoulder-and-ribs.md)适合长时间烟熏。猪肋和鸡腿时间更短。[瘦鸡胸](../cuts/chicken-breast-and-thigh.md)需要更严格防止过度失水；[香肠](../science/sausage-science.md)还需要独立的绞肉、肠衣和安全模型。
+
+烤炉不是烟盒，而是[火、氧气、燃料和气流](../science/fire-smoke-pit-control.md)组成的控制系统。表面先经历蒸发、烟气沉积，再可能进入[褐变](../science/browning-resting.md)。[腌制盐与烟](../ingredients/curing-salts-and-smoke.md)不能互相替代安全功能；[香辛料颗粒](../ingredients/spices-aromatics.md)和[糖](../ingredients/sugar-browning.md)又会改变树皮与焦化边界。包裹、拆包和转湿热应按[复合策略](compound-strategies.md)的状态信号执行。
 
 ## 失败模式
 

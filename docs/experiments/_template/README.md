@@ -3,7 +3,7 @@ schema_version: 1
 id: experiment-template-readme
 title: 实验模板
 type: guide
-status: published
+status: draft
 summary: 新实验目录的说明、操作顺序和文件职责。
 citation_ids: []
 ---

@@ -46,6 +46,12 @@ evidence_level: well-supported
 
 在等盐肉片上比较 0%、1%、3% 表面糖，统一锅面与中心终点，记录达到相同颜色的时间、苦味、质量损失和锅面残留。
 
+## 糖与 BBQ 阶段怎样配合
+
+[猪肋](../cuts/pork-shoulder-and-ribs.md)的甜酱适合在表面已接近完成时薄刷；[厚牛排](../cuts/beef-loin-sirloin-round.md)通常不需要靠大量糖获得[褐变](../science/browning-resting.md)。在[烟熏](../methods/smoking.md)中，火箱辐射、烟气和长时间共同缩小容错；[火与烤炉控制](../science/fire-smoke-pit-control.md)比“多少度糖会烧”这一句更完整。
+
+[干热](../methods/dry-heat.md)会迅速提高表面温度，[湿热](../methods/moist-heat.md)则先受水分约束。把甜釉放到[复合工艺](../methods/compound-strategies.md)的后段，是在改变暴露时间，不是让糖获得不会焦的特殊性质。
+
 ## 参考
 
 参见 [煎封牛排的褐变、风味和汁液研究](../references.md#searing-beef-2020)。

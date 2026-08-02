@@ -186,3 +186,39 @@
   source_type: research-article
   year: 2025
   used_for: 磷酸盐腌料对保水、氧化、风味和质构的情境性影响
+
+- id: usda-imps-beef-100
+  title: Institutional Meat Purchase Specifications Fresh Beef Series 100
+  authors_or_organization: USDA Agricultural Marketing Service
+  url: https://www.ams.usda.gov/sites/default/files/media/IMPS_100_Fresh_Beef%5B1%5D.pdf
+  doi: null
+  source_type: standard
+  year: 2014
+  used_for: 牛胴体原始分割、采购名称、切块边界与规格术语
+
+- id: usda-imps-pork-400
+  title: Institutional Meat Purchase Specifications Fresh Pork Series 400
+  authors_or_organization: USDA Agricultural Marketing Service
+  url: https://www.ams.usda.gov/sites/default/files/media/IMPS_400_Fresh_Pork%5B1%5D.pdf
+  doi: null
+  source_type: standard
+  year: 2014
+  used_for: 猪胴体原始分割、采购名称、切块边界与规格术语
+
+- id: usda-imps-sausage-800
+  title: Institutional Meat Purchase Specifications Sausage Products Series 800
+  authors_or_organization: USDA Agricultural Marketing Service
+  url: https://www.ams.usda.gov/sites/default/files/media/LSimps800.pdf
+  doi: null
+  source_type: standard
+  year: 1992
+  used_for: 香肠产品类别、肉种配方、肠衣、烟熏、加热与形态术语
+
+- id: fsis-sausage-safety
+  title: Sausages and Food Safety
+  authors_or_organization: USDA Food Safety and Inspection Service
+  url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/meat-catfish/sausages-and-food-safety
+  doi: null
+  source_type: government
+  year: null
+  used_for: 鲜香肠、熟香肠、烟熏香肠、干与半干香肠的安全分类和家庭处理

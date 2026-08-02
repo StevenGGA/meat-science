@@ -50,6 +50,12 @@ evidence_level: well-supported
 
 设置水对照、鲜菠萝汁和经充分加热冷却的同批菠萝汁，控制 pH、盐、时间与肉厚度；比较表层剪切和中心剪切。
 
+## 哪些肉最能暴露酶的双刃剑
+
+[薄鸡胸](../cuts/chicken-breast-and-thigh.md)扩散距离短，最容易出现表层过度水解；[厚牛排](../cuts/beef-loin-sirloin-round.md)可能外软内不变；[羊腿](../cuts/lamb-shoulder-leg-rack-shank.md)则不能把酶处理当作替代逆纹拆分的捷径。[肌肉纤维](../science/muscle-and-tenderness.md)与[胶原](../science/connective-tissue.md)都可能成为蛋白水解对象，但速率并不相同。
+
+酶处理后的肉进入[干热](../methods/dry-heat.md)时仍会发生失水和褐变；若再接长时间[复合烹饪](../methods/compound-strategies.md)，多个软化作用可能累积成糊软。实验必须用无酶对照、统一厚度并记录剂量—时间—温度。
+
 ## 参考
 
 参见 [菠萝蛋白酶牛肉嫩化实验](../references.md#bromelain-2015)。该研究使用已知酶处理条件，不能直接当作任意菠萝汁家庭剂量。
