@@ -38,6 +38,19 @@ collagen_conversion_potential: time-dependent
 
 低温慢煮把环境温度控制得更窄，却没有取消[蛋白质的时间—温度历史](../science/heat-and-proteins.md)或[胶原的时间依赖](../science/connective-tissue.md)。袋内高湿也不保证零失水，[盐处理](../ingredients/salt-brines-injection.md)和原料 pH 仍会改变结果。出袋后要擦干并快速建立表面，完整路线见[低温慢煮后煎封](compound-strategies.md)；安全判断还必须结合[即食温度与时间](../safety/safe-temperatures.md)。
 
+## 研究矩阵怎样读，而不是怎样照抄
+
+<div class="ms-evidence-key" aria-label="数值类型">
+  <span class="ms-evidence-tag ms-evidence-tag--study">研究条件</span>
+</div>
+
+| 研究对象 | 处理矩阵 | 研究观察 | 不能外推的内容 |
+| --- | --- | --- | --- |
+| 牛半腱肌 | 45°C × 3 小时；65°C × 3 小时；45°C 后 65°C、总计 6 小时；75°C × 30 分钟对照 | 比较失水、剪切力、蛋白与胶原溶解 | 未给定厚度、初温与杀菌验证时，不能变成家庭安全表 |
+| 鸡胸与鸡腿，45 只商品肉鸡 | 55°C 或 65°C，各 3/6 小时；75°C 水浴至中心 71°C 对照 | 55°C × 3 小时组烹调损失最低为 9.79%；65°C 组剪切力下降 | 这项品质研究不是 55°C 禽肉家庭即食许可，也不能忽略袋装、厚度和升温段 |
+
+同一“温度 × 时间”在不同肌肉、厚度和初始菌量下不是同一安全过程。研究表用于建立变量和假设；真正的低温禽肉、真空冷藏或 cook-chill 流程需要经验证的杀菌与冷却方案。
+
 ## 失败模式
 
 - 把水浴设定温度当成肉中心已经达到；
@@ -49,3 +62,5 @@ collagen_conversion_potential: time-dependent
 ## 示例协议
 
 将等厚鸡胸在相同水浴温度处理不同时间，记录袋汁、静置后肉重、剪切/感官嫩度和后煎颜色。食品安全方案必须先按厚度和时间验证，不能由实验结果倒推。
+
+研究来源：[牛半腱肌低温长时加热](../references.md#sous-vide-beef-2018)、[鸡胸与鸡腿低温慢煮条件](../references.md#chicken-sous-vide-2023)。熟后不立即食用时，继续阅读[保温、冷却、储存与再加热](../safety/cooling-holding-reheating.md)。

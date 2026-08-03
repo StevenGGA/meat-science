@@ -1,0 +1,1910 @@
+{
+  "schema_version": 1,
+  "categories": [
+    {
+      "id": "root",
+      "title": "决策系统"
+    },
+    {
+      "id": "species",
+      "title": "核心物种"
+    },
+    {
+      "id": "cut",
+      "title": "部位与切块"
+    },
+    {
+      "id": "science",
+      "title": "肉类科学"
+    },
+    {
+      "id": "method",
+      "title": "烹饪方法"
+    },
+    {
+      "id": "ingredient",
+      "title": "调料与处理剂"
+    },
+    {
+      "id": "safety",
+      "title": "安全边界"
+    },
+    {
+      "id": "protocol",
+      "title": "测量与协议"
+    },
+    {
+      "id": "experiment",
+      "title": "实验与证据"
+    },
+    {
+      "id": "diagnosis",
+      "title": "失败诊断"
+    },
+    {
+      "id": "resource",
+      "title": "数据资源"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "bbq-mastery-path",
+      "title": "BBQ 理论大师学习路径",
+      "category": "root",
+      "url": "../../getting-started/bbq-mastery-path/",
+      "summary": "从肌肉材料、部位地图、火与烟、调料化学、复合工艺、安全和实验诊断逐级建立完整 BBQ 理论。",
+      "keywords": [
+        "BBQ",
+        "决策系统",
+        "学习路线",
+        "七站"
+      ],
+      "weight": 2.0,
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "citation_ids": [
+        "usda-imps-beef-100",
+        "usda-imps-pork-400",
+        "fsis-smoking",
+        "fsis-sausage-safety"
+      ]
+    },
+    {
+      "id": "beef-map",
+      "title": "牛肉完整部位地图",
+      "category": "species",
+      "url": "../../cuts/beef-map/",
+      "summary": "以 USDA IMPS 为基线，把牛胴体的原始分割、常见次级切块、结构特征和 BBQ 方法连接起来。",
+      "keywords": [
+        "牛肉",
+        "部位",
+        "原始分割",
+        "beef"
+      ],
+      "weight": 1.4,
+      "x": -226.847,
+      "y": -10.518,
+      "z": 15.294,
+      "citation_ids": [
+        "usda-imps-beef-100"
+      ]
+    },
+    {
+      "id": "pork-map",
+      "title": "猪肉完整部位地图",
+      "category": "species",
+      "url": "../../cuts/pork-map/",
+      "summary": "以 USDA IMPS 为基线，把猪肩、腰、腹、腿、肋、头与修整肉连接到 BBQ 和香肠理论。",
+      "keywords": [
+        "猪肉",
+        "部位",
+        "原始分割",
+        "pork"
+      ],
+      "weight": 1.4,
+      "x": -212.165,
+      "y": 1.529,
+      "z": 35.247,
+      "citation_ids": [
+        "usda-imps-pork-400"
+      ]
+    },
+    {
+      "id": "lamb-map",
+      "title": "羊肉完整部位地图",
+      "category": "species",
+      "url": "../../cuts/lamb-map/",
+      "summary": "以 USDA IMPS Fresh Lamb Series 200 为基线，连接羊肩、颈、架、腰、胸、腿和前后腱。",
+      "keywords": [
+        "羊肉",
+        "部位",
+        "原始分割",
+        "lamb"
+      ],
+      "weight": 1.4,
+      "x": -297.624,
+      "y": -31.976,
+      "z": 58.588,
+      "citation_ids": [
+        "usda-imps-lamb-200"
+      ]
+    },
+    {
+      "id": "chicken-map",
+      "title": "鸡肉完整部位地图",
+      "category": "species",
+      "url": "../../cuts/chicken-map/",
+      "summary": "用 USDA AMS 鸡肉采购规格区分整鸡、胸、翅、腿、腿四分体和八块分割，并连接结构、方法与家庭安全边界。",
+      "keywords": [
+        "鸡肉",
+        "部位",
+        "分割",
+        "chicken"
+      ],
+      "weight": 1.4,
+      "x": -254.329,
+      "y": 5.294,
+      "z": 26.965,
+      "citation_ids": [
+        "usda-ams-fpps-consumer-chicken-2024",
+        "usda-ams-fpps-chicken-parts-2024",
+        "usda-ams-poultry-picture-series",
+        "fsis-chicken-farm-table"
+      ]
+    },
+    {
+      "id": "brisket",
+      "title": "牛胸：flat、point 与整副牛胸",
+      "category": "cut",
+      "url": "../../cuts/brisket/",
+      "summary": "牛胸包含结构和脂肪差异显著的区域，需要分区观察、长时间处理和逆纹切片。",
+      "keywords": [
+        "牛胸",
+        "brisket",
+        "flat",
+        "point"
+      ],
+      "weight": 1.0,
+      "x": -197.941,
+      "y": 129.071,
+      "z": -42.718,
+      "citation_ids": [
+        "connective-whc-2022",
+        "sous-vide-beef-2018",
+        "brisket-endpoint-hold-2025"
+      ]
+    },
+    {
+      "id": "chuck-and-beef-ribs",
+      "title": "牛肩、牛颊、plate ribs 与短肋",
+      "category": "cut",
+      "url": "../../cuts/chuck-and-ribs/",
+      "summary": "比较高使用量牛肉切块中复杂肌肉、骨头、胶原和不同市场切法造成的烹饪差异。",
+      "keywords": [
+        "牛肩",
+        "牛颊",
+        "牛肋",
+        "chuck"
+      ],
+      "weight": 1.0,
+      "x": -161.047,
+      "y": 114.388,
+      "z": -19.0,
+      "citation_ids": [
+        "connective-whc-2022",
+        "beef-palatability-2020"
+      ]
+    },
+    {
+      "id": "beef-loin-sirloin-round",
+      "title": "牛腰脊、里脊、西冷与后腿",
+      "category": "cut",
+      "url": "../../cuts/beef-loin-sirloin-round/",
+      "summary": "区分 strip、tenderloin、top sirloin、tri-tip 与 round 等较瘦或较嫩牛肉的结构和火候策略。",
+      "keywords": [
+        "牛腰脊",
+        "里脊",
+        "西冷",
+        "后腿"
+      ],
+      "weight": 1.0,
+      "x": -209.988,
+      "y": 126.812,
+      "z": -19.376,
+      "citation_ids": [
+        "usda-imps-beef-100",
+        "beef-palatability-2020",
+        "searing-beef-2020"
+      ]
+    },
+    {
+      "id": "beef-plate-flank-skirt-shank",
+      "title": "牛腹板、腹肉、裙边与牛腱",
+      "category": "cut",
+      "url": "../../cuts/beef-plate-flank-skirt-shank/",
+      "summary": "区分 short plate、flank、inside/outside skirt 与 shank 的长纤维、脂肪和结缔组织差异。",
+      "keywords": [
+        "牛腹板",
+        "腹肉",
+        "裙边",
+        "牛腱"
+      ],
+      "weight": 1.0,
+      "x": -185.518,
+      "y": 54.529,
+      "z": -23.894,
+      "citation_ids": [
+        "usda-imps-beef-100",
+        "connective-whc-2022"
+      ]
+    },
+    {
+      "id": "pork-shoulder-and-ribs",
+      "title": "猪肩与猪肋",
+      "category": "cut",
+      "url": "../../cuts/pork-shoulder-and-ribs/",
+      "summary": "猪肩适合长时间胶原管理，猪肋则要求同时控制薄肉、骨间组织、表面和酱汁。",
+      "keywords": [
+        "猪肩",
+        "猪肋",
+        "pulled-pork",
+        "排骨"
+      ],
+      "weight": 1.0,
+      "x": -132.435,
+      "y": 100.459,
+      "z": -75.094,
+      "citation_ids": [
+        "connective-whc-2022",
+        "fsis-safe-temperature"
+      ]
+    },
+    {
+      "id": "pork-loin-tenderloin",
+      "title": "猪腰脊、猪排与里脊",
+      "category": "cut",
+      "url": "../../cuts/pork-loin-tenderloin/",
+      "summary": "区分中心腰脊、肋端、臀端、带骨猪排与里脊，重点管理低脂肌肉的厚度和失水。",
+      "keywords": [
+        "猪腰脊",
+        "猪排",
+        "里脊",
+        "pork-loin"
+      ],
+      "weight": 1.0,
+      "x": -188.153,
+      "y": 95.941,
+      "z": -58.153,
+      "citation_ids": [
+        "usda-imps-pork-400",
+        "heat-chicken-proteins-2021",
+        "fsis-safe-temperature"
+      ]
+    },
+    {
+      "id": "pork-belly-ham-hock",
+      "title": "猪腹、鲜火腿与蹄膀",
+      "category": "cut",
+      "url": "../../cuts/pork-belly-ham-hock/",
+      "summary": "区分五花腹肉、后腿鲜火腿和前后蹄膀，连接脂肪分层、胶原、腌制与复合加热。",
+      "keywords": [
+        "猪腹",
+        "五花",
+        "鲜火腿",
+        "蹄膀"
+      ],
+      "weight": 1.0,
+      "x": -121.518,
+      "y": 133.965,
+      "z": -78.482,
+      "citation_ids": [
+        "usda-imps-pork-400",
+        "connective-whc-2022",
+        "fsis-safe-temperature"
+      ]
+    },
+    {
+      "id": "pork-head-jowl-feet",
+      "title": "猪头、颊、耳、尾与蹄",
+      "category": "cut",
+      "url": "../../cuts/pork-head-jowl-feet/",
+      "summary": "解释猪头部与末端部位中肌肉、皮、脂肪、软骨和胶原的组合，以及适合的分段处理。",
+      "keywords": [
+        "猪头",
+        "猪颊",
+        "猪耳",
+        "猪蹄"
+      ],
+      "weight": 1.0,
+      "x": -134.694,
+      "y": 86.529,
+      "z": -36.318,
+      "citation_ids": [
+        "usda-imps-pork-400",
+        "connective-whc-2022",
+        "fsis-safe-temperature"
+      ]
+    },
+    {
+      "id": "lamb-shoulder-neck-shank",
+      "title": "羊肩、羊颈与羊腱",
+      "category": "cut",
+      "url": "../../cuts/lamb-shoulder-neck-shank/",
+      "summary": "区分多肌群羊肩、肩颈交界和前后羊腱，并用结构、时间与探针阻力决定方法。",
+      "keywords": [
+        "羊肩",
+        "羊颈",
+        "羊腱",
+        "胶原"
+      ],
+      "weight": 1.0,
+      "x": -119.635,
+      "y": 74.482,
+      "z": -32.929,
+      "citation_ids": [
+        "usda-imps-lamb-200",
+        "fsis-lamb-farm-table",
+        "connective-whc-2022"
+      ]
+    },
+    {
+      "id": "lamb-rack-loin-breast",
+      "title": "羊架、羊腰与羊胸",
+      "category": "cut",
+      "url": "../../cuts/lamb-rack-loin-breast/",
+      "summary": "区分 rack、loin、tenderloin、breast ribs 与腹侧修整，避免把所有带肋羊肉都当成同一种羊排。",
+      "keywords": [
+        "羊架",
+        "羊腰",
+        "羊胸",
+        "lamb-rack"
+      ],
+      "weight": 1.0,
+      "x": -203.965,
+      "y": 77.494,
+      "z": -57.4,
+      "citation_ids": [
+        "usda-imps-lamb-200",
+        "fsis-lamb-farm-table",
+        "lamb-muscle-tenderness-2015"
+      ]
+    },
+    {
+      "id": "lamb-leg",
+      "title": "羊腿与内部肌群",
+      "category": "cut",
+      "url": "../../cuts/lamb-leg/",
+      "summary": "把整羊腿拆回 topside、outside、knuckle、sirloin、后腱等不同肌群，分别管理厚度、纹理、温度和方法。",
+      "keywords": [
+        "羊腿",
+        "后腿",
+        "内部肌群",
+        "lamb-leg"
+      ],
+      "weight": 1.0,
+      "x": -187.4,
+      "y": 109.494,
+      "z": -29.165,
+      "citation_ids": [
+        "usda-imps-lamb-200",
+        "fsis-lamb-farm-table",
+        "lamb-muscle-tenderness-2015",
+        "lamb-leg-cooking-2023"
+      ]
+    },
+    {
+      "id": "chicken-breast-wing",
+      "title": "鸡胸、鸡里脊与鸡翅",
+      "category": "cut",
+      "url": "../../cuts/chicken-breast-wing/",
+      "summary": "区分鸡胸大肌、鸡里脊和三段鸡翅，用厚度、表面、中心温度与研究边界控制结果。",
+      "keywords": [
+        "鸡胸",
+        "鸡里脊",
+        "鸡翅",
+        "白肉"
+      ],
+      "weight": 1.0,
+      "x": -195.306,
+      "y": 106.859,
+      "z": -16.741,
+      "citation_ids": [
+        "usda-ams-fpps-consumer-chicken-2024",
+        "usda-ams-poultry-picture-series",
+        "fsis-chicken-farm-table",
+        "chicken-sous-vide-2023",
+        "heat-chicken-proteins-2021"
+      ]
+    },
+    {
+      "id": "chicken-thigh-leg-whole",
+      "title": "鸡腿、腿排与整鸡",
+      "category": "cut",
+      "url": "../../cuts/chicken-thigh-leg-whole/",
+      "summary": "区分鸡大腿、琵琶腿、全腿、腿四分体和整鸡，用多点测温、骨旁几何与公制计划数字控制结果。",
+      "keywords": [
+        "鸡腿",
+        "腿排",
+        "整鸡",
+        "深色肉"
+      ],
+      "weight": 1.0,
+      "x": -162.929,
+      "y": 74.106,
+      "z": 7.729,
+      "citation_ids": [
+        "usda-ams-fpps-consumer-chicken-2024",
+        "usda-ams-fpps-chicken-parts-2024",
+        "fsis-chicken-farm-table",
+        "fsis-stuffing-safety",
+        "chicken-sous-vide-2023"
+      ]
+    },
+    {
+      "id": "muscle-and-tenderness",
+      "title": "肌肉结构与嫩度",
+      "category": "science",
+      "url": "../../science/muscle-and-tenderness/",
+      "summary": "从肌纤维、肌原纤维和肌小节理解肉的纹理、逆纹切片与嫩度测量。",
+      "keywords": [
+        "肌纤维",
+        "纹理",
+        "肌节",
+        "嫩度"
+      ],
+      "weight": 1.15,
+      "x": 47.624,
+      "y": 214.341,
+      "z": 13.518,
+      "citation_ids": [
+        "sarcomere-shear-2013",
+        "beef-palatability-2020"
+      ]
+    },
+    {
+      "id": "connective-tissue",
+      "title": "结缔组织、胶原与明胶",
+      "category": "science",
+      "url": "../../science/connective-tissue/",
+      "summary": "解释胶原不是在某个温度瞬间变成明胶，而是受温度、时间、组织与交联共同控制。",
+      "keywords": [
+        "结缔组织",
+        "胶原",
+        "明胶",
+        "collagen"
+      ],
+      "weight": 1.15,
+      "x": 17.129,
+      "y": 152.976,
+      "z": -16.976,
+      "citation_ids": [
+        "connective-whc-2022",
+        "sous-vide-beef-2018"
+      ]
+    },
+    {
+      "id": "water-salt-ph",
+      "title": "水、盐与 pH",
+      "category": "science",
+      "url": "../../science/water-salt-ph/",
+      "summary": "从蛋白质电荷、离子强度和组织空间理解保水，而不是把腌制简化为单向渗透。",
+      "keywords": [
+        "水",
+        "盐",
+        "pH",
+        "保水"
+      ],
+      "weight": 1.15,
+      "x": -38.965,
+      "y": 218.859,
+      "z": 51.165,
+      "citation_ids": [
+        "salt-myofibrillar-2021",
+        "salt-transport-2022",
+        "bicarbonate-2022"
+      ]
+    },
+    {
+      "id": "heat-and-proteins",
+      "title": "加热与蛋白质",
+      "category": "science",
+      "url": "../../science/heat-and-proteins/",
+      "summary": "解释传热、蛋白质变性、肌纤维收缩和水分损失为何取决于完整温度历史。",
+      "keywords": [
+        "热",
+        "蛋白质",
+        "变性",
+        "温度历史"
+      ],
+      "weight": 1.15,
+      "x": -29.176,
+      "y": 146.576,
+      "z": -1.918,
+      "citation_ids": [
+        "heat-chicken-proteins-2021",
+        "connective-whc-2022",
+        "chicken-sous-vide-2023",
+        "pork-protein-dsc-2006"
+      ]
+    },
+    {
+      "id": "fat-flavor-juiciness",
+      "title": "脂肪、风味与多汁感",
+      "category": "science",
+      "url": "../../science/fat-flavor-juiciness/",
+      "summary": "区分肌内脂肪、肌间脂肪和外部脂肪，并解释脂肪与感官评分不是简单因果直线。",
+      "keywords": [
+        "脂肪",
+        "风味",
+        "多汁感",
+        "氧化"
+      ],
+      "weight": 1.15,
+      "x": 16.0,
+      "y": 142.059,
+      "z": 1.471,
+      "citation_ids": [
+        "beef-palatability-2020"
+      ]
+    },
+    {
+      "id": "browning-and-resting",
+      "title": "褐变与静置",
+      "category": "science",
+      "url": "../../science/browning-resting/",
+      "summary": "把表面干燥、褐变、余热和静置汁液重新分布拆成可测量的问题。",
+      "keywords": [
+        "褐变",
+        "美拉德",
+        "静置",
+        "余热"
+      ],
+      "weight": 1.15,
+      "x": -43.859,
+      "y": 139.047,
+      "z": 52.294,
+      "citation_ids": [
+        "resting-beef-2025"
+      ]
+    },
+    {
+      "id": "fire-smoke-pit-control",
+      "title": "火、燃料、烟与烤炉控制",
+      "category": "science",
+      "url": "../../science/fire-smoke-pit-control/",
+      "summary": "把 BBQ 烤炉理解为热量、氧气、燃料燃烧、烟气流动和食物蒸发共同耦合的控制系统。",
+      "keywords": [
+        "火",
+        "燃料",
+        "烟",
+        "气流"
+      ],
+      "weight": 1.15,
+      "x": -29.553,
+      "y": 159.753,
+      "z": 13.894,
+      "citation_ids": [
+        "fsis-smoking",
+        "smoke-aroma-2020"
+      ]
+    },
+    {
+      "id": "sausage-science",
+      "title": "香肠科学：颗粒、蛋白提取、脂肪、肠衣与安全",
+      "category": "science",
+      "url": "../../science/sausage-science/",
+      "summary": "从肉粒和脂肪的低温绞切，到盐溶蛋白形成黏结，再到灌装、加热、烟熏和冷却，解释香肠为何是一套独立工艺。",
+      "keywords": [
+        "香肠",
+        "蛋白提取",
+        "脂肪",
+        "肠衣"
+      ],
+      "weight": 1.15,
+      "x": -34.447,
+      "y": 174.435,
+      "z": -11.706,
+      "citation_ids": [
+        "usda-imps-sausage-800",
+        "fsis-sausage-safety",
+        "salt-myofibrillar-2021",
+        "fsis-smoking",
+        "fsis-safe-temperature",
+        "fsis-leftovers"
+      ]
+    },
+    {
+      "id": "dry-heat-methods",
+      "title": "煎、烤、烧烤与空气炸",
+      "category": "method",
+      "url": "../../methods/dry-heat/",
+      "summary": "比较接触传导、辐射和强制对流如何控制表面褐变与内部过熟梯度。",
+      "keywords": [
+        "煎",
+        "烤",
+        "烧烤",
+        "空气炸"
+      ],
+      "weight": 1.1,
+      "x": 219.988,
+      "y": 47.753,
+      "z": 26.118,
+      "citation_ids": [
+        "heat-chicken-proteins-2021"
+      ]
+    },
+    {
+      "id": "moist-heat-methods",
+      "title": "带盖烤、炖、煮与压力锅",
+      "category": "method",
+      "url": "../../methods/moist-heat/",
+      "summary": "湿热减少表面蒸发并适合高胶原切块，但温度、扰动和时间仍会影响肌纤维失水。",
+      "keywords": [
+        "炖",
+        "煮",
+        "带盖",
+        "压力锅"
+      ],
+      "weight": 1.1,
+      "x": 188.741,
+      "y": 107.235,
+      "z": -12.282,
+      "citation_ids": [
+        "connective-whc-2022",
+        "fsis-additives"
+      ]
+    },
+    {
+      "id": "smoking",
+      "title": "烟熏",
+      "category": "method",
+      "url": "../../methods/smoking/",
+      "summary": "烟熏同时管理低速加热、蒸发、烟沉积、表面形成与食品安全。",
+      "keywords": [
+        "烟熏",
+        "smoker",
+        "炉温",
+        "bark"
+      ],
+      "weight": 1.1,
+      "x": 169.541,
+      "y": 54.153,
+      "z": -50.306,
+      "citation_ids": [
+        "fsis-smoking",
+        "fsis-safe-temperature"
+      ]
+    },
+    {
+      "id": "sous-vide",
+      "title": "低温慢煮",
+      "category": "method",
+      "url": "../../methods/sous-vide/",
+      "summary": "低温慢煮通过精确水浴和长时间把终温、时间与表面处理分开，但安全不能只看设定温度。",
+      "keywords": [
+        "低温慢煮",
+        "sous-vide",
+        "水浴",
+        "真空"
+      ],
+      "weight": 1.1,
+      "x": 216.976,
+      "y": 69.588,
+      "z": -40.518,
+      "citation_ids": [
+        "sous-vide-beef-2018",
+        "chicken-sous-vide-2023",
+        "fsis-safe-temperature"
+      ]
+    },
+    {
+      "id": "compound-cooking-strategies",
+      "title": "复合烹饪策略与阶段切换",
+      "category": "method",
+      "url": "../../methods/compound-strategies/",
+      "summary": "用状态信号组织煎、烤、烟熏、包裹、湿热、低温慢煮和压力等多阶段工艺，而不是死记时间表。",
+      "keywords": [
+        "复合烹饪",
+        "阶段切换",
+        "包裹",
+        "收尾"
+      ],
+      "weight": 1.1,
+      "x": 166.153,
+      "y": 139.235,
+      "z": -35.624,
+      "citation_ids": [
+        "searing-beef-2020",
+        "sous-vide-beef-2018",
+        "fsis-smoking"
+      ]
+    },
+    {
+      "id": "salt-brines-injection",
+      "title": "盐、盐水、干腌与注射",
+      "category": "ingredient",
+      "url": "../../ingredients/salt-brines-injection/",
+      "summary": "氯化钠既是味觉物质也是影响肌原纤维蛋白和传质的处理剂，应用方式决定分布速度。",
+      "keywords": [
+        "盐",
+        "盐水",
+        "干腌",
+        "注射"
+      ],
+      "weight": 1.0,
+      "x": 268.859,
+      "y": -122.247,
+      "z": 33.306,
+      "citation_ids": [
+        "salt-myofibrillar-2021",
+        "salt-transport-2022",
+        "fsis-additives",
+        "chicken-salt-dose-2013"
+      ]
+    },
+    {
+      "id": "acids-dairy-alcohol",
+      "title": "酸、乳制品与酒",
+      "category": "ingredient",
+      "url": "../../ingredients/acids-dairy-alcohol/",
+      "summary": "醋、柑橘、酸奶和酒是复杂腌料，酸能改变 pH 和表层蛋白，但嫩化并非必然或均匀。",
+      "keywords": [
+        "酸",
+        "乳制品",
+        "酒",
+        "腌料"
+      ],
+      "weight": 1.0,
+      "x": 263.212,
+      "y": -39.047,
+      "z": 53.259,
+      "citation_ids": [
+        "vinegar-marinade-2022",
+        "fsis-smoking"
+      ]
+    },
+    {
+      "id": "alkaline-velveting",
+      "title": "碱、小苏打与中式上浆",
+      "category": "ingredient",
+      "url": "../../ingredients/alkaline-velveting/",
+      "summary": "碳酸氢钠提高 pH 并改变表层蛋白与保水，上浆则再叠加淀粉、蛋清或油形成的表面层。",
+      "keywords": [
+        "碱",
+        "小苏打",
+        "上浆",
+        "velveting"
+      ],
+      "weight": 1.0,
+      "x": 259.824,
+      "y": -106.812,
+      "z": 67.565,
+      "citation_ids": [
+        "bicarbonate-2022"
+      ]
+    },
+    {
+      "id": "plant-proteases",
+      "title": "菠萝、木瓜、猕猴桃、无花果与姜的蛋白酶",
+      "category": "ingredient",
+      "url": "../../ingredients/enzymes/",
+      "summary": "植物蛋白酶能真实水解肉蛋白，但酶活、剂量、温度、时间和扩散共同决定嫩化或糊软。",
+      "keywords": [
+        "菠萝",
+        "木瓜",
+        "蛋白酶",
+        "嫩肉"
+      ],
+      "weight": 1.0,
+      "x": 186.788,
+      "y": -30.388,
+      "z": 9.588,
+      "citation_ids": [
+        "bromelain-2015"
+      ]
+    },
+    {
+      "id": "sugar-and-browning",
+      "title": "糖、蜂蜜、糖蜜与褐变",
+      "category": "ingredient",
+      "url": "../../ingredients/sugar-browning/",
+      "summary": "糖主要改变甜味、黏度和表面反应，高温下既能增加烤香和颜色，也会提高烧焦风险。",
+      "keywords": [
+        "糖",
+        "蜂蜜",
+        "糖蜜",
+        "褐变"
+      ],
+      "weight": 1.0,
+      "x": 214.271,
+      "y": -74.435,
+      "z": 62.671,
+      "citation_ids": [
+        "searing-beef-2020"
+      ]
+    },
+    {
+      "id": "umami-and-fermented-sauces",
+      "title": "MSG、酱油、鱼露、蚝油与发酵酱料",
+      "category": "ingredient",
+      "url": "../../ingredients/umami-fermented-sauces/",
+      "summary": "鲜味材料常同时带来盐、糖、酸和发酵香气；增强风味不等于嫩化或保水。",
+      "keywords": [
+        "MSG",
+        "酱油",
+        "味噌",
+        "鲜味"
+      ],
+      "weight": 1.0,
+      "x": 203.729,
+      "y": -47.329,
+      "z": 14.106,
+      "citation_ids": [
+        "fda-msg",
+        "salt-myofibrillar-2021"
+      ]
+    },
+    {
+      "id": "spices-and-aromatics",
+      "title": "黑胡椒、辣椒、花椒、蒜、洋葱、姜与香草",
+      "category": "ingredient",
+      "url": "../../ingredients/spices-aromatics/",
+      "summary": "大多数香辛料首先改变气味、味觉与刺激感；少数如鲜姜还可能含有蛋白酶。",
+      "keywords": [
+        "香辛料",
+        "胡椒",
+        "蒜",
+        "香草"
+      ],
+      "weight": 1.0,
+      "x": 241.753,
+      "y": -29.259,
+      "z": 49.494,
+      "citation_ids": [
+        "spice-volatiles-2015",
+        "garlic-pork-2015"
+      ]
+    },
+    {
+      "id": "fats-starches-phosphates",
+      "title": "油、黄油、淀粉、蛋清与磷酸盐",
+      "category": "ingredient",
+      "url": "../../ingredients/fats-starches-phosphates/",
+      "summary": "油脂和浆衣主要改变表面与感官，磷酸盐则能影响肉蛋白功能但受法规和剂量约束。",
+      "keywords": [
+        "油脂",
+        "淀粉",
+        "蛋清",
+        "磷酸盐"
+      ],
+      "weight": 1.0,
+      "x": 212.012,
+      "y": -29.259,
+      "z": 45.353,
+      "citation_ids": [
+        "phosphate-beef-2025",
+        "fsis-additives"
+      ]
+    },
+    {
+      "id": "curing-salts-and-smoke",
+      "title": "亚硝酸盐腌制盐、烟与液体烟",
+      "category": "ingredient",
+      "url": "../../ingredients/curing-salts-and-smoke/",
+      "summary": "腌制盐和烟影响色泽、风味与特定加工安全，但需要法规化配方，不能从普通调味逻辑推导。",
+      "keywords": [
+        "亚硝酸盐",
+        "腌制盐",
+        "液体烟",
+        "curing"
+      ],
+      "weight": 1.0,
+      "x": 243.259,
+      "y": -115.847,
+      "z": 37.824,
+      "citation_ids": [
+        "fsis-additives",
+        "fsis-smoking",
+        "smoke-aroma-2020"
+      ]
+    },
+    {
+      "id": "safe-temperatures",
+      "title": "家庭即食肉类的安全温度",
+      "category": "safety",
+      "url": "../../safety/safe-temperatures/",
+      "summary": "汇总 USDA 家庭即食最低中心温度，并解释安全终点与理想口感终点是不同概念。",
+      "keywords": [
+        "安全温度",
+        "中心温度",
+        "绞肉",
+        "禽肉"
+      ],
+      "weight": 1.2,
+      "x": 70.412,
+      "y": -233.906,
+      "z": -25.776,
+      "citation_ids": [
+        "fsis-safe-temperature",
+        "fsis-food-thermometers",
+        "fsis-leftovers"
+      ]
+    },
+    {
+      "id": "cooling-holding-reheating",
+      "title": "保温、冷却、储存与再加热",
+      "category": "safety",
+      "url": "../../safety/cooling-holding-reheating/",
+      "summary": "分开说明家庭剩菜指南与零售食品规范，并用实际中心温度曲线管理大块 BBQ 的冷却和再加热。",
+      "keywords": [
+        "冷却",
+        "保温",
+        "储存",
+        "再加热"
+      ],
+      "weight": 1.2,
+      "x": 39.165,
+      "y": -170.282,
+      "z": -77.729,
+      "citation_ids": [
+        "fsis-leftovers",
+        "fda-food-code-2022",
+        "fsis-safe-temperature"
+      ]
+    },
+    {
+      "id": "high-risk-processes",
+      "title": "高风险处理边界",
+      "category": "safety",
+      "url": "../../safety/high-risk-processes/",
+      "summary": "说明低温慢煮、真空包装、亚硝酸盐、烟熏、发酵和长期保存不能从普通调味经验自行推导。",
+      "keywords": [
+        "高风险",
+        "腌制",
+        "真空",
+        "发酵"
+      ],
+      "weight": 1.2,
+      "x": 23.729,
+      "y": -209.059,
+      "z": 5.471,
+      "citation_ids": [
+        "fsis-smoking",
+        "fsis-additives",
+        "fsis-safe-temperature"
+      ]
+    },
+    {
+      "id": "measurement-toolkit",
+      "title": "家庭测量工具",
+      "category": "protocol",
+      "url": "../../getting-started/measurement-toolkit/",
+      "summary": "用少量常见工具记录质量、厚度、温度、时间和感官结果。",
+      "keywords": [
+        "温度计",
+        "秤",
+        "卡尺",
+        "工具"
+      ],
+      "weight": 1.0,
+      "x": -146.976,
+      "y": -232.729,
+      "z": 58.741,
+      "citation_ids": [
+        "fsis-safe-temperature"
+      ]
+    },
+    {
+      "id": "measurement-protocol",
+      "title": "质量、尺寸与温度测量",
+      "category": "protocol",
+      "url": "../../protocols/measurement/",
+      "summary": "定义家庭实验中原始质量、尺寸、温度位置、烹饪损失和成品率的可复现记录方式。",
+      "keywords": [
+        "质量",
+        "尺寸",
+        "温度",
+        "校验"
+      ],
+      "weight": 1.0,
+      "x": -60.388,
+      "y": -177.765,
+      "z": 88.482,
+      "citation_ids": [
+        "fsis-safe-temperature",
+        "fsis-food-thermometers"
+      ]
+    },
+    {
+      "id": "sensory-scoring",
+      "title": "感官评分协议",
+      "category": "protocol",
+      "url": "../../protocols/sensory-scoring/",
+      "summary": "用锚定量表、盲码、随机顺序和独立维度减少“更好吃”总分造成的混淆。",
+      "keywords": [
+        "感官",
+        "嫩度",
+        "多汁感",
+        "盲测"
+      ],
+      "weight": 1.0,
+      "x": -69.047,
+      "y": -184.541,
+      "z": 59.494,
+      "citation_ids": [
+        "beef-palatability-2020",
+        "sarcomere-shear-2013"
+      ]
+    },
+    {
+      "id": "controlled-experiment-protocol",
+      "title": "对照实验设计",
+      "category": "protocol",
+      "url": "../../protocols/controlled-experiments/",
+      "summary": "用假设、处理组、随机化、重复和预先定义指标把一次烹饪变成可解释实验。",
+      "keywords": [
+        "对照实验",
+        "变量",
+        "重复",
+        "假设"
+      ],
+      "weight": 1.0,
+      "x": -67.918,
+      "y": -188.682,
+      "z": 10.176,
+      "citation_ids": []
+    },
+    {
+      "id": "common-experiments",
+      "title": "十二个可复现实验",
+      "category": "experiment",
+      "url": "../../examples/common-experiments/",
+      "summary": "用家庭设备验证盐、酸、酶、糖、MSG、静置、切片和烹饪环境的常见说法。",
+      "keywords": [
+        "可复现实验",
+        "对照",
+        "腌料",
+        "静置"
+      ],
+      "weight": 1.0,
+      "x": -226.212,
+      "y": -177.729,
+      "z": 9.447,
+      "citation_ids": [
+        "resting-beef-2025",
+        "bromelain-2015",
+        "vinegar-marinade-2022",
+        "searing-beef-2020"
+      ]
+    },
+    {
+      "id": "exp-001-readme",
+      "title": "EXP-001 带盖与不带盖牛胸",
+      "category": "experiment",
+      "url": "../../experiments/EXP-001-covered-vs-uncovered-brisket/",
+      "summary": "比较烹饪环境对牛胸 flat 成品率、表面、嫩度和多汁感的影响。",
+      "keywords": [
+        "EXP-001",
+        "牛胸",
+        "带盖",
+        "失重"
+      ],
+      "weight": 1.0,
+      "x": -233.365,
+      "y": -91.518,
+      "z": -58.318,
+      "citation_ids": [
+        "connective-whc-2022",
+        "resting-beef-2025"
+      ]
+    },
+    {
+      "id": "example-index",
+      "title": "常见问题与例子",
+      "category": "diagnosis",
+      "url": "../../examples/",
+      "summary": "把家庭做肉中常见的失败现象映射到可能机制、应测变量和下一次改动。",
+      "keywords": [
+        "失败诊断",
+        "柴",
+        "韧",
+        "树皮"
+      ],
+      "weight": 1.0,
+      "x": -228.4,
+      "y": -91.118,
+      "z": 78.894,
+      "citation_ids": []
+    },
+    {
+      "id": "numeric-facts",
+      "title": "数值事实索引",
+      "category": "resource",
+      "url": "../../getting-started/numeric-facts/",
+      "summary": "集中列出带适用范围、来源和不可外推边界的安全、研究与实践数值。",
+      "keywords": [
+        "数值",
+        "安全底线",
+        "研究条件",
+        "公制"
+      ],
+      "weight": 1.0,
+      "x": 54.718,
+      "y": -89.376,
+      "z": 167.824,
+      "citation_ids": [
+        "fsis-safe-temperature",
+        "fsis-leftovers",
+        "fda-food-code-2022",
+        "fsis-smoking",
+        "fsis-food-thermometers",
+        "pork-protein-dsc-2006",
+        "chicken-salt-dose-2013",
+        "brisket-endpoint-hold-2025"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "route-includes-beef-map",
+      "source": "bbq-mastery-path",
+      "target": "beef-map",
+      "relation": "includes_topic",
+      "relation_label": "学习路线包含",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "七站学习路线的物种入口。",
+      "note": "来源页面显式链接该条目。",
+      "source_url": "../../getting-started/bbq-mastery-path/",
+      "citation_ids": []
+    },
+    {
+      "id": "route-includes-pork-map",
+      "source": "bbq-mastery-path",
+      "target": "pork-map",
+      "relation": "includes_topic",
+      "relation_label": "学习路线包含",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "七站学习路线的物种入口。",
+      "note": "来源页面显式链接该条目。",
+      "source_url": "../../getting-started/bbq-mastery-path/",
+      "citation_ids": []
+    },
+    {
+      "id": "route-includes-lamb-map",
+      "source": "bbq-mastery-path",
+      "target": "lamb-map",
+      "relation": "includes_topic",
+      "relation_label": "学习路线包含",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "七站学习路线的物种入口。",
+      "note": "来源页面显式链接该条目。",
+      "source_url": "../../getting-started/bbq-mastery-path/",
+      "citation_ids": []
+    },
+    {
+      "id": "route-includes-chicken-map",
+      "source": "bbq-mastery-path",
+      "target": "chicken-map",
+      "relation": "includes_topic",
+      "relation_label": "学习路线包含",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "七站学习路线的物种入口。",
+      "note": "来源页面显式链接该条目。",
+      "source_url": "../../getting-started/bbq-mastery-path/",
+      "citation_ids": []
+    },
+    {
+      "id": "route-includes-muscle",
+      "source": "bbq-mastery-path",
+      "target": "muscle-and-tenderness",
+      "relation": "includes_topic",
+      "relation_label": "学习路线包含",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "学习路线中的基础结构主题。",
+      "note": "来源页面显式链接该条目。",
+      "source_url": "../../getting-started/bbq-mastery-path/",
+      "citation_ids": []
+    },
+    {
+      "id": "route-includes-connective",
+      "source": "bbq-mastery-path",
+      "target": "connective-tissue",
+      "relation": "includes_topic",
+      "relation_label": "学习路线包含",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "学习路线中的结缔组织主题。",
+      "note": "来源页面显式链接该条目。",
+      "source_url": "../../getting-started/bbq-mastery-path/",
+      "citation_ids": []
+    },
+    {
+      "id": "route-includes-water-salt",
+      "source": "bbq-mastery-path",
+      "target": "water-salt-ph",
+      "relation": "includes_topic",
+      "relation_label": "学习路线包含",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "学习路线中的保水与调味主题。",
+      "note": "来源页面显式链接该条目。",
+      "source_url": "../../getting-started/bbq-mastery-path/",
+      "citation_ids": []
+    },
+    {
+      "id": "route-includes-heat",
+      "source": "bbq-mastery-path",
+      "target": "heat-and-proteins",
+      "relation": "includes_topic",
+      "relation_label": "学习路线包含",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "学习路线中的温度历史主题。",
+      "note": "来源页面显式链接该条目。",
+      "source_url": "../../getting-started/bbq-mastery-path/",
+      "citation_ids": []
+    },
+    {
+      "id": "route-includes-fat",
+      "source": "bbq-mastery-path",
+      "target": "fat-flavor-juiciness",
+      "relation": "includes_topic",
+      "relation_label": "学习路线包含",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "学习路线中的脂肪与感官主题。",
+      "note": "来源页面显式链接该条目。",
+      "source_url": "../../getting-started/bbq-mastery-path/",
+      "citation_ids": []
+    },
+    {
+      "id": "route-includes-browning",
+      "source": "bbq-mastery-path",
+      "target": "browning-and-resting",
+      "relation": "includes_topic",
+      "relation_label": "学习路线包含",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "学习路线中的表面与静置主题。",
+      "note": "来源页面显式链接该条目。",
+      "source_url": "../../getting-started/bbq-mastery-path/",
+      "citation_ids": []
+    },
+    {
+      "id": "route-includes-fire-smoke",
+      "source": "bbq-mastery-path",
+      "target": "fire-smoke-pit-control",
+      "relation": "includes_topic",
+      "relation_label": "学习路线包含",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "学习路线中的燃烧与气流主题。",
+      "note": "来源页面显式链接该条目。",
+      "source_url": "../../getting-started/bbq-mastery-path/",
+      "citation_ids": []
+    },
+    {
+      "id": "route-includes-sausage",
+      "source": "bbq-mastery-path",
+      "target": "sausage-science",
+      "relation": "includes_topic",
+      "relation_label": "学习路线包含",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "学习路线中的肉制品结构主题。",
+      "note": "来源页面显式链接该条目。",
+      "source_url": "../../getting-started/bbq-mastery-path/",
+      "citation_ids": []
+    },
+    {
+      "id": "route-includes-dry-heat",
+      "source": "bbq-mastery-path",
+      "target": "dry-heat-methods",
+      "relation": "includes_topic",
+      "relation_label": "学习路线包含",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "学习路线中的干热方法主题。",
+      "note": "来源页面显式链接该条目。",
+      "source_url": "../../getting-started/bbq-mastery-path/",
+      "citation_ids": []
+    },
+    {
+      "id": "route-includes-moist-heat",
+      "source": "bbq-mastery-path",
+      "target": "moist-heat-methods",
+      "relation": "includes_topic",
+      "relation_label": "学习路线包含",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "学习路线中的湿热方法主题。",
+      "note": "来源页面显式链接该条目。",
+      "source_url": "../../getting-started/bbq-mastery-path/",
+      "citation_ids": []
+    },
+    {
+      "id": "route-includes-smoking",
+      "source": "bbq-mastery-path",
+      "target": "smoking",
+      "relation": "includes_topic",
+      "relation_label": "学习路线包含",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "学习路线中的烟熏方法主题。",
+      "note": "来源页面显式链接该条目。",
+      "source_url": "../../getting-started/bbq-mastery-path/",
+      "citation_ids": []
+    },
+    {
+      "id": "route-includes-sous-vide",
+      "source": "bbq-mastery-path",
+      "target": "sous-vide",
+      "relation": "includes_topic",
+      "relation_label": "学习路线包含",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "学习路线中的低温慢煮主题。",
+      "note": "来源页面显式链接该条目。",
+      "source_url": "../../getting-started/bbq-mastery-path/",
+      "citation_ids": []
+    },
+    {
+      "id": "route-includes-compound",
+      "source": "bbq-mastery-path",
+      "target": "compound-cooking-strategies",
+      "relation": "includes_topic",
+      "relation_label": "学习路线包含",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "学习路线中的阶段切换主题。",
+      "note": "来源页面显式链接该条目。",
+      "source_url": "../../getting-started/bbq-mastery-path/",
+      "citation_ids": []
+    },
+    {
+      "id": "route-includes-high-risk",
+      "source": "bbq-mastery-path",
+      "target": "high-risk-processes",
+      "relation": "includes_topic",
+      "relation_label": "学习路线包含",
+      "claim_class": "safety",
+      "claim_label": "安全规则",
+      "scope": "学习路线明确要求另查安全边界。",
+      "note": "来源页面显式链接该条目。",
+      "source_url": "../../getting-started/bbq-mastery-path/",
+      "citation_ids": []
+    },
+    {
+      "id": "route-includes-measurement",
+      "source": "bbq-mastery-path",
+      "target": "measurement-protocol",
+      "relation": "includes_topic",
+      "relation_label": "学习路线包含",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "毕业项目所需的测量协议。",
+      "note": "来源页面显式链接该条目。",
+      "source_url": "../../getting-started/bbq-mastery-path/",
+      "citation_ids": []
+    },
+    {
+      "id": "route-includes-sensory",
+      "source": "bbq-mastery-path",
+      "target": "sensory-scoring",
+      "relation": "includes_topic",
+      "relation_label": "学习路线包含",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "毕业项目所需的感官协议。",
+      "note": "来源页面显式链接该条目。",
+      "source_url": "../../getting-started/bbq-mastery-path/",
+      "citation_ids": []
+    },
+    {
+      "id": "route-includes-controlled-experiment",
+      "source": "bbq-mastery-path",
+      "target": "controlled-experiment-protocol",
+      "relation": "includes_topic",
+      "relation_label": "学习路线包含",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "毕业项目所需的实验设计协议。",
+      "note": "来源页面显式链接该条目。",
+      "source_url": "../../getting-started/bbq-mastery-path/",
+      "citation_ids": []
+    },
+    {
+      "id": "beef-map-indexes-brisket",
+      "source": "beef-map",
+      "target": "brisket",
+      "relation": "indexes",
+      "relation_label": "索引条目",
+      "claim_class": "taxonomy",
+      "claim_label": "分类关系",
+      "scope": "牛胴体部位体系中的牛胸条目。",
+      "note": "地图页面按采购分割标准链接条目。",
+      "source_url": "../../cuts/beef-map/",
+      "citation_ids": [
+        "usda-imps-beef-100"
+      ]
+    },
+    {
+      "id": "beef-map-indexes-chuck-ribs",
+      "source": "beef-map",
+      "target": "chuck-and-beef-ribs",
+      "relation": "indexes",
+      "relation_label": "索引条目",
+      "claim_class": "taxonomy",
+      "claim_label": "分类关系",
+      "scope": "牛胴体部位体系中的肩颈与肋部条目。",
+      "note": "地图页面按采购分割标准链接条目。",
+      "source_url": "../../cuts/beef-map/",
+      "citation_ids": [
+        "usda-imps-beef-100"
+      ]
+    },
+    {
+      "id": "beef-map-indexes-loin-round",
+      "source": "beef-map",
+      "target": "beef-loin-sirloin-round",
+      "relation": "indexes",
+      "relation_label": "索引条目",
+      "claim_class": "taxonomy",
+      "claim_label": "分类关系",
+      "scope": "牛胴体部位体系中的腰脊与后腿条目。",
+      "note": "地图页面按采购分割标准链接条目。",
+      "source_url": "../../cuts/beef-map/",
+      "citation_ids": [
+        "usda-imps-beef-100"
+      ]
+    },
+    {
+      "id": "beef-map-indexes-plate-flank",
+      "source": "beef-map",
+      "target": "beef-plate-flank-skirt-shank",
+      "relation": "indexes",
+      "relation_label": "索引条目",
+      "claim_class": "taxonomy",
+      "claim_label": "分类关系",
+      "scope": "牛胴体部位体系中的腹板与牛腱条目。",
+      "note": "地图页面按采购分割标准链接条目。",
+      "source_url": "../../cuts/beef-map/",
+      "citation_ids": [
+        "usda-imps-beef-100"
+      ]
+    },
+    {
+      "id": "pork-map-indexes-shoulder-ribs",
+      "source": "pork-map",
+      "target": "pork-shoulder-and-ribs",
+      "relation": "indexes",
+      "relation_label": "索引条目",
+      "claim_class": "taxonomy",
+      "claim_label": "分类关系",
+      "scope": "猪胴体部位体系中的肩与肋条目。",
+      "note": "地图页面按采购分割标准链接条目。",
+      "source_url": "../../cuts/pork-map/",
+      "citation_ids": [
+        "usda-imps-pork-400"
+      ]
+    },
+    {
+      "id": "pork-map-indexes-loin",
+      "source": "pork-map",
+      "target": "pork-loin-tenderloin",
+      "relation": "indexes",
+      "relation_label": "索引条目",
+      "claim_class": "taxonomy",
+      "claim_label": "分类关系",
+      "scope": "猪胴体部位体系中的腰脊条目。",
+      "note": "地图页面按采购分割标准链接条目。",
+      "source_url": "../../cuts/pork-map/",
+      "citation_ids": [
+        "usda-imps-pork-400"
+      ]
+    },
+    {
+      "id": "pork-map-indexes-belly-ham",
+      "source": "pork-map",
+      "target": "pork-belly-ham-hock",
+      "relation": "indexes",
+      "relation_label": "索引条目",
+      "claim_class": "taxonomy",
+      "claim_label": "分类关系",
+      "scope": "猪胴体部位体系中的腹部与腿部条目。",
+      "note": "地图页面按采购分割标准链接条目。",
+      "source_url": "../../cuts/pork-map/",
+      "citation_ids": [
+        "usda-imps-pork-400"
+      ]
+    },
+    {
+      "id": "pork-map-indexes-head-feet",
+      "source": "pork-map",
+      "target": "pork-head-jowl-feet",
+      "relation": "indexes",
+      "relation_label": "索引条目",
+      "claim_class": "taxonomy",
+      "claim_label": "分类关系",
+      "scope": "猪胴体部位体系中的头颊与蹄部条目。",
+      "note": "地图页面按采购分割标准链接条目。",
+      "source_url": "../../cuts/pork-map/",
+      "citation_ids": [
+        "usda-imps-pork-400"
+      ]
+    },
+    {
+      "id": "lamb-map-indexes-shoulder-shank",
+      "source": "lamb-map",
+      "target": "lamb-shoulder-neck-shank",
+      "relation": "indexes",
+      "relation_label": "索引条目",
+      "claim_class": "taxonomy",
+      "claim_label": "分类关系",
+      "scope": "羊胴体部位体系中的肩颈与羊腱条目。",
+      "note": "地图页面按采购分割标准链接条目。",
+      "source_url": "../../cuts/lamb-map/",
+      "citation_ids": [
+        "usda-imps-lamb-200"
+      ]
+    },
+    {
+      "id": "lamb-map-indexes-rack-loin",
+      "source": "lamb-map",
+      "target": "lamb-rack-loin-breast",
+      "relation": "indexes",
+      "relation_label": "索引条目",
+      "claim_class": "taxonomy",
+      "claim_label": "分类关系",
+      "scope": "羊胴体部位体系中的羊架与腰胸条目。",
+      "note": "地图页面按采购分割标准链接条目。",
+      "source_url": "../../cuts/lamb-map/",
+      "citation_ids": [
+        "usda-imps-lamb-200"
+      ]
+    },
+    {
+      "id": "lamb-map-indexes-leg",
+      "source": "lamb-map",
+      "target": "lamb-leg",
+      "relation": "indexes",
+      "relation_label": "索引条目",
+      "claim_class": "taxonomy",
+      "claim_label": "分类关系",
+      "scope": "羊胴体部位体系中的后腿条目。",
+      "note": "地图页面按采购分割标准链接条目。",
+      "source_url": "../../cuts/lamb-map/",
+      "citation_ids": [
+        "usda-imps-lamb-200"
+      ]
+    },
+    {
+      "id": "chicken-map-indexes-breast-wing",
+      "source": "chicken-map",
+      "target": "chicken-breast-wing",
+      "relation": "indexes",
+      "relation_label": "索引条目",
+      "claim_class": "taxonomy",
+      "claim_label": "分类关系",
+      "scope": "鸡分割体系中的胸肉与鸡翅条目。",
+      "note": "地图页面按采购与分割资料链接条目。",
+      "source_url": "../../cuts/chicken-map/",
+      "citation_ids": [
+        "usda-ams-fpps-consumer-chicken-2024"
+      ]
+    },
+    {
+      "id": "chicken-map-indexes-thigh-whole",
+      "source": "chicken-map",
+      "target": "chicken-thigh-leg-whole",
+      "relation": "indexes",
+      "relation_label": "索引条目",
+      "claim_class": "taxonomy",
+      "claim_label": "分类关系",
+      "scope": "鸡分割体系中的腿部与整鸡条目。",
+      "note": "地图页面按采购与分割资料链接条目。",
+      "source_url": "../../cuts/chicken-map/",
+      "citation_ids": [
+        "usda-ams-fpps-consumer-chicken-2024"
+      ]
+    },
+    {
+      "id": "salt-modifies-water-salt-ph",
+      "source": "salt-brines-injection",
+      "target": "water-salt-ph",
+      "relation": "modifies",
+      "relation_label": "影响机制",
+      "claim_class": "mechanism",
+      "claim_label": "机制关系",
+      "scope": "氯化钠浓度、扩散与肌肉蛋白保水的条件关系。",
+      "note": "不把盐水浓度等同于组织最终盐度。",
+      "source_url": "../../ingredients/salt-brines-injection/",
+      "citation_ids": [
+        "salt-myofibrillar-2021",
+        "salt-transport-2022"
+      ]
+    },
+    {
+      "id": "acids-modify-water-salt-ph",
+      "source": "acids-dairy-alcohol",
+      "target": "water-salt-ph",
+      "relation": "modifies",
+      "relation_label": "影响机制",
+      "claim_class": "mechanism",
+      "claim_label": "机制关系",
+      "scope": "酸性腌料对近表层 pH 与蛋白状态的影响。",
+      "note": "不外推为整块肉均匀变嫩。",
+      "source_url": "../../ingredients/acids-dairy-alcohol/",
+      "citation_ids": [
+        "vinegar-marinade-2022"
+      ]
+    },
+    {
+      "id": "alkaline-modifies-water-salt-ph",
+      "source": "alkaline-velveting",
+      "target": "water-salt-ph",
+      "relation": "modifies",
+      "relation_label": "影响机制",
+      "claim_class": "mechanism",
+      "claim_label": "机制关系",
+      "scope": "碳酸氢盐改变 pH 与保水环境的处理。",
+      "note": "只适用于页面说明的剂量与处理边界。",
+      "source_url": "../../ingredients/alkaline-velveting/",
+      "citation_ids": [
+        "bicarbonate-2022"
+      ]
+    },
+    {
+      "id": "proteases-modify-muscle",
+      "source": "plant-proteases",
+      "target": "muscle-and-tenderness",
+      "relation": "modifies",
+      "relation_label": "影响机制",
+      "claim_class": "mechanism",
+      "claim_label": "机制关系",
+      "scope": "植物蛋白酶对近表层蛋白结构与嫩度的影响。",
+      "note": "过量或过久可能造成表层糊化。",
+      "source_url": "../../ingredients/enzymes/",
+      "citation_ids": [
+        "bromelain-2015"
+      ]
+    },
+    {
+      "id": "sugar-modifies-browning",
+      "source": "sugar-and-browning",
+      "target": "browning-and-resting",
+      "relation": "modifies",
+      "relation_label": "影响机制",
+      "claim_class": "mechanism",
+      "claim_label": "机制关系",
+      "scope": "糖类参与表面颜色与风味形成的条件关系。",
+      "note": "不把加糖写成所有褐变的必要条件。",
+      "source_url": "../../ingredients/sugar-browning/",
+      "citation_ids": [
+        "searing-beef-2020"
+      ]
+    },
+    {
+      "id": "umami-modifies-salt-accounting",
+      "source": "umami-and-fermented-sauces",
+      "target": "salt-brines-injection",
+      "relation": "modifies",
+      "relation_label": "影响机制",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "发酵酱料带入盐、水与其他溶质时的配方核算。",
+      "note": "关系仅表示需要拆分计算，不表示统一配方。",
+      "source_url": "../../ingredients/umami-fermented-sauces/",
+      "citation_ids": [
+        "salt-myofibrillar-2021"
+      ]
+    },
+    {
+      "id": "spices-used-in-smoking",
+      "source": "spices-and-aromatics",
+      "target": "smoking",
+      "relation": "used_in",
+      "relation_label": "用于工艺",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "香辛料作为烟熏肉表面调味层的应用。",
+      "note": "加入时机与颗粒尺寸仍需单独记录。",
+      "source_url": "../../ingredients/spices-aromatics/",
+      "citation_ids": []
+    },
+    {
+      "id": "functional-ingredients-used-in-sausage",
+      "source": "fats-starches-phosphates",
+      "target": "sausage-science",
+      "relation": "used_in",
+      "relation_label": "用于工艺",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "油脂、淀粉、蛋清或磷酸盐在部分肉制品结构中的作用。",
+      "note": "不表示这些成分必须同时使用。",
+      "source_url": "../../ingredients/fats-starches-phosphates/",
+      "citation_ids": []
+    },
+    {
+      "id": "curing-requires-high-risk-boundary",
+      "source": "curing-salts-and-smoke",
+      "target": "high-risk-processes",
+      "relation": "requires_boundary",
+      "relation_label": "需要安全边界",
+      "claim_class": "safety",
+      "claim_label": "安全规则",
+      "scope": "亚硝酸盐腌制、烟熏和长期保存流程。",
+      "note": "必须使用经验证配方，不能凭手感添加。",
+      "source_url": "../../ingredients/curing-salts-and-smoke/",
+      "citation_ids": [
+        "fsis-additives",
+        "fsis-smoking"
+      ]
+    },
+    {
+      "id": "safe-temperatures-requires-high-risk-boundary",
+      "source": "safe-temperatures",
+      "target": "high-risk-processes",
+      "relation": "requires_boundary",
+      "relation_label": "需要安全边界",
+      "claim_class": "safety",
+      "claim_label": "安全规则",
+      "scope": "低温慢煮、香肠、腌制与冷熏不能只套用家庭单点中心温度表。",
+      "note": "来源页明确链接高风险处理，并区分单点终温与时间—温度共同杀菌。",
+      "source_url": "../../safety/safe-temperatures/",
+      "citation_ids": [
+        "fsis-safe-temperature"
+      ]
+    },
+    {
+      "id": "numeric-facts-indexes-safe-temperatures",
+      "source": "numeric-facts",
+      "target": "safe-temperatures",
+      "relation": "indexes",
+      "relation_label": "索引条目",
+      "claim_class": "safety",
+      "claim_label": "安全规则",
+      "scope": "注册表中的家庭即食安全温度事实。",
+      "note": "数值条目保留适用形态与不可外推边界。",
+      "source_url": "../../getting-started/numeric-facts/",
+      "citation_ids": [
+        "fsis-safe-temperature"
+      ]
+    },
+    {
+      "id": "numeric-facts-indexes-cooling",
+      "source": "numeric-facts",
+      "target": "cooling-holding-reheating",
+      "relation": "indexes",
+      "relation_label": "索引条目",
+      "claim_class": "safety",
+      "claim_label": "安全规则",
+      "scope": "注册表中的家庭冷藏与零售冷却事实。",
+      "note": "家庭指南与零售监管模型分开呈现。",
+      "source_url": "../../getting-started/numeric-facts/",
+      "citation_ids": [
+        "fsis-leftovers",
+        "fda-food-code-2022"
+      ]
+    },
+    {
+      "id": "toolkit-guides-measurement",
+      "source": "measurement-toolkit",
+      "target": "measurement-protocol",
+      "relation": "guides",
+      "relation_label": "指导实践",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "家庭实验工具选择与正式测量协议的衔接。",
+      "note": "工具本身不能替代校验和记录。",
+      "source_url": "../../getting-started/measurement-toolkit/",
+      "citation_ids": []
+    },
+    {
+      "id": "controlled-guides-common-experiments",
+      "source": "controlled-experiment-protocol",
+      "target": "common-experiments",
+      "relation": "guides",
+      "relation_label": "指导实践",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "把单变量、重复与记录规则应用到示例实验。",
+      "note": "示例仍需按原料和设备重新定义条件。",
+      "source_url": "../../protocols/controlled-experiments/",
+      "citation_ids": []
+    },
+    {
+      "id": "controlled-guides-exp-001",
+      "source": "controlled-experiment-protocol",
+      "target": "exp-001-readme",
+      "relation": "guides",
+      "relation_label": "指导实践",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "对照实验协议指向已发布的牛胸实验设计。",
+      "note": "EXP-001 当前是实验设计，不伪装成已完成结果。",
+      "source_url": "../../protocols/controlled-experiments/",
+      "citation_ids": []
+    },
+    {
+      "id": "diagnosis-guides-common-experiments",
+      "source": "example-index",
+      "target": "common-experiments",
+      "relation": "guides",
+      "relation_label": "指导实践",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "从失败现象进入最小验证实验。",
+      "note": "诊断入口不把单一现象归因于单一机制。",
+      "source_url": "../../examples/",
+      "citation_ids": []
+    },
+    {
+      "id": "exp-001-tests-brisket-covering",
+      "source": "exp-001-readme",
+      "target": "brisket",
+      "relation": "tests",
+      "relation_label": "检验",
+      "claim_class": "study",
+      "claim_label": "实验设计",
+      "scope": "牛胸 flat 在带盖与不带盖条件下的时间、成品率和感官比较。",
+      "note": "这是预注册问题与设计，不代表实验结果已经产生。",
+      "source_url": "../../experiments/EXP-001-covered-vs-uncovered-brisket/#问题",
+      "citation_ids": [
+        "connective-whc-2022",
+        "resting-beef-2025"
+      ]
+    },
+    {
+      "id": "common-tests-acid-marinade",
+      "source": "common-experiments",
+      "target": "acids-dairy-alcohol",
+      "relation": "tests",
+      "relation_label": "检验",
+      "claim_class": "study",
+      "claim_label": "实验设计",
+      "scope": "在受控条件下比较酸性腌料处理。",
+      "note": "页面提供实验入口，不提供普遍最优剂量。",
+      "source_url": "../../examples/common-experiments/",
+      "citation_ids": [
+        "vinegar-marinade-2022"
+      ]
+    },
+    {
+      "id": "common-tests-protease",
+      "source": "common-experiments",
+      "target": "plant-proteases",
+      "relation": "tests",
+      "relation_label": "检验",
+      "claim_class": "study",
+      "claim_label": "实验设计",
+      "scope": "在受控条件下比较植物蛋白酶处理。",
+      "note": "必须记录浓度、时间、温度与样品厚度。",
+      "source_url": "../../examples/common-experiments/",
+      "citation_ids": [
+        "bromelain-2015"
+      ]
+    },
+    {
+      "id": "common-tests-resting",
+      "source": "common-experiments",
+      "target": "browning-and-resting",
+      "relation": "tests",
+      "relation_label": "检验",
+      "claim_class": "study",
+      "claim_label": "实验设计",
+      "scope": "在受控条件下比较静置与切开时点。",
+      "note": "不把单次汁液观察直接等同于多汁感。",
+      "source_url": "../../examples/common-experiments/",
+      "citation_ids": [
+        "resting-beef-2025"
+      ]
+    }
+  ]
+}

@@ -5,7 +5,7 @@ title: 牛胸：flat、point 与整副牛胸
 type: cut
 status: published
 summary: 牛胸包含结构和脂肪差异显著的区域，需要分区观察、长时间处理和逆纹切片。
-citation_ids: [connective-whc-2022, sous-vide-beef-2018]
+citation_ids: [connective-whc-2022, sous-vide-beef-2018, brisket-endpoint-hold-2025]
 species: beef
 anatomy_region: 胸部浅层与深层肌群
 collagen_level: high
@@ -35,6 +35,19 @@ flat 的长纤维方向通常较容易辨认；进入 point 后方向会变化�
 
 “嫩到可插入探针”是实用观察，不是统一标准；应同时记录成品率和切片状态。
 
+## 一组可定位的数值：商业烟熏炉研究
+
+<div class="ms-evidence-key" aria-label="数值类型">
+  <span class="ms-evidence-tag ms-evidence-tag--study">研究条件</span>
+  <span class="ms-evidence-tag ms-evidence-tag--practice">实践参考</span>
+</div>
+
+2025 年一项研究使用 96 副 USDA Choice 整副牛胸，在商业烟熏炉中组成 `4 × 2` 矩阵：中心终点 75、80、85、90°C，各自比较 0 或 3 小时保温。85°C 后保温 3 小时的报告产率为 59.3%，90°C 后保温 3 小时为 56.0%；75°C、不保温组的 flat 与 point 胶原溶解度最低，分别为 12.88% 和 9.81%。
+
+<div class="ms-scope-note">
+  <strong>边界：</strong>这是商业设备、指定牛胸等级、修脂与烟熏程序下的组间结果，不是“85°C 必定完成”或家庭烤炉唯一最优解。它更适合支持一个判断：终点温度和保温时间必须一起记录，且产率与软化存在权衡。
+</div>
+
 ## 从 flat 与 point 推导处理策略
 
 flat 较瘦，最常见矛盾是：要给[胶原](../science/connective-tissue.md)足够的温度—时间历史，又要限制[肌原纤维蛋白收缩与失水](../science/heat-and-proteins.md)。point 脂肪更多，但[脂肪与多汁感](../science/fat-flavor-juiciness.md)并非同义词；流出的脂肪、留在肌间的脂肪和肉内水分应分开观察。
@@ -61,3 +74,5 @@ flat 较瘦，最常见矛盾是：要给[胶原](../science/connective-tissue.m
 ## 测量建议
 
 记录 flat 最薄/最厚尺寸、point 厚度、脂肪盖厚度、修脂前后质量、两个位置的温度、包裹时刻、静置后质量和每个区域的独立感官评分。
+
+研究来源见 [Kerth 等的牛胸终点温度与保温时间研究](../references.md#brisket-endpoint-hold-2025)。

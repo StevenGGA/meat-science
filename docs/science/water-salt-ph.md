@@ -24,6 +24,25 @@ citation_ids: [salt-myofibrillar-2021, salt-transport-2022, bicarbonate-2022]
 
 同样 10 g 盐，用在 500 g 肉和 2 kg 肉上不是同一处理。湿盐水的浓度也不能直接当作肉最终盐百分比，因为吸收量未知。
 
+## 关键数值与适用范围
+
+<div class="ms-fact-strip">
+  <div class="ms-fact">
+    <span class="ms-fact__label">蛋白模型浓度</span>
+    <span class="ms-fact__value">1% / 2% / 3% NaCl</span>
+    <span class="ms-fact__context">猪肌原纤维蛋白模型：pH 6.5、蛋白浓度 60 mg/mL。</span>
+  </div>
+  <div class="ms-fact">
+    <span class="ms-fact__label">家庭对照起点</span>
+    <span class="ms-fact__value">0 / 0.8% / 1.2%</span>
+    <span class="ms-fact__context">按原料肉质量设计的鸡胸实验组；不是“最佳盐量”结论。</span>
+  </div>
+</div>
+
+<div class="ms-scope-note">
+  <strong>边界：</strong>提取蛋白凝胶的 1–3% NaCl 不能直接当作完整肉块的推荐剂量；整肌还存在表面扩散、厚度和原料差异。
+</div>
+
 ## 关键变量
 
 - 盐质量相对肉质量的百分比；

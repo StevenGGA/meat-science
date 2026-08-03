@@ -1,60 +1,27 @@
 ---
 schema_version: 1
 id: chicken-breast-and-thigh
-title: 鸡胸与鸡腿
-type: cut
+title: 鸡肉部位入口：鸡胸与鸡腿
+type: index
 status: published
-summary: 鸡胸与鸡腿在脂肪、结缔组织和热容忍度上的差异解释了它们为何需要不同终点策略。
-citation_ids: [chicken-sous-vide-2023, heat-chicken-proteins-2021, fsis-safe-temperature]
-species: chicken
-anatomy_region: 胸部与腿部肌群
-collagen_level: variable
-fat_level: variable
-suitable_methods: [pan-searing, roasting, braising, sous-vide, air-frying]
+summary: 保留旧网址的兼容入口；鸡肉内容现已拆成完整地图、鸡胸与鸡翅、鸡腿与整鸡三个模块。
+citation_ids: [usda-ams-fpps-consumer-chicken-2024, usda-ams-fpps-chicken-parts-2024, fsis-chicken-farm-table, chicken-sous-vide-2023, heat-chicken-proteins-2021]
 ---
 
-# 鸡胸与鸡腿
+# 鸡肉部位入口：鸡胸与鸡腿
 
-## 生物结构
+这个旧网址继续保留，避免已有链接失效；完整内容已按“先认部位，再选方法，最后验证温度”的顺序拆成三个模块。
 
-鸡胸以快速收缩、颜色较浅的肌肉为主，通常脂肪和结缔组织较少。鸡腿承担运动，色素、脂肪和结缔组织通常更多；带骨腿还存在关节和几何死角。
+| 你要解决的问题 | 进入页面 |
+| --- | --- |
+| 半鸡、八块鸡、胸、翅、腿和整鸡分别指什么 | [鸡肉完整部位地图](chicken-map.md) |
+| 鸡胸、里脊和鸡翅为什么需要不同的厚度与表面策略 | [鸡胸、鸡里脊与鸡翅](chicken-breast-wing.md) |
+| 鸡腿、琵琶腿、腿排、腿四分体与整鸡怎样分别测温 | [鸡腿、腿排与整鸡](chicken-thigh-leg-whole.md) |
 
-## 脂肪与胶原
+## 三条不能混淆的结论
 
-去皮鸡胸的容错空间较小，延长高温时间常带来明显失水。鸡腿的结缔组织和脂肪让较长加热可能改善口感，但不会取消食品安全和测温要求。
+1. **采购标准**回答“买到什么”。USDA AMS 的 Federal Purchase Program Specifications（FPPS）用于联邦采购与验收，不是家庭烹饪公式。
+2. **家庭安全底线**回答“是否达到安全最低温度”。USDA FSIS 要求所有家禽达到 **73.9°C**；整鸡要分别测最厚鸡胸、最内侧鸡腿和鸡翅区域。
+3. **研究结果**回答“特定样品在特定协议下发生了什么”。55°C 或 65°C 的实验水浴组合不能脱离厚度、时间、初始温度和杀菌验证，直接写成家庭万能熟度表。
 
-## 纹理
-
-鸡胸纤维方向较一致，逆纹薄切能显著改变口感。鸡腿由多肌肉围绕骨头组成，去骨后展开可提高厚度一致性。
-
-## 推荐方法
-
-- 鸡胸：拍至均匀厚度后[煎或烤](../methods/dry-heat.md)、受控[低温慢煮](../methods/sous-vide.md)、短时空气炸。
-- 鸡腿：烤、煎后烤、[炖或压力处理](../methods/moist-heat.md)；带皮时需要单独管理皮面干燥和高热。
-- 上浆鸡肉片：用[小苏打、淀粉和短时高热](../ingredients/alkaline-velveting.md)管理表面，但这不是整块鸡胸策略。
-
-## 把白肉、深色肉与处理方式连起来
-
-鸡胸容错小，首先要控制厚度和[加热造成的蛋白质变化](../science/heat-and-proteins.md)。拍平、蝴蝶切或分成等厚样本，不是“嫩化调料”，而是在缩短最厚点与最薄点之间的温度差。按肉重使用[盐或盐水](../ingredients/salt-brines-injection.md)，则同时管理咸度与[保水](../science/water-salt-ph.md)，但不能补救严重过热。
-
-鸡腿有更多脂肪和结缔组织，可以承受更长加热；这不等于越久越好。[脂肪、风味与多汁感](../science/fat-flavor-juiciness.md)和[胶原软化](../science/connective-tissue.md)会与肌纤维失水同时发生。带皮鸡腿还要把皮和肉看成两个界面：皮面需要干燥与[褐变](../science/browning-resting.md)，肉内则需要满足温度—时间与安全要求。
-
-酸性腌料、酸奶或酒主要改变表层环境，详见[酸、乳制品与酒](../ingredients/acids-dairy-alcohol.md)；菠萝或木瓜来源的[植物蛋白酶](../ingredients/enzymes.md)若剂量或时间失控，薄鸡胸尤其容易出现表层糊软。酱油、味噌等[发酵酱料](../ingredients/umami-fermented-sauces.md)已经贡献盐，因此实验比较时必须计算总配方，而不是只写“加了一勺”。
-
-| 场景 | 首要控制 | 不应混淆 |
-| --- | --- | --- |
-| 整块鸡胸 | 最大厚度、中心温度、离火余热 | 表面颜色不等于内部安全 |
-| 带皮鸡腿 | 关节附近测温、皮面干燥 | 脆皮与肉内熟度是两个终点 |
-| 上浆鸡片 | 切片厚度、碱量、淀粉量、短时高热 | 不能外推到整块鸡胸 |
-
-## 主要失败模式
-
-- 温度计尖端穿过薄鸡胸，读到锅或空气温度；
-- 带骨鸡腿只在骨旁测量；
-- 为了脆皮长时间高热，肉先过熟；
-- 生鸡腌料重复用于熟食；
-- 把颜色当作唯一安全指标。
-
-## 测量建议
-
-记录最大/最小厚度、带骨/去骨和带皮/去皮状态。对比鸡胸与鸡腿时分别评价，不用同一“理想嫩度”要求两种组织。按[测量协议](../protocols/measurement.md)记录温度与质量，安全最低要求见 [USDA 温度页](../safety/safe-temperatures.md)。
+购买后先记录带骨/去骨、带皮/去皮、注液/未注液、最大厚度与质量。具体测量方式见[测量协议](../protocols/measurement.md)，家庭安全边界见[即食安全温度](../safety/safe-temperatures.md)。

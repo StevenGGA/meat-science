@@ -1,0 +1,177 @@
+schema_version: 1
+facts:
+  - id: intact-red-meat-minimum
+    fact_type: safety
+    title: 整块牛猪羊最低中心温度
+    species: [beef, pork, lamb]
+    food_form: intact-cut
+    context: USDA 家庭即食安全表；在最冷可食位置达到目标后静置。
+    canonical: {kind: scalar, value: 62.8, unit: °C}
+    duration_seconds: 180
+    duration_label: 静置
+    source_citation_id: fsis-safe-temperature
+    page: safety/safe-temperatures.md
+    non_extrapolation: 仅适用于整块牛、猪、羊肉，不可套用于绞肉、机械嫩化肉或禽肉。
+
+  - id: ground-red-meat-minimum
+    fact_type: safety
+    title: 牛猪羊绞肉最低中心温度
+    species: [beef, pork, lamb]
+    food_form: ground-meat
+    context: USDA 家庭即食安全表；在肉饼或肉馅最冷可食位置测量。
+    canonical: {kind: scalar, value: 71.1, unit: °C}
+    source_citation_id: fsis-safe-temperature
+    page: safety/safe-temperatures.md
+    non_extrapolation: 不可因原料来自整块肉而改用整块肉的较低温度，也不适用于禽肉馅。
+
+  - id: poultry-minimum
+    fact_type: safety
+    title: 禽肉最低中心温度
+    species: [chicken, turkey, duck]
+    food_form: poultry
+    context: USDA 家庭即食安全表；包括整块、带骨和绞碎禽肉。
+    canonical: {kind: scalar, value: 73.9, unit: °C}
+    source_citation_id: fsis-safe-temperature
+    page: safety/safe-temperatures.md
+    non_extrapolation: 颜色、流汁颜色和肉质触感都不能替代最冷可食位置的温度测量。
+
+  - id: leftovers-reheat-minimum
+    fact_type: safety
+    title: 剩菜再加热中心温度
+    species: all
+    food_form: cooked-leftovers
+    context: USDA 家庭剩菜指南；再加热时检查最冷处和多个位置。
+    canonical: {kind: scalar, value: 73.9, unit: °C}
+    source_citation_id: fsis-leftovers
+    page: safety/cooling-holding-reheating.md
+    non_extrapolation: 这是再加热安全底线，不是初次烹调所有整块肉的统一口感终点。
+
+  - id: household-refrigeration-window
+    fact_type: safety
+    title: 家庭熟食及时冷藏窗口
+    species: all
+    food_form: cooked-food
+    context: 熟食离开加热或保温设备后，应在该最长时间内放入冷藏条件。
+    canonical: {kind: scalar, value: 7200, unit: s}
+    source_citation_id: fsis-leftovers
+    page: safety/cooling-holding-reheating.md
+    non_extrapolation: 这不是允许食物先静置两小时再开始降温；高于约 32.2°C 的环境窗口更短。
+
+  - id: retail-cooling-first-stage
+    fact_type: safety
+    title: 零售餐饮冷却第一阶段
+    species: all
+    food_form: cooked-tcs-food
+    context: FDA Food Code 2022 的零售餐饮模型要求食品由 57°C 降至 21°C。
+    canonical: {kind: scalar, value: 7200, unit: s}
+    source_citation_id: fda-food-code-2022
+    page: safety/cooling-holding-reheating.md
+    non_extrapolation: 这是零售餐饮监管模型，不是脱离设备、容器和卫生体系后自动适用的家庭法规。
+
+  - id: retail-cooling-total
+    fact_type: safety
+    title: 零售餐饮完整冷却总时限
+    species: all
+    food_form: cooked-tcs-food
+    context: FDA Food Code 2022 的零售餐饮模型要求食品由 57°C 降至 5°C。
+    canonical: {kind: scalar, value: 21600, unit: s}
+    source_citation_id: fda-food-code-2022
+    page: safety/cooling-holding-reheating.md
+    non_extrapolation: 总时限包含第一阶段；不可把两个时限相加，也不可替代产品专用验证流程。
+
+  - id: household-smoker-air-range
+    fact_type: safety
+    title: USDA 家庭烟熏炉空气温度范围
+    species: all
+    food_form: smoker-air
+    context: USDA 家庭烟熏指南给出的炉内空气运行范围，应由独立炉温计测量。
+    canonical: {kind: range, min: 107.2, max: 148.9, unit: °C}
+    approximate: true
+    source_citation_id: fsis-smoking
+    page: methods/smoking.md
+    non_extrapolation: 炉温不是肉中心温度，也不是烟味、树皮或任一切块的口感最优范围。
+
+  - id: thermometer-ice-point-check
+    fact_type: practice
+    title: 食品温度计冰水校验点
+    species: all
+    food_form: thermometer-check
+    context: 探杆浸入冰水约 50 mm，不接触容器壁或底，并等待读数稳定。
+    canonical: {kind: scalar, value: 0, unit: °C}
+    duration_seconds: 30
+    duration_label: 等待
+    source_citation_id: fsis-food-thermometers
+    page: protocols/measurement.md
+    non_extrapolation: 单点校验不能证明整个量程准确；应保留原始读数并结合具体型号说明书。
+
+  - id: thermometer-typical-accuracy
+    fact_type: practice
+    title: USDA 所述食品温度计典型准确度量级
+    species: all
+    food_form: thermometer-specification
+    context: USDA Food Thermometers 页面所述典型准确度绝对误差量级。
+    canonical: {kind: range, min: 1.1, max: 2.2, unit: °C}
+    approximate: true
+    source_citation_id: fsis-food-thermometers
+    page: protocols/measurement.md
+    non_extrapolation: 这是典型范围而非每支探针的保证值；分辨率也不等于准确度。
+
+  - id: pork-dsc-peak-low
+    fact_type: study
+    title: 特定猪肉样品第一 DSC 热峰
+    species: [pork]
+    food_form: research-sample
+    context: Bertram 等人的猪肉加热研究报告的三个热分析峰之一。
+    canonical: {kind: scalar, value: 54, unit: °C}
+    approximate: true
+    source_citation_id: pork-protein-dsc-2006
+    page: science/heat-and-proteins.md
+    non_extrapolation: DSC 峰是特定样品和实验条件下的热分析信号，不是家庭熟度或安全开关。
+
+  - id: pork-dsc-peak-middle
+    fact_type: study
+    title: 特定猪肉样品第二 DSC 热峰
+    species: [pork]
+    food_form: research-sample
+    context: Bertram 等人的猪肉加热研究报告的三个热分析峰之一。
+    canonical: {kind: scalar, value: 65, unit: °C}
+    approximate: true
+    source_citation_id: pork-protein-dsc-2006
+    page: science/heat-and-proteins.md
+    non_extrapolation: DSC 峰是特定样品和实验条件下的热分析信号，不是家庭熟度或安全开关。
+
+  - id: pork-dsc-peak-high
+    fact_type: study
+    title: 特定猪肉样品第三 DSC 热峰
+    species: [pork]
+    food_form: research-sample
+    context: Bertram 等人的猪肉加热研究报告的三个热分析峰之一。
+    canonical: {kind: scalar, value: 77, unit: °C}
+    approximate: true
+    source_citation_id: pork-protein-dsc-2006
+    page: science/heat-and-proteins.md
+    non_extrapolation: DSC 峰是特定样品和实验条件下的热分析信号，不是家庭熟度或安全开关。
+
+  - id: chicken-salt-study-range
+    fact_type: study
+    title: 冻藏鸡胸氯化钠剂量研究范围
+    species: [chicken]
+    food_form: frozen-breast-research-sample
+    context: Petracci 等人的研究设置 12 个盐量档位，覆盖该完整研究范围。
+    canonical: {kind: range, min: 0, max: 2, unit: "%"}
+    source_citation_id: chicken-salt-dose-2013
+    page: ingredients/salt-brines-injection.md
+    non_extrapolation: 样品曾在 -24°C 冻藏三个月后解冻；不可直接当作新鲜鸡胸的家庭配方。
+
+  - id: brisket-85c-hold-yield
+    fact_type: study
+    title: 商业烟熏牛胸 85°C 后保温组产率
+    species: [beef]
+    food_form: whole-brisket-research-sample
+    context: 2025 年 96 副 USDA Choice 整副牛胸商业烟熏炉研究中的组间结果。
+    canonical: {kind: scalar, value: 59.3, unit: "%"}
+    duration_seconds: 10800
+    duration_label: 保温
+    source_citation_id: brisket-endpoint-hold-2025
+    page: cuts/brisket.md
+    non_extrapolation: 这是 85°C 终点后保温三小时的特定商业流程组结果，不是家庭唯一最优终点。

@@ -13,6 +13,7 @@ IGNORED_SCHEMES = {"data", "javascript", "mailto", "tel"}
 @dataclass
 class ParsedPage:
     links: list[str] = field(default_factory=list)
+    assets: list[str] = field(default_factory=list)
     anchors: set[str] = field(default_factory=set)
 
 
@@ -32,6 +33,11 @@ class PageParser(HTMLParser):
             self.page.anchors.add(values["name"])
         if tag == "a" and values.get("href"):
             self.page.links.append(values["href"])
+        if tag == "script" and values.get("src"):
+            self.page.assets.append(values["src"])
+        for attribute in ("data-graph-url", "data-library-url"):
+            if values.get(attribute):
+                self.page.assets.append(values[attribute])
 
 
 def parse_page(path: Path) -> ParsedPage:
@@ -104,5 +110,24 @@ def validate_site_links(site_dir: Path, base_path: str = "") -> list[str]:
                     errors.append(
                         f"{source_name}: missing fragment #{fragment} in {target_name}"
                     )
+
+        for asset in page.assets:
+            split = urlsplit(asset)
+            if split.scheme in {"http", "https"} or split.netloc or asset.startswith("//"):
+                continue
+            site_path = _site_relative_path(split.path, base_path)
+            if site_path is None:
+                errors.append(
+                    f"{source_name}: absolute asset is outside site base {base_path}: {asset}"
+                )
+                continue
+            target = _target_path(root, source, site_path)
+            try:
+                target.relative_to(root)
+            except ValueError:
+                errors.append(f"{source_name}: asset leaves site root: {asset}")
+                continue
+            if not target.exists():
+                errors.append(f"{source_name}: missing asset: {asset}")
 
     return errors

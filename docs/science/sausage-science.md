@@ -5,7 +5,7 @@ title: 香肠科学：颗粒、蛋白提取、脂肪、肠衣与安全
 type: science
 status: published
 summary: 从肉粒和脂肪的低温绞切，到盐溶蛋白形成黏结，再到灌装、加热、烟熏和冷却，解释香肠为何是一套独立工艺。
-citation_ids: [usda-imps-sausage-800, fsis-sausage-safety, salt-myofibrillar-2021, fsis-smoking]
+citation_ids: [usda-imps-sausage-800, fsis-sausage-safety, salt-myofibrillar-2021, fsis-smoking, fsis-safe-temperature, fsis-leftovers]
 ---
 
 # 香肠科学：颗粒、蛋白提取、脂肪、肠衣与安全
@@ -46,6 +46,37 @@ USDA 的香肠标准把肉种配方、鲜制或腌制、熟制、烟熏、肠衣
 | 干/半干发酵香肠 | 产品特定 | 发酵、酸化、干燥、水活度与腌制体系 | 只讲理论，不给未经验证的家庭配方 |
 | 细乳化香肠 | 通常熟制 | 高度控温、细切乳化、肠衣与加热 | 属于进阶肉制品工艺 |
 
+## 鲜香肠的家庭安全底线
+
+<div class="ms-evidence-key" aria-label="数值类型">
+  <span class="ms-evidence-tag ms-evidence-tag--safety">安全底线</span>
+</div>
+
+<div class="ms-fact-strip">
+  <div class="ms-fact">
+    <span class="ms-fact__label">牛/猪/羊鲜香肠</span>
+    <span class="ms-fact__value">71.1°C</span>
+    <span class="ms-fact__context">按绞肉安全终点，在最冷中心测量。</span>
+  </div>
+  <div class="ms-fact">
+    <span class="ms-fact__label">鸡/火鸡鲜香肠</span>
+    <span class="ms-fact__value">73.9°C</span>
+    <span class="ms-fact__context">所有禽肉产品的家庭最低中心温度。</span>
+  </div>
+  <div class="ms-fact">
+    <span class="ms-fact__label">生鲜香肠冷藏</span>
+    <span class="ms-fact__value">1–2 天</span>
+    <span class="ms-fact__context">购买或制作后及时冷藏；更长保存应按官方冷冻建议处理。</span>
+  </div>
+  <div class="ms-fact">
+    <span class="ms-fact__label">熟香肠冷藏</span>
+    <span class="ms-fact__value">3–4 天</span>
+    <span class="ms-fact__context">前提是正确加热并及时冷却冷藏。</span>
+  </div>
+</div>
+
+这些数值只覆盖家庭鲜制/熟制香肠。发酵、干燥、亚硝酸盐、冷熏与货架稳定产品需要产品特定的配方、pH、水活度和危害控制。
+
 ## 关键变量
 
 - 瘦肉与脂肪来源、真实脂肪比例；
@@ -75,4 +106,4 @@ USDA 的香肠标准把肉种配方、鲜制或腌制、熟制、烟熏、肠衣
 
 ## 参考
 
-分类与产品术语参见 [USDA IMPS 香肠产品标准](../references.md#usda-imps-sausage-800)，家庭标签和安全分类参见 [FSIS 香肠安全](../references.md#fsis-sausage-safety)；盐与蛋白网络的机制入口见[盐与肌原纤维蛋白研究](../references.md#salt-myofibrillar-2021)。
+分类与产品术语参见 [USDA IMPS 香肠产品标准](../references.md#usda-imps-sausage-800)，家庭标签和安全分类参见 [FSIS 香肠安全](../references.md#fsis-sausage-safety)；盐与蛋白网络的机制入口见[盐与肌原纤维蛋白研究](../references.md#salt-myofibrillar-2021)。熟后储存流程见[保温、冷却、储存与再加热](../safety/cooling-holding-reheating.md)。
