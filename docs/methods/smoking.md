@@ -32,6 +32,32 @@ collagen_conversion_potential: time-dependent
 - 包裹时间与材料；
 - 最低安全温度和总时间。
 
+## USDA 家庭烟熏安全数值
+
+<div class="ms-evidence-key" aria-label="数值类型">
+  <span class="ms-evidence-tag ms-evidence-tag--safety">安全底线</span>
+</div>
+
+<div class="ms-fact-strip">
+  <div class="ms-fact">
+    <span class="ms-fact__label">烟熏炉空气</span>
+    <span class="ms-fact__value">107.2–148.9°C</span>
+    <span class="ms-fact__context">USDA 家庭烟熏指南给出的运行范围；用炉温计独立测量，不等于肉中心温度。</span>
+  </div>
+  <div class="ms-fact">
+    <span class="ms-fact__label">酱汁时机</span>
+    <span class="ms-fact__value">最后 15–30 分钟</span>
+    <span class="ms-fact__context">若要使用先前接触过生肉的腌料，必须先煮沸；更稳妥的是预留未接触生肉的一份。</span>
+  </div>
+  <div class="ms-fact">
+    <span class="ms-fact__label">熟后冷藏</span>
+    <span class="ms-fact__value">2 小时内</span>
+    <span class="ms-fact__context">大块肉还需分切、浅容器和中心冷却曲线；详见冷却页。</span>
+  </div>
+</div>
+
+这些是过程安全边界，不是烟味或树皮的最优参数。肉应先完全解冻，腌制过程保持冷藏，并同时使用炉温计和食品温度计。
+
 ## 适合切块
 
 [牛胸](../cuts/brisket.md)、牛肋和[猪肩](../cuts/pork-shoulder-and-ribs.md)适合长时间烟熏。猪肋和鸡腿时间更短。[瘦鸡胸](../cuts/chicken-breast-and-thigh.md)需要更严格防止过度失水；[香肠](../science/sausage-science.md)还需要独立的绞肉、肠衣和安全模型。
@@ -49,3 +75,5 @@ collagen_conversion_potential: time-dependent
 ## 示例协议
 
 同一猪肩分两次按相同盐量和炉温烟熏，一次在表面颜色达到目标后包裹，一次全程不包。比较总时间、静置后成品率、外壳硬度和烟味强度。
+
+熟后处理见[保温、冷却、储存与再加热](../safety/cooling-holding-reheating.md)。安全数值来源见 [USDA FSIS Smoking Meat and Poultry](../references.md#fsis-smoking)。

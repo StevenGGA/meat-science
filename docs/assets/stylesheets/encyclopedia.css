@@ -1,0 +1,109 @@
+/* Reusable encyclopedia modules: facts, evidence boundaries, and scope notes. */
+
+.ms-fact-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 0.65rem;
+  margin: 1.1rem 0 1.8rem;
+}
+
+.ms-fact {
+  min-width: 0;
+  padding: 0.9rem 1rem;
+  background: var(--ms-panel, var(--md-default-bg-color));
+  border: 1px solid var(--ms-border, var(--md-default-fg-color--lightest));
+  border-radius: 0.55rem;
+}
+
+.ms-fact__label {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: var(--ms-muted, var(--md-default-fg-color--light));
+  font-weight: 700;
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.ms-fact__value {
+  display: block;
+  color: var(--md-default-fg-color);
+  font-weight: 780;
+  font-size: 1.05rem;
+  line-height: 1.25;
+}
+
+.ms-fact__context {
+  display: block;
+  margin-top: 0.45rem;
+  color: var(--md-default-fg-color--light);
+  font-size: 0.74rem;
+  line-height: 1.55;
+}
+
+.ms-evidence-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0.75rem 0 1.25rem;
+}
+
+.ms-evidence-tag {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.65rem;
+  padding: 0.18rem 0.55rem;
+  color: var(--md-default-fg-color);
+  font-weight: 700;
+  font-size: 0.66rem;
+  line-height: 1.2;
+  background: transparent;
+  border: 1px solid var(--ms-border, var(--md-default-fg-color--lightest));
+  border-radius: 999px;
+}
+
+.ms-evidence-tag::before {
+  width: 0.42rem;
+  height: 0.42rem;
+  margin-right: 0.38rem;
+  background: var(--ms-muted, var(--md-default-fg-color--light));
+  border-radius: 50%;
+  content: "";
+}
+
+.ms-evidence-tag--safety::before {
+  background: #c43f2f;
+}
+
+.ms-evidence-tag--study::before {
+  background: #3978a8;
+}
+
+.ms-evidence-tag--practice::before {
+  background: var(--ms-accent, #ed5b24);
+}
+
+.ms-scope-note {
+  margin: 1rem 0 1.5rem;
+  padding: 0.85rem 1rem;
+  color: var(--md-default-fg-color--light);
+  font-size: 0.8rem;
+  line-height: 1.65;
+  border-left: 0.2rem solid var(--ms-accent, #ed5b24);
+}
+
+.ms-scope-note strong {
+  color: var(--md-default-fg-color);
+}
+
+@media (max-width: 480px) {
+  .ms-fact-strip {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 340px) {
+  .ms-fact-strip {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,391 @@
+schema_version: 1
+scope:
+  core_species: [beef, pork, lamb, chicken]
+  supplementary_species: [turkey, duck]
+  excluded_domains: [fish, seafood]
+
+domains:
+  - id: foundations
+    title: 肉类基础科学
+    entries:
+      - id: muscle-tenderness
+        title: 肌肉结构与嫩度
+        tier: core
+        priority: p0
+        status: expand
+        page: science/muscle-and-tenderness.md
+        gaps: [量化剪切与感官指标, 肌节和纹理示意]
+      - id: connective-tissue
+        title: 结缔组织、胶原与明胶
+        tier: core
+        priority: p0
+        status: expand
+        page: science/connective-tissue.md
+        gaps: [研究条件数值, 胶原类型与部位差异]
+      - id: water-salt-ph
+        title: 水、盐与 pH
+        tier: core
+        priority: p0
+        status: expand
+        page: science/water-salt-ph.md
+        gaps: [pH 与保水数据, 扩散和厚度边界]
+      - id: heat-proteins
+        title: 加热与蛋白质
+        tier: core
+        priority: p0
+        status: expand
+        page: science/heat-and-proteins.md
+        gaps: [温度历史数据, 蛋白变化适用条件]
+      - id: fat-flavor-juiciness
+        title: 脂肪、风味与多汁感
+        tier: core
+        priority: p1
+        status: expand
+        page: science/fat-flavor-juiciness.md
+        gaps: [脂肪位置差异, 氧化与感官数据]
+      - id: browning-resting
+        title: 褐变与静置
+        tier: core
+        priority: p1
+        status: expand
+        page: science/browning-resting.md
+        gaps: [表面温度测量, 余热曲线]
+      - id: fire-smoke-control
+        title: 火、燃料、烟与烤炉控制
+        tier: core
+        priority: p1
+        status: expand
+        page: science/fire-smoke-pit-control.md
+        gaps: [燃烧与气流量化, 热区图协议]
+      - id: postmortem-aging
+        title: 宰后僵直、冷缩与熟成
+        tier: core
+        priority: p1
+        status: planned
+        page: null
+        gaps: [完整条目]
+      - id: myoglobin-color
+        title: 肌红蛋白、肉色与熟度误判
+        tier: core
+        priority: p1
+        status: planned
+        page: null
+        gaps: [完整条目]
+      - id: freezing-thawing
+        title: 冷冻、解冻与滴水损失
+        tier: core
+        priority: p1
+        status: planned
+        page: null
+        gaps: [完整条目]
+      - id: oxidation-warmed-over
+        title: 脂质氧化与隔夜肉异味
+        tier: core
+        priority: p2
+        status: planned
+        page: null
+        gaps: [完整条目]
+
+  - id: species-cuts
+    title: 物种与部位
+    entries:
+      - id: beef-map
+        title: 牛肉完整部位体系
+        tier: core
+        priority: p0
+        status: expand
+        page: cuts/beef-map.md
+        gaps: [可点击 SVG, 规格与别名]
+      - id: pork-map
+        title: 猪肉完整部位体系
+        tier: core
+        priority: p0
+        status: expand
+        page: cuts/pork-map.md
+        gaps: [可点击 SVG, 规格与别名]
+      - id: lamb-map
+        title: 羊肉完整部位体系
+        tier: core
+        priority: p0
+        status: expand
+        page: cuts/lamb-map.md
+        gaps: [可点击 SVG, 更多跨地区别名]
+      - id: chicken-map
+        title: 鸡肉完整部位体系
+        tier: core
+        priority: p0
+        status: expand
+        page: cuts/chicken-map.md
+        gaps: [可点击 SVG, 更多跨地区别名]
+      - id: turkey-duck-btw
+        title: BTW：火鸡与鸭相对鸡肉的差异
+        tier: btw
+        priority: later
+        status: planned
+        page: null
+        gaps: [单篇比较条目]
+      - id: fish-seafood
+        title: 鱼与海鲜
+        tier: future
+        priority: later
+        status: deferred
+        page: null
+        gaps: [独立领域设计]
+
+  - id: methods
+    title: 烹饪方法
+    entries:
+      - id: dry-heat
+        title: 煎、烤、烧烤与空气炸
+        tier: core
+        priority: p1
+        status: expand
+        page: methods/dry-heat.md
+        gaps: [设备分型, 热通量和厚度数据]
+      - id: moist-heat
+        title: 带盖烤、炖、煮与压力锅
+        tier: core
+        priority: p1
+        status: expand
+        page: methods/moist-heat.md
+        gaps: [设备分型, 压力与液相条件]
+      - id: smoking
+        title: 烟熏
+        tier: core
+        priority: p0
+        status: expand
+        page: methods/smoking.md
+        gaps: [炉温波动, 失重和状态信号]
+      - id: sous-vide
+        title: 低温慢煮
+        tier: core
+        priority: p0
+        status: expand
+        page: methods/sous-vide.md
+        gaps: [厚度升温, 杀菌与冷却边界]
+      - id: compound-strategies
+        title: 复合烹饪状态机
+        tier: core
+        priority: p1
+        status: expand
+        page: methods/compound-strategies.md
+        gaps: [互动状态机, 量化切换信号]
+      - id: deep-frying
+        title: 油炸与油温恢复
+        tier: core
+        priority: p2
+        status: planned
+        page: null
+        gaps: [完整条目]
+
+  - id: ingredients
+    title: 调料与处理剂
+    entries:
+      - id: salt-brines
+        title: 盐、盐水、干腌与注射
+        tier: core
+        priority: p0
+        status: expand
+        page: ingredients/salt-brines-injection.md
+        gaps: [总盐计算, 隐藏盐与厚度边界]
+      - id: acids
+        title: 酸、乳制品与酒
+        tier: core
+        priority: p1
+        status: expand
+        page: ingredients/acids-dairy-alcohol.md
+        gaps: [pH 与时间条件, 表层深度]
+      - id: alkaline
+        title: 碱、小苏打与上浆
+        tier: core
+        priority: p1
+        status: expand
+        page: ingredients/alkaline-velveting.md
+        gaps: [剂量研究条件, 上浆分层]
+      - id: enzymes
+        title: 植物蛋白酶
+        tier: core
+        priority: p1
+        status: expand
+        page: ingredients/enzymes.md
+        gaps: [酶活单位, 时间温度条件]
+      - id: sugar
+        title: 糖与褐变
+        tier: core
+        priority: p1
+        status: expand
+        page: ingredients/sugar-browning.md
+        gaps: [糖种类和表面温度条件]
+      - id: umami
+        title: 鲜味与发酵酱料
+        tier: core
+        priority: p1
+        status: expand
+        page: ingredients/umami-fermented-sauces.md
+        gaps: [盐糖拆分计算, 产品差异]
+      - id: spices
+        title: 香辛料与芳香物
+        tier: core
+        priority: p2
+        status: expand
+        page: ingredients/spices-aromatics.md
+        gaps: [挥发与加入时机, 表面颗粒数据]
+      - id: functional-ingredients
+        title: 油、淀粉、蛋清与磷酸盐
+        tier: core
+        priority: p2
+        status: expand
+        page: ingredients/fats-starches-phosphates.md
+        gaps: [功能分组, 法规剂量边界]
+
+  - id: safety
+    title: 食品安全与保存
+    entries:
+      - id: safe-temperatures
+        title: 即食安全温度
+        tier: core
+        priority: p0
+        status: expand
+        page: safety/safe-temperatures.md
+        gaps: [相关页面内嵌, 时间温度条件]
+      - id: high-risk-processes
+        title: 高风险处理边界
+        tier: core
+        priority: p0
+        status: expand
+        page: safety/high-risk-processes.md
+        gaps: [冷却保存数值, 家庭与商业规则分离]
+      - id: intact-nonintact
+        title: 完整整肌、绞肉、注射与机械嫩化
+        tier: core
+        priority: p1
+        status: planned
+        page: null
+        gaps: [完整条目]
+      - id: cooling-holding-reheating
+        title: 保温、冷却、储存与再加热
+        tier: core
+        priority: p0
+        status: usable
+        page: safety/cooling-holding-reheating.md
+        gaps: [家庭大块熟肉冷却曲线实测]
+      - id: cross-contamination
+        title: 交叉污染与温度计卫生
+        tier: core
+        priority: p1
+        status: planned
+        page: null
+        gaps: [完整条目]
+      - id: curing-salts
+        title: 亚硝酸盐腌制盐与烟
+        tier: core
+        priority: p1
+        status: expand
+        page: ingredients/curing-salts-and-smoke.md
+        gaps: [验证配方边界, 标签与产品分类]
+
+  - id: diagnosis
+    title: 失败诊断
+    entries:
+      - id: diagnosis-index
+        title: 诊断入口
+        tier: core
+        priority: p0
+        status: expand
+        page: examples/index.md
+        gaps: [按症状筛选, 最小验证实验]
+      - id: dry-meat
+        title: 柴与失水
+        tier: core
+        priority: p1
+        status: planned
+        page: null
+        gaps: [诊断条目]
+      - id: tough-meat
+        title: 韧与胶原未完成
+        tier: core
+        priority: p1
+        status: planned
+        page: null
+        gaps: [诊断条目]
+      - id: soft-bark
+        title: 树皮软或脱落
+        tier: core
+        priority: p1
+        status: planned
+        page: null
+        gaps: [诊断条目]
+      - id: weak-smoke
+        title: 烟味弱或刺激
+        tier: core
+        priority: p1
+        status: planned
+        page: null
+        gaps: [诊断条目]
+      - id: sausage-fat-out
+        title: 香肠出油与结构松散
+        tier: core
+        priority: p1
+        status: planned
+        page: null
+        gaps: [诊断条目]
+      - id: uneven-doneness
+        title: 熟度不均与过熟层
+        tier: core
+        priority: p1
+        status: planned
+        page: null
+        gaps: [诊断条目]
+
+  - id: measurement-experiments
+    title: 测量与实验
+    entries:
+      - id: measurement-toolkit
+        title: 家庭测量工具
+        tier: core
+        priority: p1
+        status: expand
+        page: getting-started/measurement-toolkit.md
+        gaps: [设备校准入口, 带条件数值与失败诊断]
+      - id: measurement-protocol
+        title: 质量、尺寸与温度测量
+        tier: core
+        priority: p0
+        status: expand
+        page: protocols/measurement.md
+        gaps: [不确定度, 探针位置图]
+      - id: numeric-facts
+        title: 带来源的数值事实注册表
+        tier: core
+        priority: p0
+        status: expand
+        page: getting-started/numeric-facts.md
+        gaps: [正文数值同步校验]
+      - id: sensory-scoring
+        title: 感官评分
+        tier: core
+        priority: p1
+        status: expand
+        page: protocols/sensory-scoring.md
+        gaps: [锚定量表, 重复与盲测]
+      - id: controlled-experiments
+        title: 对照实验设计
+        tier: core
+        priority: p1
+        status: expand
+        page: protocols/controlled-experiments.md
+        gaps: [样本量和配对实例, 证据与失败诊断]
+      - id: calibration-heat-map
+        title: 温度计校准与烤炉热区图
+        tier: core
+        priority: p1
+        status: planned
+        page: null
+        gaps: [完整协议]
+      - id: experiment-library
+        title: 原始数据与可复现实验库
+        tier: core
+        priority: p1
+        status: expand
+        page: experiments/index.md
+        gaps: [更多完成实验, 结果图表]

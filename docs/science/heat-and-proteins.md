@@ -5,7 +5,7 @@ title: 加热与蛋白质
 type: science
 status: published
 summary: 解释传热、蛋白质变性、肌纤维收缩和水分损失为何取决于完整温度历史。
-citation_ids: [heat-chicken-proteins-2021, connective-whc-2022, chicken-sous-vide-2023]
+citation_ids: [heat-chicken-proteins-2021, connective-whc-2022, chicken-sous-vide-2023, pork-protein-dsc-2006]
 ---
 
 # 加热与蛋白质
@@ -21,6 +21,29 @@ citation_ids: [heat-chicken-proteins-2021, connective-whc-2022, chicken-sous-vid
 ## 为什么重要
 
 薄牛排和整块牛胸即使中心终温相同，表面到中心的温度梯度和停留时间也完全不同。高火不一定“锁汁”，它主要提高表面热通量和褐变速度，同时也可能扩大过熟层。
+
+## 关键数值与适用范围
+
+<div class="ms-evidence-key" aria-label="数值类型">
+  <span class="ms-evidence-tag ms-evidence-tag--study">研究条件</span>
+</div>
+
+<div class="ms-fact-strip">
+  <div class="ms-fact">
+    <span class="ms-fact__label">猪肉 DSC 峰值</span>
+    <span class="ms-fact__value">约 54 / 65 / 77°C</span>
+    <span class="ms-fact__context">25–75°C 多终点研究中的热分析峰；不是家庭熟度开关。</span>
+  </div>
+  <div class="ms-fact">
+    <span class="ms-fact__label">鸡胸研究终点</span>
+    <span class="ms-fact__value">23–90°C</span>
+    <span class="ms-fact__context">研究比较 23、40、53、57、68、90°C；不同原料状态响应不同。</span>
+  </div>
+</div>
+
+<div class="ms-scope-note">
+  <strong>不可外推：</strong>DSC 峰、蛋白变化区间、中心终温和食品安全完成点是四个不同概念。页面不会写成“某蛋白到 X°C 瞬间完成”。
+</div>
 
 ## 关键变量
 
@@ -51,4 +74,4 @@ citation_ids: [heat-chicken-proteins-2021, connective-whc-2022, chicken-sous-vid
 
 ## 参考
 
-参见 [鸡胸温度、蛋白与失水](../references.md#heat-chicken-proteins-2021)、[结缔组织与保水](../references.md#connective-whc-2022)和[鸡胸鸡腿低温慢煮](../references.md#chicken-sous-vide-2023)。
+参见 [鸡胸温度、蛋白与失水](../references.md#heat-chicken-proteins-2021)、[猪肉蛋白热变化研究](../references.md#pork-protein-dsc-2006)、[结缔组织与保水](../references.md#connective-whc-2022)和[鸡胸鸡腿低温慢煮](../references.md#chicken-sous-vide-2023)。

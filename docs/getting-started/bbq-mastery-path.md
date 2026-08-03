@@ -70,10 +70,10 @@ hide: [toc]
           </div>
           <button class="mastery-card__toggle" type="button" data-mastery-toggle hidden aria-pressed="false">标记掌握</button>
         </header>
-        <p class="mastery-card__lesson">沿<a href="../../cuts/beef-map/">牛肉完整部位地图</a>、<a href="../../cuts/pork-map/">猪肉完整部位地图</a>、<a href="../../cuts/lamb-shoulder-leg-rack-shank/">羊肩羊腿羊排</a>和<a href="../../cuts/chicken-breast-and-thigh/">鸡胸鸡腿</a>学习。不要只记商品名，要能从肌肉用途、骨头、脂肪和几何形状反推方法。</p>
+        <p class="mastery-card__lesson">沿<a href="../../cuts/beef-map/">牛肉完整部位地图</a>、<a href="../../cuts/pork-map/">猪肉完整部位地图</a>、<a href="../../cuts/lamb-map/">羊肉完整部位地图</a>和<a href="../../cuts/chicken-map/">鸡肉完整部位地图</a>学习。不要只记商品名，要能从肌肉用途、骨头、脂肪和几何形状反推方法。</p>
         <div class="mastery-card__goal">
           <strong>完成标准</strong>
-          <p>拿到牛胸、round、skirt、猪肩、猪腰、五花或羊腱时，能说明主要控制矛盾以及为什么不能共用时间表。</p>
+          <p>拿到牛胸、round、skirt、猪肩、猪腰、五花、羊腱、鸡胸、带骨鸡腿或整鸡时，能说明主要控制矛盾以及为什么不能共用时间表。</p>
         </div>
       </article>
     </li>
@@ -175,7 +175,7 @@ hide: [toc]
 ## 七站阅读索引
 
 - 第一站：[肌肉纤维与嫩度](../science/muscle-and-tenderness.md)、[结缔组织与胶原](../science/connective-tissue.md)、[水盐 pH](../science/water-salt-ph.md)、[加热与蛋白质](../science/heat-and-proteins.md)、[脂肪与多汁感](../science/fat-flavor-juiciness.md)、[褐变与静置](../science/browning-resting.md)
-- 第二站：[牛肉完整部位地图](../cuts/beef-map.md)、[猪肉完整部位地图](../cuts/pork-map.md)、[羊肩羊腿羊排](../cuts/lamb-shoulder-leg-rack-shank.md)、[鸡胸鸡腿](../cuts/chicken-breast-and-thigh.md)
+- 第二站：[牛肉完整部位地图](../cuts/beef-map.md)、[猪肉完整部位地图](../cuts/pork-map.md)、[羊肉完整部位地图](../cuts/lamb-map.md)、[鸡肉完整部位地图](../cuts/chicken-map.md)
 - 第三站：[火、燃料、烟与烤炉控制](../science/fire-smoke-pit-control.md)、[干热](../methods/dry-heat.md)、[湿热与压力](../methods/moist-heat.md)、[烟熏](../methods/smoking.md)、[低温慢煮](../methods/sous-vide.md)
 - 第四站：[调料作用矩阵](../ingredients/index.md)
 - 第五站：[复合烹饪策略](../methods/compound-strategies.md)

@@ -5,7 +5,7 @@ title: 盐、盐水、干腌与注射
 type: ingredient
 status: published
 summary: 氯化钠既是味觉物质也是影响肌原纤维蛋白和传质的处理剂，应用方式决定分布速度。
-citation_ids: [salt-myofibrillar-2021, salt-transport-2022, fsis-additives]
+citation_ids: [salt-myofibrillar-2021, salt-transport-2022, fsis-additives, chicken-salt-dose-2013]
 active_components: [sodium-chloride, water]
 primary_effects: [flavor, water-holding, preservation]
 evidence_level: well-supported
@@ -31,6 +31,33 @@ evidence_level: well-supported
 - 盐水浓度及盐水与肉质量比；
 - 注射前后质量；
 - 是否绞碎、切片或整块。
+
+## 关键数值与适用范围
+
+<div class="ms-evidence-key" aria-label="数值类型">
+  <span class="ms-evidence-tag ms-evidence-tag--study">研究条件</span>
+  <span class="ms-evidence-tag ms-evidence-tag--practice">实践起点</span>
+</div>
+
+<div class="ms-fact-strip">
+  <div class="ms-fact">
+    <span class="ms-fact__label">鸡胸研究范围</span>
+    <span class="ms-fact__value">0–2.0% 盐</span>
+    <span class="ms-fact__context">共 12 个盐量档；样品经历 -24°C 冷冻 3 个月及 2–4°C、72 h 解冻。</span>
+  </div>
+  <div class="ms-fact">
+    <span class="ms-fact__label">可复现实验起点</span>
+    <span class="ms-fact__value">0 / 0.8% / 1.2%</span>
+    <span class="ms-fact__context">适合等厚鸡胸对照；新鲜肉需要重新验证。</span>
+  </div>
+  <div class="ms-fact">
+    <span class="ms-fact__label">传质反例</span>
+    <span class="ms-fact__value">8% 盐水 ≠ 8% 肉盐</span>
+    <span class="ms-fact__context">超声湿腌研究约 36 min 才使组织达到约 0.8% NaCl，不能套用到静态盐水。</span>
+  </div>
+</div>
+
+研究范围和家庭起点必须分开呈现。鸡胸剂量研究见[参考文献](../references.md#chicken-salt-dose-2013)；超声传质只用于说明“盐水浓度不等于最终组织盐度”。
 
 ## 常见误解
 

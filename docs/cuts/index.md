@@ -23,12 +23,12 @@ citation_ids: []
 | [短肋](chuck-and-ribs.md) | 切法差异大 | 炖、烤、薄切快烤 | 名称相同但结构不同 |
 | [猪肩](pork-shoulder-and-ribs.md) | 多肌肉、高胶原、脂肪较多 | [烟熏](../methods/smoking.md)、[炖与压力](../methods/moist-heat.md) | 局部软硬不一 |
 | [猪肋](pork-shoulder-and-ribs.md) | 骨间肉、膜和结缔组织 | [间接烤](../methods/dry-heat.md)、烟熏、带盖 | 过软或表面烧焦 |
-| [鸡胸](chicken-breast-and-thigh.md) | 瘦、胶原少 | 煎、烤、低温慢煮 | 很小温差带来明显失水差 |
-| [鸡腿](chicken-breast-and-thigh.md) | 脂肪与结缔组织更多 | 烤、炖、压力 | 皮软、关节附近测温错误 |
-| [羊肩](lamb-shoulder-leg-rack-shank.md) | 多肌肉、结缔组织较多 | [炖与带盖慢烤](../methods/moist-heat.md) | 外层失水而内部仍韧 |
-| [羊腿](lamb-shoulder-leg-rack-shank.md) | 多肌群、整体较瘦 | [烤](../methods/dry-heat.md)、拆分肌群处理 | 单点测温代表性不足 |
-| [羊排](lamb-shoulder-leg-rack-shank.md) | 肉层薄、骨比例高 | 煎、烤、直接烧烤 | 褐变完成时中心已过熟 |
-| [羊腱](lamb-shoulder-leg-rack-shank.md) | 外膜与结缔组织明显 | 炖、压力、低温慢煮 | 只看安全温度、不看时间 |
+| [鸡胸与鸡翅](chicken-breast-wing.md) | 鸡胸瘦且厚薄不均；鸡翅皮骨比例高 | 煎、烤、低温慢煮、空气炸 | 很小温差带来明显失水差；表面与中心不同步 |
+| [鸡腿与整鸡](chicken-thigh-leg-whole.md) | 多肌群、骨架、皮与几何差异并存 | 烤、炖、压力、分段处理 | 皮软、关节附近测温错误、胸腿不同步 |
+| [羊肩](lamb-shoulder-neck-shank.md) | 多肌肉、结缔组织较多 | [炖与带盖慢烤](../methods/moist-heat.md) | 外层失水而内部仍韧 |
+| [羊腿](lamb-leg.md) | 多肌群、整体较瘦 | [烤](../methods/dry-heat.md)、拆分肌群处理 | 单点测温代表性不足 |
+| [羊排](lamb-rack-loin-breast.md) | 肉层薄、骨比例高 | 煎、烤、直接烧烤 | 褐变完成时中心已过熟 |
+| [羊腱](lamb-shoulder-neck-shank.md) | 外膜与结缔组织明显 | 炖、压力、低温慢煮 | 只看安全温度、不看时间 |
 
 “胶原高/低”和“脂肪高/低”是相对分类，不是固定化学分析值。
 

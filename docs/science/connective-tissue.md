@@ -22,6 +22,23 @@ citation_ids: [connective-whc-2022, sous-vide-beef-2018]
 
 牛胸、牛肩、牛肋、猪肩等高结缔组织切块通常能从长时间湿热或受控慢加热获益。鸡胸等低结缔组织切块延长高温加热往往先付出更多失水成本。
 
+## 关键数值与适用范围
+
+<div class="ms-fact-strip">
+  <div class="ms-fact">
+    <span class="ms-fact__label">牛半腱肌研究</span>
+    <span class="ms-fact__value">45°C / 65°C × 3 h</span>
+    <span class="ms-fact__context">另含 45→65°C 共 6 h 与 75°C 30 min 对照；研究的是特定肌肉。</span>
+  </div>
+  <div class="ms-fact">
+    <span class="ms-fact__label">猪肌肉研究样本</span>
+    <span class="ms-fact__value">40 × 40 × 50 mm</span>
+    <span class="ms-fact__context">约 100 g，在 100°C 环境加热 30 min、中心约 97°C；不同肌肉结果不同。</span>
+  </div>
+</div>
+
+这些条件用于说明温度、时间、尺寸和肌肉身份必须同时记录，不能被改写成通用烹饪建议。
+
 ## 关键变量
 
 - 切块与具体肌肉；

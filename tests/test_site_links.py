@@ -45,3 +45,18 @@ def test_site_link_validator_understands_deployment_base_path(tmp_path: Path) ->
     _write(tmp_path / "cuts" / "index.html", '<h1 id="cuts">部位</h1>')
 
     assert validate_site_links(tmp_path, base_path="/meat-science/") == []
+
+
+def test_site_link_validator_checks_lazy_graph_assets(tmp_path: Path) -> None:
+    _write(
+        tmp_path / "explore" / "knowledge-map" / "index.html",
+        '<div data-graph-url="../../assets/data/graph.json" '
+        'data-library-url="../../assets/vendor/graph.min.js"></div>',
+    )
+    _write(tmp_path / "assets" / "data" / "graph.json", "{}")
+
+    errors = validate_site_links(tmp_path)
+
+    assert errors == [
+        "explore/knowledge-map/index.html: missing asset: ../../assets/vendor/graph.min.js"
+    ]

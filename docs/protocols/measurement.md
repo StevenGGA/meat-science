@@ -5,7 +5,7 @@ title: 质量、尺寸与温度测量
 type: protocol
 status: published
 summary: 定义家庭实验中原始质量、尺寸、温度位置、烹饪损失和成品率的可复现记录方式。
-citation_ids: [fsis-safe-temperature]
+citation_ids: [fsis-safe-temperature, fsis-food-thermometers]
 ---
 
 # 质量、尺寸与温度测量
@@ -28,6 +28,28 @@ citation_ids: [fsis-safe-temperature]
 探针尖端进入预计最冷的可食部分；薄肉可从侧面插入。避开骨头、锅面和巨大脂肪缝。大块肉记录环境探针和至少两个肉内位置。
 
 [牛胸 flat 与 point](../cuts/brisket.md)需要分区，[整羊腿](../cuts/lamb-shoulder-leg-rack-shank.md)和大块猪腿需要多点，[鸡胸](../cuts/chicken-breast-and-thigh.md)则常要从侧面插入薄肉。安全终点应对照[即食安全温度](../safety/safe-temperatures.md)，而不是由本协议自行发明。
+
+## 温度计校验与不确定度
+
+<div class="ms-fact-strip">
+  <div class="ms-fact">
+    <span class="ms-fact__label">冰水校验点</span>
+    <span class="ms-fact__value">0°C</span>
+    <span class="ms-fact__context">探杆浸入约 50 mm，不接触杯壁或杯底，至少等待 30 秒。</span>
+  </div>
+  <div class="ms-fact">
+    <span class="ms-fact__label">沸水校验点</span>
+    <span class="ms-fact__value">海平面 100°C</span>
+    <span class="ms-fact__context">沸点随海拔和气压变化，记录当地修正值。</span>
+  </div>
+  <div class="ms-fact">
+    <span class="ms-fact__label">USDA 所述通常范围</span>
+    <span class="ms-fact__value">约 ±1.1–2.2°C</span>
+    <span class="ms-fact__context">实际以具体型号说明书和校验结果为准，分辨率不等于准确度。</span>
+  </div>
+</div>
+
+每次校验记录探针型号、读数分辨率、厂家标称精度、校验日期、校验点、原始读数和偏差。不要悄悄“修正”原始数据；保留原值，再另列校正值。官方操作来源见 [USDA FSIS Food Thermometers](../references.md#fsis-food-thermometers)。
 
 ## 公式
 

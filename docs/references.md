@@ -173,3 +173,99 @@ USDA Agricultural Marketing Service。用于香肠肉种配方、鲜制或腌制
 
 USDA Food Safety and Inspection Service。用于鲜香肠、熟香肠、烟熏香肠、干与半干香肠的标签和家庭安全边界。
 [USDA FSIS 页面](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/meat-catfish/sausages-and-food-safety)
+
+## 羊肉分割、处理与肌群差异
+
+<a id="usda-imps-lamb-200"></a>
+### USDA IMPS 新鲜羊肉 Series 200
+
+USDA Agricultural Marketing Service，2022。用于羊胴体原始分割、采购名称、切块边界、肌肉组成和公制规格。
+[USDA PDF](https://www.ams.usda.gov/sites/default/files/media/Lamb_IMPS200Series_2022.pdf)
+
+<a id="fsis-lamb-farm-table"></a>
+### FSIS Lamb From Farm to Table
+
+USDA Food Safety and Inspection Service。用于家庭处理羊肉的解冻、冷藏、测温、安全终点及近似烹饪时间。
+[USDA FSIS 页面](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/meat-catfish/lamb-farm-table)
+
+<a id="lamb-muscle-tenderness-2015"></a>
+### 不同羊肌肉的嫩度驱动因素
+
+Starkey 等，2016，DOI: 10.1016/j.meatsci.2015.11.013。比较背最长肌、半膜肌和股二头肌，说明肌节长度、胶原、肌内脂肪、pH 和蛋白降解对不同肌肉的解释力并不相同。
+[PubMed 摘要](https://pubmed.ncbi.nlm.nih.gov/26613188/)
+
+<a id="lamb-leg-cooking-2023"></a>
+### 羊腿肌群在烧烤与烤制条件下的感官差异
+
+Al-Moadhen、Lees、Pannier、McGilchrist，2023，DOI: 10.3390/foods12193609。研究对象为 65 只羔羊的 knuckle、outside flat 和 topside；具体结果只适用于文中样品、切法与加热协议。
+[PMC 全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10572276/)
+
+## 冷却、测温与定量研究补充
+
+<a id="fsis-leftovers"></a>
+### FSIS Leftovers and Food Safety
+
+USDA Food Safety and Inspection Service。用于家庭熟食的及时冷藏、浅容器冷却、3–4 天冷藏期限和 73.9°C 再加热要求。
+[USDA FSIS 页面](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety)
+
+<a id="fda-food-code-2022"></a>
+### FDA Food Code 2022
+
+U.S. Food and Drug Administration，2022。它是供零售与餐饮监管采用的模型规范；本项目仅用其说明专业冷却、冷热藏和为热藏而再加热的测量框架，不把它写成普适家庭法规。
+[FDA PDF](https://www.fda.gov/media/164194/download)
+
+<a id="fsis-food-thermometers"></a>
+### FSIS Food Thermometers
+
+USDA Food Safety and Inspection Service。用于食品温度计的典型精度、正确探针位置，以及冰水和沸水校验步骤。
+[USDA FSIS 页面](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-thermometers)
+
+<a id="pork-protein-dsc-2006"></a>
+### 猪肉加热中的 NMR 与差示扫描量热
+
+Bertram、Wu、van den Berg、Andersen，2006，DOI: 10.1016/j.meatsci.2006.05.020。研究猪肉样品在 25–75°C 九个温度水平下的蛋白质热转变和水分性质；数值只按该实验条件解释。
+[DOI](https://doi.org/10.1016/j.meatsci.2006.05.020)
+
+<a id="chicken-salt-dose-2013"></a>
+### 冻藏鸡胸的氯化钠剂量研究
+
+Petracci、Rimini、Mulder、Cavani，2013，DOI: 10.2141/jpsa.0120173。12 个盐浓度组覆盖 0–2%；样品来自单一鸡群，并经历 −24°C 三个月冻藏及 2–4°C、72 小时解冻，不能直接当作所有鲜肉的通用配方。
+[J-STAGE 全文](https://www.jstage.jst.go.jp/article/jpsa/50/4/50_0120173/_article)
+
+<a id="brisket-endpoint-hold-2025"></a>
+### 牛胸终点温度与保温时间
+
+Kerth、Wall、Grayson-Holter，2025，DOI: 10.22175/mmb.18269。96 副 USDA Choice 牛胸在商业烟熏炉中按 4 个终点温度与 2 个保温时间处理；结果适用于该样品和设备矩阵，不是家庭 BBQ 的唯一最优答案。
+[期刊页面](https://www.iastatedigitalpress.com/mmb/article/id/18269/)
+
+## 鸡肉采购、部位识别与家庭安全
+
+<a id="usda-ams-fpps-consumer-chicken-2024"></a>
+### USDA AMS Consumer Pack Chicken 2024
+
+USDA Agricultural Marketing Service，2024。用于整鸡、半胸、去骨去皮鸡胸和去骨去皮鸡腿的联邦采购身份、原料胴体范围及包装边界。这是采购规格，不是烹饪时间或熟度标准。
+[USDA PDF](https://www.ams.usda.gov/sites/default/files/media/FPPSConsumerPackChickenAugust2024.pdf)
+
+<a id="usda-ams-fpps-chicken-parts-2024"></a>
+### USDA AMS Frozen Chicken Parts 2024
+
+USDA Agricultural Marketing Service，2024。用于八块鸡、小腿、腿四分体和去背鸡大腿的采购身份、原料胴体范围与自然比例。文中的包装、批量和等级要求只按联邦采购语境解释。
+[USDA PDF](https://www.ams.usda.gov/sites/default/files/media/FPPSChickenPartsFinal03212024.pdf)
+
+<a id="usda-ams-poultry-picture-series"></a>
+### USDA AMS Poultry Picture Series
+
+USDA Agricultural Marketing Service。用于核对鸡胸、鸡腿、鸡小腿、整翅、翅根和翅中等部位及分级外观；图片标准不提供家庭安全终点。
+[USDA AMS 页面](https://www.ams.usda.gov/book/poultry-picture-series)
+
+<a id="fsis-chicken-farm-table"></a>
+### FSIS Chicken from Farm to Table
+
+USDA Food Safety and Inspection Service。用于家庭鸡肉冷藏与解冻、避免清洗生鸡、近似烹饪计划时间、温度计位置和 73.9°C 最低中心温度。页面给出的时间是计划近似值，不能替代温度实测。
+[USDA FSIS 页面](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/poultry/chicken-farm-table)
+
+<a id="fsis-stuffing-safety"></a>
+### FSIS Stuffing and Food Safety
+
+USDA Food Safety and Inspection Service。用于家庭填馅禽肉的即时烹饪、最低烤箱设定与馅料中心安全温度；不替代产品包装说明或专业危害控制。
+[USDA FSIS 页面](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/poultry/stuffing-and-food-safety)

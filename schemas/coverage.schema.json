@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://stevengga.github.io/meat-science/schemas/coverage.schema.json",
+  "title": "Encyclopedia coverage manifest",
+  "type": "object",
+  "required": ["schema_version", "scope", "domains"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "scope": {
+      "type": "object",
+      "required": ["core_species", "supplementary_species", "excluded_domains"],
+      "properties": {
+        "core_species": {
+          "type": "array",
+          "items": {"enum": ["beef", "pork", "lamb", "chicken"]},
+          "minItems": 4,
+          "maxItems": 4,
+          "uniqueItems": true
+        },
+        "supplementary_species": {
+          "type": "array",
+          "items": {"enum": ["turkey", "duck"]},
+          "uniqueItems": true
+        },
+        "excluded_domains": {
+          "type": "array",
+          "items": {"enum": ["fish", "seafood"]},
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "domains": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "entries"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+          "title": {"type": "string", "minLength": 2},
+          "entries": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["id", "title", "tier", "priority", "status", "page", "gaps"],
+              "properties": {
+                "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+                "title": {"type": "string", "minLength": 2},
+                "tier": {"enum": ["core", "btw", "future"]},
+                "priority": {"enum": ["p0", "p1", "p2", "later"]},
+                "status": {"enum": ["usable", "expand", "planned", "deferred"]},
+                "page": {"type": ["string", "null"], "pattern": "^[^/].*\\.md$"},
+                "gaps": {
+                  "type": "array",
+                  "items": {"type": "string", "minLength": 2},
+                  "uniqueItems": true
+                }
+              },
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}
