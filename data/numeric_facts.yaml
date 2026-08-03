@@ -10,8 +10,9 @@ facts:
     duration_seconds: 180
     duration_label: 静置
     source_citation_id: fsis-safe-temperature
+    source_locator: Beef Pork Veal and Lamb Steaks Chops Roasts 行
     page: safety/safe-temperatures.md
-    non_extrapolation: 仅适用于整块牛、猪、羊肉，不可套用于绞肉、机械嫩化肉或禽肉。
+    non_extrapolation: 仅适用于完整整肌，不可套用于绞肉、机械嫩化肉、注射肉或禽肉。
 
   - id: ground-red-meat-minimum
     fact_type: safety
@@ -21,19 +22,35 @@ facts:
     context: USDA 家庭即食安全表；在肉饼或肉馅最冷可食位置测量。
     canonical: {kind: scalar, value: 71.1, unit: °C}
     source_citation_id: fsis-safe-temperature
+    source_locator: Ground Meats 行
     page: safety/safe-temperatures.md
-    non_extrapolation: 不可因原料来自整块肉而改用整块肉的较低温度，也不适用于禽肉馅。
+    non_extrapolation: 不可因原料来自整块肉而改用整肌的较低温度，也不适用于禽肉馅。
 
   - id: poultry-minimum
     fact_type: safety
     title: 禽肉最低中心温度
     species: [chicken, turkey, duck]
     food_form: poultry
-    context: USDA 家庭即食安全表；包括整块、带骨和绞碎禽肉。
+    context: USDA 家庭即食安全表；包括整只、带骨、去骨和绞碎禽肉。
     canonical: {kind: scalar, value: 73.9, unit: °C}
     source_citation_id: fsis-safe-temperature
+    source_locator: All Poultry 行
     page: safety/safe-temperatures.md
     non_extrapolation: 颜色、流汁颜色和肉质触感都不能替代最冷可食位置的温度测量。
+
+  - id: mechanically-tenderized-beef-minimum
+    fact_type: safety
+    title: 机械嫩化牛肉最低中心温度
+    species: [beef]
+    food_form: mechanically-tenderized
+    context: USDA 家庭处理针刺或刀片嫩化牛肉的最低时间温度；应先查看标签。
+    canonical: {kind: scalar, value: 62.8, unit: °C}
+    duration_seconds: 180
+    duration_label: 静置
+    source_citation_id: fsis-mechanically-tenderized-beef
+    source_locator: How should mechanically tenderized beef be cooked 段
+    page: safety/intact-ground-injected.md
+    non_extrapolation: 不能按表面可杀菌的完整整肌模型处理，针或刀片可能把表面细菌带入内部。
 
   - id: leftovers-reheat-minimum
     fact_type: safety
@@ -43,6 +60,7 @@ facts:
     context: USDA 家庭剩菜指南；再加热时检查最冷处和多个位置。
     canonical: {kind: scalar, value: 73.9, unit: °C}
     source_citation_id: fsis-leftovers
+    source_locator: Reheating Leftovers 段
     page: safety/cooling-holding-reheating.md
     non_extrapolation: 这是再加热安全底线，不是初次烹调所有整块肉的统一口感终点。
 
@@ -54,8 +72,36 @@ facts:
     context: 熟食离开加热或保温设备后，应在该最长时间内放入冷藏条件。
     canonical: {kind: scalar, value: 7200, unit: s}
     source_citation_id: fsis-leftovers
+    source_locator: Keep Food out of the Danger Zone 段
     page: safety/cooling-holding-reheating.md
     non_extrapolation: 这不是允许食物先静置两小时再开始降温；高于约 32.2°C 的环境窗口更短。
+
+  - id: household-hot-weather-refrigeration-window
+    fact_type: safety
+    title: 高温环境熟食冷藏窗口
+    species: all
+    food_form: cooked-food
+    context: USDA 家庭剩菜指南针对环境温度高于约 32.2°C 时的最长室外暴露窗口。
+    canonical: {kind: scalar, value: 3600, unit: s}
+    conditions:
+      - label: 环境温度高于
+        quantity: {kind: scalar, value: 32.2, unit: °C}
+    source_citation_id: fsis-leftovers
+    source_locator: Keep Food out of the Danger Zone 段
+    page: safety/cooling-holding-reheating.md
+    non_extrapolation: 这不是所有温度下的通用冷却曲线，也不表示在一小时内微生物风险为零。
+
+  - id: household-leftovers-refrigerated-life
+    fact_type: safety
+    title: 家庭熟食冷藏期限
+    species: all
+    food_form: cooked-leftovers
+    context: USDA 家庭剩菜指南对及时冷却并持续冷藏的熟食给出的储存窗口。
+    canonical: {kind: range, min: 259200, max: 345600, unit: s}
+    source_citation_id: fsis-leftovers
+    source_locator: Store Leftovers Safely 段
+    page: safety/cooling-holding-reheating.md
+    non_extrapolation: 仅在前处理、冷却、容器和冷藏温度均受控时适用；不能凭气味延长窗口。
 
   - id: retail-cooling-first-stage
     fact_type: safety
@@ -64,7 +110,13 @@ facts:
     food_form: cooked-tcs-food
     context: FDA Food Code 2022 的零售餐饮模型要求食品由 57°C 降至 21°C。
     canonical: {kind: scalar, value: 7200, unit: s}
+    conditions:
+      - label: 起始温度
+        quantity: {kind: scalar, value: 57, unit: °C}
+      - label: 阶段终温
+        quantity: {kind: scalar, value: 21, unit: °C}
     source_citation_id: fda-food-code-2022
+    source_locator: §3-501.14 Cooling
     page: safety/cooling-holding-reheating.md
     non_extrapolation: 这是零售餐饮监管模型，不是脱离设备、容器和卫生体系后自动适用的家庭法规。
 
@@ -75,9 +127,68 @@ facts:
     food_form: cooked-tcs-food
     context: FDA Food Code 2022 的零售餐饮模型要求食品由 57°C 降至 5°C。
     canonical: {kind: scalar, value: 21600, unit: s}
+    conditions:
+      - label: 起始温度
+        quantity: {kind: scalar, value: 57, unit: °C}
+      - label: 最终温度
+        quantity: {kind: scalar, value: 5, unit: °C}
     source_citation_id: fda-food-code-2022
+    source_locator: §3-501.14 Cooling
     page: safety/cooling-holding-reheating.md
-    non_extrapolation: 总时限包含第一阶段；不可把两个时限相加，也不可替代产品专用验证流程。
+    non_extrapolation: 总时限包含第一阶段；不可把两段时限相加，也不可替代产品专用验证流程。
+
+  - id: retail-hot-holding-minimum
+    fact_type: safety
+    title: 零售餐饮热保温下限
+    species: all
+    food_form: hot-held-tcs-food
+    context: FDA Food Code 2022 对需要时间温度控制食品的热保温基准。
+    canonical: {kind: scalar, value: 57, unit: °C}
+    source_citation_id: fda-food-code-2022
+    source_locator: §3-501.16 Hot and Cold Holding
+    page: safety/cooling-holding-reheating.md
+    non_extrapolation: 这是零售餐饮模型下限，不是所有肉类的初次烹调终点或最佳保温品质温度。
+
+  - id: retail-cold-holding-maximum
+    fact_type: safety
+    title: 零售餐饮冷藏上限
+    species: all
+    food_form: cold-held-tcs-food
+    context: FDA Food Code 2022 对需要时间温度控制食品的冷藏基准上限。
+    canonical: {kind: scalar, value: 5, unit: °C}
+    source_citation_id: fda-food-code-2022
+    source_locator: §3-501.16 Hot and Cold Holding
+    page: safety/cooling-holding-reheating.md
+    non_extrapolation: 这是零售餐饮模型的产品温度上限，不等于冰箱设定值，也不能补救缓慢冷却。
+
+  - id: retail-reheat-for-hot-holding
+    fact_type: safety
+    title: 零售餐饮再加热热保温时间温度
+    species: all
+    food_form: reheated-for-hot-holding
+    context: FDA Food Code 2022 对煮熟、冷却后再加热并进入热保温的食品模型。
+    canonical: {kind: scalar, value: 74, unit: °C}
+    duration_seconds: 15
+    duration_label: 保持
+    conditions:
+      - label: 完成加热窗口
+        quantity: {kind: scalar, value: 7200, unit: s}
+    source_citation_id: fda-food-code-2022
+    source_locator: §3-403.11 Reheating for Hot Holding
+    page: safety/cooling-holding-reheating.md
+    non_extrapolation: 不等于所有家庭剩菜的唯一流程，也不适用于原包装商业加工食品的另一套条款。
+
+  - id: handwashing-minimum
+    fact_type: safety
+    title: 处理生绞肉后的洗手时长
+    species: all
+    food_form: raw-ground-meat-handling
+    context: USDA 绞牛肉家庭安全页面要求用肥皂和温水清洗双手。
+    canonical: {kind: scalar, value: 20, unit: s}
+    source_citation_id: fsis-ground-beef-safety
+    source_locator: How should raw ground beef be handled 段
+    page: safety/cross-contamination-thermometer-hygiene.md
+    non_extrapolation: 洗手不能替代表面清洁、器具分离、温度计探针清洗和安全加热。
 
   - id: household-smoker-air-range
     fact_type: safety
@@ -88,6 +199,7 @@ facts:
     canonical: {kind: range, min: 107.2, max: 148.9, unit: °C}
     approximate: true
     source_citation_id: fsis-smoking
+    source_locator: Use Two Thermometers 段
     page: methods/smoking.md
     non_extrapolation: 炉温不是肉中心温度，也不是烟味、树皮或任一切块的口感最优范围。
 
@@ -96,11 +208,15 @@ facts:
     title: 食品温度计冰水校验点
     species: all
     food_form: thermometer-check
-    context: 探杆浸入冰水约 50 mm，不接触容器壁或底，并等待读数稳定。
+    context: 探针浸入冰水约 50 mm，不接触容器壁或底，并等待读数稳定。
     canonical: {kind: scalar, value: 0, unit: °C}
     duration_seconds: 30
     duration_label: 等待
+    conditions:
+      - label: 浸入深度约
+        quantity: {kind: scalar, value: 50, unit: mm}
     source_citation_id: fsis-food-thermometers
+    source_locator: Ice Water Method 段
     page: protocols/measurement.md
     non_extrapolation: 单点校验不能证明整个量程准确；应保留原始读数并结合具体型号说明书。
 
@@ -113,6 +229,7 @@ facts:
     canonical: {kind: range, min: 1.1, max: 2.2, unit: °C}
     approximate: true
     source_citation_id: fsis-food-thermometers
+    source_locator: Types of Food Thermometers 段
     page: protocols/measurement.md
     non_extrapolation: 这是典型范围而非每支探针的保证值；分辨率也不等于准确度。
 
@@ -125,6 +242,7 @@ facts:
     canonical: {kind: scalar, value: 54, unit: °C}
     approximate: true
     source_citation_id: pork-protein-dsc-2006
+    source_locator: Results 的 DSC peak temperatures
     page: science/heat-and-proteins.md
     non_extrapolation: DSC 峰是特定样品和实验条件下的热分析信号，不是家庭熟度或安全开关。
 
@@ -137,6 +255,7 @@ facts:
     canonical: {kind: scalar, value: 65, unit: °C}
     approximate: true
     source_citation_id: pork-protein-dsc-2006
+    source_locator: Results 的 DSC peak temperatures
     page: science/heat-and-proteins.md
     non_extrapolation: DSC 峰是特定样品和实验条件下的热分析信号，不是家庭熟度或安全开关。
 
@@ -149,8 +268,197 @@ facts:
     canonical: {kind: scalar, value: 77, unit: °C}
     approximate: true
     source_citation_id: pork-protein-dsc-2006
+    source_locator: Results 的 DSC peak temperatures
     page: science/heat-and-proteins.md
     non_extrapolation: DSC 峰是特定样品和实验条件下的热分析信号，不是家庭熟度或安全开关。
+
+  - id: chicken-myosin-denaturation-start
+    fact_type: study
+    title: 鸡胸研究讨论的肌球蛋白变性起始温度
+    species: [chicken]
+    food_form: breast-research-sample
+    context: Bowker 与 Zhuang 的鸡胸终点温度研究在讨论中解释蛋白与失水变化。
+    canonical: {kind: scalar, value: 40, unit: °C}
+    approximate: true
+    source_citation_id: heat-chicken-proteins-2021
+    source_locator: Discussion 的 protein denaturation 段
+    page: science/heat-and-proteins.md
+    non_extrapolation: 这是变化区间的起点解释，不是所有鸡肉、升温速率和盐 pH 条件下的瞬时开关。
+
+  - id: chicken-myosin-denaturation-complete
+    fact_type: study
+    title: 鸡胸研究讨论的肌球蛋白主要完成温度
+    species: [chicken]
+    food_form: breast-research-sample
+    context: 同一研究讨论指出肌球蛋白在 53°C 以上已完成其所述变性过程。
+    canonical: {kind: scalar, value: 53, unit: °C}
+    approximate: true
+    source_citation_id: heat-chicken-proteins-2021
+    source_locator: Discussion 的 protein denaturation 段
+    page: science/heat-and-proteins.md
+    non_extrapolation: 不能把此值解释为安全完成、整块均温或水分损失结束。
+
+  - id: chicken-collagen-severe-shrinkage-start
+    fact_type: study
+    title: 鸡胸研究讨论的胶原明显收缩起点
+    species: [chicken]
+    food_form: breast-research-sample
+    context: 同一研究用该温区解释 57°C 处理后组织空间与水迁移的变化。
+    canonical: {kind: scalar, value: 57, unit: °C}
+    approximate: true
+    source_citation_id: heat-chicken-proteins-2021
+    source_locator: Discussion 的 collagen shrinkage 段
+    page: science/connective-tissue.md
+    non_extrapolation: 胶原收缩不等于胶原已经转化成明胶，且鸡胸不能代表高胶原牛胸或羊腱。
+
+  - id: chicken-actin-myofibril-shrinkage-range
+    fact_type: study
+    title: 鸡胸研究讨论的肌动蛋白与肌原纤维强收缩区间
+    species: [chicken]
+    food_form: breast-research-sample
+    context: 研究讨论把该区间与肌动蛋白变性、肌原纤维收缩及更多水分损失联系起来。
+    canonical: {kind: range, min: 66, max: 73, unit: °C}
+    approximate: true
+    source_citation_id: heat-chicken-proteins-2021
+    source_locator: Discussion 的 actin and myofibril shrinkage 段
+    page: science/heat-and-proteins.md
+    non_extrapolation: 区间来自特定鸡胸研究及其文献解释，不是所有肉种共同的精确边界。
+
+  - id: chicken-sous-vide-lowest-cook-loss
+    fact_type: study
+    title: 鸡肉低温慢煮研究最低蒸煮损失
+    species: [chicken]
+    food_form: breast-and-thigh-research-sample
+    context: Park 等人的鸡胸与鸡腿低温慢煮矩阵中，55°C 三小时组报告最低蒸煮损失。
+    canonical: {kind: scalar, value: 9.79, unit: "%"}
+    conditions:
+      - label: 水浴温度
+        quantity: {kind: scalar, value: 55, unit: °C}
+      - label: 保温时间
+        quantity: {kind: scalar, value: 10800, unit: s}
+    source_citation_id: chicken-sous-vide-2023
+    source_locator: Results 的 cooking loss 段与 Figure 1
+    page: methods/sous-vide.md
+    non_extrapolation: 这是研究样品合并结果，不是家庭禽肉在 55°C 三小时即可安全的证明。
+
+  - id: chicken-sous-vide-moisture-55c-3h
+    fact_type: study
+    title: 鸡肉低温慢煮 55°C 三小时组含水量
+    species: [chicken]
+    food_form: breast-and-thigh-research-sample
+    context: Park 等人的近似组成分析结果，鸡胸和鸡腿作为模型因素同时分析。
+    canonical: {kind: scalar, value: 72.45, unit: g/100g}
+    conditions:
+      - label: 水浴温度
+        quantity: {kind: scalar, value: 55, unit: °C}
+      - label: 保温时间
+        quantity: {kind: scalar, value: 10800, unit: s}
+    source_citation_id: chicken-sous-vide-2023
+    source_locator: Table 2 Moisture 行
+    page: methods/sous-vide.md
+    non_extrapolation: 含水量不是入口多汁感，也不能单独代表成品率、嫩度或安全性。
+
+  - id: chicken-sous-vide-moisture-65c-6h
+    fact_type: study
+    title: 鸡肉低温慢煮 65°C 六小时组含水量
+    species: [chicken]
+    food_form: breast-and-thigh-research-sample
+    context: Park 等人的近似组成分析结果，在该研究矩阵中低于 55°C 三小时组。
+    canonical: {kind: scalar, value: 68.49, unit: g/100g}
+    conditions:
+      - label: 水浴温度
+        quantity: {kind: scalar, value: 65, unit: °C}
+      - label: 保温时间
+        quantity: {kind: scalar, value: 21600, unit: s}
+    source_citation_id: chicken-sous-vide-2023
+    source_locator: Table 2 Moisture 行
+    page: methods/sous-vide.md
+    non_extrapolation: 两组差异同时包含温度和时间，不能只归因于其中一个变量。
+
+  - id: beef-sous-vide-shear-45c-3h
+    fact_type: study
+    title: 牛半腱肌 45°C 三小时组剪切力
+    species: [beef]
+    food_form: semitendinosus-research-sample
+    context: Ismail 等人的低温长时研究报告 Warner Bratzler 剪切力均值。
+    canonical: {kind: scalar, value: 31.49, unit: N}
+    conditions:
+      - label: 处理温度
+        quantity: {kind: scalar, value: 45, unit: °C}
+      - label: 处理时间
+        quantity: {kind: scalar, value: 10800, unit: s}
+    source_citation_id: sous-vide-beef-2018
+    source_locator: Table 2 Warner Bratzler shear force 行
+    page: science/muscle-and-tenderness.md
+    non_extrapolation: 低剪切力不等于完成烹调、安全或感官最佳；45°C 组的结构状态必须按原研究解释。
+
+  - id: beef-sous-vide-shear-65c-3h
+    fact_type: study
+    title: 牛半腱肌 65°C 三小时组剪切力
+    species: [beef]
+    food_form: semitendinosus-research-sample
+    context: Ismail 等人的低温长时研究报告 Warner Bratzler 剪切力均值。
+    canonical: {kind: scalar, value: 75.54, unit: N}
+    conditions:
+      - label: 处理温度
+        quantity: {kind: scalar, value: 65, unit: °C}
+      - label: 处理时间
+        quantity: {kind: scalar, value: 10800, unit: s}
+    source_citation_id: sous-vide-beef-2018
+    source_locator: Table 2 Warner Bratzler shear force 行
+    page: science/muscle-and-tenderness.md
+    non_extrapolation: 单个三小时温度点不能代表更长时间的胶原转化，也不能跨切块外推。
+
+  - id: beef-sous-vide-shear-sequential
+    fact_type: study
+    title: 牛半腱肌 45→65°C 顺序组剪切力
+    species: [beef]
+    food_form: semitendinosus-research-sample
+    context: Ismail 等人的顺序温度组总处理六小时，报告 Warner Bratzler 剪切力均值。
+    canonical: {kind: scalar, value: 63.57, unit: N}
+    conditions:
+      - label: 总处理时间
+        quantity: {kind: scalar, value: 21600, unit: s}
+      - label: 第一阶段温度
+        quantity: {kind: scalar, value: 45, unit: °C}
+      - label: 第二阶段温度
+        quantity: {kind: scalar, value: 65, unit: °C}
+    source_citation_id: sous-vide-beef-2018
+    source_locator: Table 2 SV45-65 组
+    page: methods/compound-strategies.md
+    non_extrapolation: 这是特定顺序和总时长，不证明任意两阶段程序都优于单阶段。
+
+  - id: beef-control-shear-75c-30m
+    fact_type: study
+    title: 牛半腱肌 75°C 三十分钟对照组剪切力
+    species: [beef]
+    food_form: semitendinosus-research-sample
+    context: Ismail 等人的常规高温短时对照组 Warner Bratzler 剪切力均值。
+    canonical: {kind: scalar, value: 63.08, unit: N}
+    conditions:
+      - label: 处理温度
+        quantity: {kind: scalar, value: 75, unit: °C}
+      - label: 处理时间
+        quantity: {kind: scalar, value: 1800, unit: s}
+    source_citation_id: sous-vide-beef-2018
+    source_locator: Table 2 CON75 组
+    page: science/muscle-and-tenderness.md
+    non_extrapolation: 与顺序组数值接近不表示内部机制、失水或感官结果相同。
+
+  - id: pork-sodium-diffusion-21c
+    fact_type: study
+    title: 猪肉中钠的一维扩散系数量级
+    species: [pork]
+    food_form: cylindrical-research-sample
+    context: Vestergaard 等人用 22Na 示踪和规定圆柱几何从单端扩散得到的系数范围。
+    canonical: {kind: range, min: 0.0000000005, max: 0.0000000007, unit: m²/s}
+    conditions:
+      - label: 实验温度
+        quantity: {kind: scalar, value: 21, unit: °C}
+    source_citation_id: pork-sodium-diffusion-2007
+    source_locator: Abstract 的 diffusion coefficients
+    page: science/water-salt-ph.md
+    non_extrapolation: 这是规定几何与单向扩散实验的数量级；真实肉块受纤维、脂肪、膜、温度和个体差异影响。
 
   - id: chicken-salt-study-range
     fact_type: study
@@ -159,9 +467,114 @@ facts:
     food_form: frozen-breast-research-sample
     context: Petracci 等人的研究设置 12 个盐量档位，覆盖该完整研究范围。
     canonical: {kind: range, min: 0, max: 2, unit: "%"}
+    conditions:
+      - label: 冻藏温度
+        quantity: {kind: scalar, value: -24, unit: °C}
     source_citation_id: chicken-salt-dose-2013
+    source_locator: Materials and Methods 的 NaCl treatments
     page: ingredients/salt-brines-injection.md
-    non_extrapolation: 样品曾在 -24°C 冻藏三个月后解冻；不可直接当作新鲜鸡胸的家庭配方。
+    non_extrapolation: 样品曾冷冻三个月后解冻；不可直接当作新鲜鸡胸的家庭配方。
+
+  - id: pork-dry-air-100c-time-to-75c
+    fact_type: study
+    title: 猪里脊 100°C 干空气中心到 75°C 时间
+    species: [pork]
+    food_form: loin-research-sample
+    context: Rinaldi 等人的强制对流烤箱研究；表中平均时间与相对湿度对应同一处理。
+    canonical: {kind: scalar, value: 4698, unit: s}
+    conditions:
+      - label: 烤箱温度
+        quantity: {kind: scalar, value: 100, unit: °C}
+      - label: 相对湿度约
+        quantity: {kind: scalar, value: 5.1, unit: "%"}
+      - label: 样品短边
+        quantity: {kind: scalar, value: 30, unit: mm}
+      - label: 样品长边
+        quantity: {kind: scalar, value: 60, unit: mm}
+      - label: 中心终温
+        quantity: {kind: scalar, value: 75, unit: °C}
+    source_citation_id: pork-air-steam-2010
+    source_locator: Table 1 FC 100°C 行
+    page: science/heat-and-proteins.md
+    non_extrapolation: 只适用于该尺寸、初温、风速、设备和终点；不是每 30 mm 猪肉的通用时间表。
+
+  - id: pork-steam-100c-time-to-75c
+    fact_type: study
+    title: 猪里脊 100°C 蒸汽组合中心到 75°C 时间
+    species: [pork]
+    food_form: loin-research-sample
+    context: 同一研究的强制对流加蒸汽组；高湿与干空气组样品几何和中心终点相同。
+    canonical: {kind: scalar, value: 618, unit: s}
+    conditions:
+      - label: 烤箱温度
+        quantity: {kind: scalar, value: 100, unit: °C}
+      - label: 相对湿度约
+        quantity: {kind: scalar, value: 87.8, unit: "%"}
+      - label: 样品短边
+        quantity: {kind: scalar, value: 30, unit: mm}
+      - label: 样品长边
+        quantity: {kind: scalar, value: 60, unit: mm}
+      - label: 中心终温
+        quantity: {kind: scalar, value: 75, unit: °C}
+    source_citation_id: pork-air-steam-2010
+    source_locator: Table 1 FC/S 100°C 行
+    page: science/heat-and-proteins.md
+    non_extrapolation: 蒸汽组的快速升温依赖高湿、冷凝和特定风速设备，不能外推为普通家用烤箱蒸盘效果。
+
+  - id: pork-dry-air-140c-time-to-75c
+    fact_type: study
+    title: 猪里脊 140°C 干空气中心到 75°C 时间
+    species: [pork]
+    food_form: loin-research-sample
+    context: 同一研究的强制对流 140°C 组，样品仍为 30×30×60 mm。
+    canonical: {kind: scalar, value: 1194, unit: s}
+    conditions:
+      - label: 烤箱温度
+        quantity: {kind: scalar, value: 140, unit: °C}
+      - label: 相对湿度约
+        quantity: {kind: scalar, value: 2.1, unit: "%"}
+      - label: 中心终温
+        quantity: {kind: scalar, value: 75, unit: °C}
+    source_citation_id: pork-air-steam-2010
+    source_locator: Table 1 FC 140°C 行
+    page: methods/dry-heat.md
+    non_extrapolation: 时间同时受形状、初温、表面换热和风速控制，不能只凭炉温缩放。
+
+  - id: pork-steam-140c-time-to-75c
+    fact_type: study
+    title: 猪里脊 140°C 蒸汽组合中心到 75°C 时间
+    species: [pork]
+    food_form: loin-research-sample
+    context: 同一研究的强制对流加蒸汽 140°C 组，样品仍为 30×30×60 mm。
+    canonical: {kind: scalar, value: 588, unit: s}
+    conditions:
+      - label: 烤箱温度
+        quantity: {kind: scalar, value: 140, unit: °C}
+      - label: 相对湿度约
+        quantity: {kind: scalar, value: 20.9, unit: "%"}
+      - label: 中心终温
+        quantity: {kind: scalar, value: 75, unit: °C}
+    source_citation_id: pork-air-steam-2010
+    source_locator: Table 1 FC/S 140°C 行
+    page: methods/moist-heat.md
+    non_extrapolation: 研究中的蒸汽注入和风速是设备条件，不能把相同炉温视为相同热通量。
+
+  - id: pork-freeze-thaw-loss-range
+    fact_type: study
+    title: 特定冷冻猪肉解冻损失范围
+    species: [pork]
+    food_form: belly-and-ham-research-sample
+    context: Ku 等人对约 500 g、厚 50–70 mm 猪腹与猪腿样品比较两种冷冻和四种解冻方法。
+    canonical: {kind: range, min: 0.63, max: 1.38, unit: "%"}
+    conditions:
+      - label: 样品厚度
+        quantity: {kind: range, min: 50, max: 70, unit: mm}
+      - label: 样品质量约
+        quantity: {kind: scalar, value: 500, unit: g}
+    source_citation_id: pork-freeze-thaw-2014
+    source_locator: Abstract 与 Table 1 thawing loss
+    page: science/freezing-thawing.md
+    non_extrapolation: 范围混合了部位、冷冻设备和解冻方法，不能证明微波对所有肉块品质最佳或最安全。
 
   - id: brisket-85c-hold-yield
     fact_type: study
@@ -172,6 +585,155 @@ facts:
     canonical: {kind: scalar, value: 59.3, unit: "%"}
     duration_seconds: 10800
     duration_label: 保温
+    conditions:
+      - label: 中心终点
+        quantity: {kind: scalar, value: 85, unit: °C}
     source_citation_id: brisket-endpoint-hold-2025
+    source_locator: Results 的 cooking yield
     page: cuts/brisket.md
-    non_extrapolation: 这是 85°C 终点后保温三小时的特定商业流程组结果，不是家庭唯一最优终点。
+    non_extrapolation: 这是特定商业设备、等级、修脂和烟熏程序的组结果，不是家庭唯一最优终点。
+
+  - id: brisket-90c-hold-yield
+    fact_type: study
+    title: 商业烟熏牛胸 90°C 后保温组产率
+    species: [beef]
+    food_form: whole-brisket-research-sample
+    context: 与 85°C 保温组同一研究矩阵，用于显示终点与保温共同改变产率。
+    canonical: {kind: scalar, value: 56, unit: "%"}
+    duration_seconds: 10800
+    duration_label: 保温
+    conditions:
+      - label: 中心终点
+        quantity: {kind: scalar, value: 90, unit: °C}
+    source_citation_id: brisket-endpoint-hold-2025
+    source_locator: Results 的 cooking yield
+    page: cuts/brisket.md
+    non_extrapolation: 59.3% 与 56.0% 是两个组结果，不能仅凭差值归因于温度而忽略样品变异与整个程序。
+
+  - id: brisket-flat-collagen-solubility-75c
+    fact_type: study
+    title: 牛胸 flat 75°C 无保温组胶原溶解度
+    species: [beef]
+    food_form: brisket-flat-research-sample
+    context: 同一商业烟熏研究中，75°C 无保温组报告最低的 flat 胶原溶解度。
+    canonical: {kind: scalar, value: 12.88, unit: "%"}
+    conditions:
+      - label: 中心终点
+        quantity: {kind: scalar, value: 75, unit: °C}
+      - label: 保温时间
+        quantity: {kind: scalar, value: 0, unit: s}
+    source_citation_id: brisket-endpoint-hold-2025
+    source_locator: Results 的 collagen solubility
+    page: science/connective-tissue.md
+    non_extrapolation: 胶原溶解度不是整块嫩度百分比；flat 与 point 也不能合并解释。
+
+  - id: brisket-point-collagen-solubility-75c
+    fact_type: study
+    title: 牛胸 point 75°C 无保温组胶原溶解度
+    species: [beef]
+    food_form: brisket-point-research-sample
+    context: 同一商业烟熏研究中，75°C 无保温组报告最低的 point 胶原溶解度。
+    canonical: {kind: scalar, value: 9.81, unit: "%"}
+    conditions:
+      - label: 中心终点
+        quantity: {kind: scalar, value: 75, unit: °C}
+      - label: 保温时间
+        quantity: {kind: scalar, value: 0, unit: s}
+    source_citation_id: brisket-endpoint-hold-2025
+    source_locator: Results 的 collagen solubility
+    page: science/connective-tissue.md
+    non_extrapolation: point 的脂肪和结构不同于 flat，不能用单一胶原数字预测整副牛胸口感。
+
+  - id: lamb-knuckle-grill-liking
+    fact_type: study
+    title: 羊腿 knuckle 规定烧烤条件总体喜好
+    species: [lamb]
+    food_form: leg-muscle-research-sample
+    context: 65 只羔羊研究中 knuckle 在规定接触烤盘条件下的消费者总体喜好均值。
+    canonical: {kind: scalar, value: 66.6, unit: score}
+    conditions:
+      - label: 离火中心温度约
+        quantity: {kind: scalar, value: 65, unit: °C}
+      - label: 样片厚度
+        quantity: {kind: scalar, value: 15, unit: mm}
+    source_citation_id: lamb-leg-cooking-2023
+    source_locator: Table 3 knuckle overall liking grill
+    page: cuts/lamb-leg.md
+    non_extrapolation: 分数属于规定样片、设备、时间、静置和评审流程，不能当作家庭配方评分保证。
+
+  - id: lamb-knuckle-roast-liking
+    fact_type: study
+    title: 羊腿 knuckle 规定烤制条件总体喜好
+    species: [lamb]
+    food_form: leg-muscle-research-sample
+    context: 同一研究中 knuckle 在 160°C 烤制条件下的消费者总体喜好均值。
+    canonical: {kind: scalar, value: 56, unit: score}
+    conditions:
+      - label: 离火中心温度约
+        quantity: {kind: scalar, value: 65, unit: °C}
+      - label: 静置至少
+        quantity: {kind: scalar, value: 600, unit: s}
+    source_citation_id: lamb-leg-cooking-2023
+    source_locator: Table 3 knuckle overall liking roast
+    page: cuts/lamb-leg.md
+    non_extrapolation: 与烧烤组的差异同时包含样品几何和热流方式，不能归结为烤箱本身。
+
+  - id: lamb-outside-grill-liking
+    fact_type: study
+    title: 羊腿 outside 规定烧烤条件总体喜好
+    species: [lamb]
+    food_form: leg-muscle-research-sample
+    context: 同一研究中 outside flat 在规定接触烤盘条件下的消费者总体喜好均值。
+    canonical: {kind: scalar, value: 61.7, unit: score}
+    conditions:
+      - label: 离火中心温度约
+        quantity: {kind: scalar, value: 65, unit: °C}
+    source_citation_id: lamb-leg-cooking-2023
+    source_locator: Table 3 outside overall liking grill
+    page: cuts/lamb-leg.md
+    non_extrapolation: 不能跨羊龄、肌群、切片厚度和消费者群体外推。
+
+  - id: lamb-outside-roast-liking
+    fact_type: study
+    title: 羊腿 outside 规定烤制条件总体喜好
+    species: [lamb]
+    food_form: leg-muscle-research-sample
+    context: 同一研究中 outside 在规定 160°C 烤制条件下的消费者总体喜好均值。
+    canonical: {kind: scalar, value: 52.9, unit: score}
+    conditions:
+      - label: 离火中心温度约
+        quantity: {kind: scalar, value: 65, unit: °C}
+    source_citation_id: lamb-leg-cooking-2023
+    source_locator: Table 3 outside overall liking roast
+    page: cuts/lamb-leg.md
+    non_extrapolation: 不能把单一分数解释成所有整羊腿烤制都会低于烧烤。
+
+  - id: lamb-topside-grill-liking
+    fact_type: study
+    title: 羊腿 topside 规定烧烤条件总体喜好
+    species: [lamb]
+    food_form: leg-muscle-research-sample
+    context: 同一研究中 topside 在规定接触烤盘条件下的消费者总体喜好均值。
+    canonical: {kind: scalar, value: 53.3, unit: score}
+    conditions:
+      - label: 离火中心温度约
+        quantity: {kind: scalar, value: 65, unit: °C}
+    source_citation_id: lamb-leg-cooking-2023
+    source_locator: Table 3 topside overall liking grill
+    page: cuts/lamb-leg.md
+    non_extrapolation: 分数是特定实验均值，不是羊腿肌群的固定品质常数。
+
+  - id: lamb-topside-roast-liking
+    fact_type: study
+    title: 羊腿 topside 规定烤制条件总体喜好
+    species: [lamb]
+    food_form: leg-muscle-research-sample
+    context: 同一研究中 topside 在规定 160°C 烤制条件下的消费者总体喜好均值。
+    canonical: {kind: scalar, value: 49.8, unit: score}
+    conditions:
+      - label: 离火中心温度约
+        quantity: {kind: scalar, value: 65, unit: °C}
+    source_citation_id: lamb-leg-cooking-2023
+    source_locator: Table 3 topside overall liking roast
+    page: cuts/lamb-leg.md
+    non_extrapolation: 实验比较是方法与几何的组合，不能单凭此值选择所有羊腿的做法。

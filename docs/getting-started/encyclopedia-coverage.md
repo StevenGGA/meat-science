@@ -16,10 +16,10 @@ citation_ids: []
 
 ## 当前概览
 
-- 条目总数：51
-- 可用：1
+- 条目总数：52
+- 可用：14
 - 需深化：34
-- 待建设：15
+- 待建设：3
 - 暂缓：1
 
 “可用”不表示最终真理；所有核心条目仍需随证据、测量和实验更新。
@@ -35,9 +35,9 @@ citation_ids: []
 | [脂肪、风味与多汁感](../science/fat-flavor-juiciness.md) | 核心 | 需深化 | P1 | 脂肪位置差异；氧化与感官数据 |
 | [褐变与静置](../science/browning-resting.md) | 核心 | 需深化 | P1 | 表面温度测量；余热曲线 |
 | [火、燃料、烟与烤炉控制](../science/fire-smoke-pit-control.md) | 核心 | 需深化 | P1 | 燃烧与气流量化；热区图协议 |
-| 宰后僵直、冷缩与熟成 | 核心 | 待建设 | P1 | 完整条目 |
-| 肌红蛋白、肉色与熟度误判 | 核心 | 待建设 | P1 | 完整条目 |
-| 冷冻、解冻与滴水损失 | 核心 | 待建设 | P1 | 完整条目 |
+| [宰后僵直、冷缩与熟成](../science/postmortem-aging.md) | 核心 | 可用 | P1 | 加入现代熟成条件研究和供应链差异 |
+| [肌红蛋白、肉色与熟度误判](../science/myoglobin-color-doneness.md) | 核心 | 可用 | P1 | 加入受控 pH 和包装气氛颜色数据 |
+| [冷冻、解冻与滴水损失](../science/freezing-thawing.md) | 核心 | 可用 | P1 | 加入牛羊鸡冻融对照和家庭冷藏解冻曲线 |
 | 脂质氧化与隔夜肉异味 | 核心 | 待建设 | P2 | 完整条目 |
 
 ## 物种与部位
@@ -81,9 +81,9 @@ citation_ids: []
 | --- | --- | --- | --- | --- |
 | [即食安全温度](../safety/safe-temperatures.md) | 核心 | 需深化 | P0 | 相关页面内嵌；时间温度条件 |
 | [高风险处理边界](../safety/high-risk-processes.md) | 核心 | 需深化 | P0 | 冷却保存数值；家庭与商业规则分离 |
-| 完整整肌、绞肉、注射与机械嫩化 | 核心 | 待建设 | P1 | 完整条目 |
+| [完整整肌、绞肉、注射与机械嫩化](../safety/intact-ground-injected.md) | 核心 | 可用 | P1 | 补充更多产品标签实例 |
 | [保温、冷却、储存与再加热](../safety/cooling-holding-reheating.md) | 核心 | 可用 | P0 | 家庭大块熟肉冷却曲线实测 |
-| 交叉污染与温度计卫生 | 核心 | 待建设 | P1 | 完整条目 |
+| [交叉污染与温度计卫生](../safety/cross-contamination-thermometer-hygiene.md) | 核心 | 可用 | P1 | 加入厨房动线照片或示意图 |
 | [亚硝酸盐腌制盐与烟](../ingredients/curing-salts-and-smoke.md) | 核心 | 需深化 | P1 | 验证配方边界；标签与产品分类 |
 
 ## 失败诊断
@@ -91,23 +91,24 @@ citation_ids: []
 | 条目 | 层级 | 状态 | 优先级 | 主要缺口 |
 | --- | --- | --- | --- | --- |
 | [诊断入口](../examples/index.md) | 核心 | 需深化 | P0 | 按症状筛选；最小验证实验 |
-| 柴与失水 | 核心 | 待建设 | P1 | 诊断条目 |
-| 韧与胶原未完成 | 核心 | 待建设 | P1 | 诊断条目 |
-| 树皮软或脱落 | 核心 | 待建设 | P1 | 诊断条目 |
-| 烟味弱或刺激 | 核心 | 待建设 | P1 | 诊断条目 |
-| 香肠出油与结构松散 | 核心 | 待建设 | P1 | 诊断条目 |
-| 熟度不均与过熟层 | 核心 | 待建设 | P1 | 诊断条目 |
+| [柴与失水](../examples/failure-diagnosis.md) | 核心 | 可用 | P1 | 加入实测失败案例 |
+| [韧与胶原未完成](../examples/failure-diagnosis.md) | 核心 | 可用 | P1 | 加入实测失败案例 |
+| [树皮软或脱落](../examples/failure-diagnosis.md) | 核心 | 可用 | P1 | 加入实测失败案例 |
+| [烟味弱或刺激](../examples/failure-diagnosis.md) | 核心 | 可用 | P1 | 加入实测失败案例 |
+| [香肠出油与结构松散](../examples/failure-diagnosis.md) | 核心 | 可用 | P1 | 加入实测失败案例 |
+| [熟度不均与过熟层](../examples/failure-diagnosis.md) | 核心 | 可用 | P1 | 加入实测失败案例 |
 
 ## 测量与实验
 
 | 条目 | 层级 | 状态 | 优先级 | 主要缺口 |
 | --- | --- | --- | --- | --- |
+| [从动作到物理化学推理链](../getting-started/action-reasoning.md) | 核心 | 可用 | P0 | 为更多切块加入动作级实测案例 |
 | [家庭测量工具](../getting-started/measurement-toolkit.md) | 核心 | 需深化 | P1 | 设备校准入口；带条件数值与失败诊断 |
 | [质量、尺寸与温度测量](../protocols/measurement.md) | 核心 | 需深化 | P0 | 不确定度；探针位置图 |
 | [带来源的数值事实注册表](../getting-started/numeric-facts.md) | 核心 | 需深化 | P0 | 正文数值同步校验 |
 | [感官评分](../protocols/sensory-scoring.md) | 核心 | 需深化 | P1 | 锚定量表；重复与盲测 |
 | [对照实验设计](../protocols/controlled-experiments.md) | 核心 | 需深化 | P1 | 样本量和配对实例；证据与失败诊断 |
-| 温度计校准与烤炉热区图 | 核心 | 待建设 | P1 | 完整协议 |
+| [温度计校准与烤炉热区图](../protocols/calibration-heat-map.md) | 核心 | 可用 | P1 | 加入示例原始曲线与热区图 |
 | [原始数据与可复现实验库](../experiments/index.md) | 核心 | 需深化 | P1 | 更多完成实验；结果图表 |
 
 ## 完整条目的最低标准

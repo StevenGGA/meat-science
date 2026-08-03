@@ -51,6 +51,28 @@
       }));
   }
 
+  function nodeDegrees(nodes, links) {
+    const degrees = new Map((nodes || []).map((node) => [String(node.id), 0]));
+    (links || []).forEach((link) => {
+      const source = endpointId(link.source);
+      const target = endpointId(link.target);
+      if (degrees.has(source)) degrees.set(source, degrees.get(source) + 1);
+      if (target !== source && degrees.has(target)) degrees.set(target, degrees.get(target) + 1);
+    });
+    return degrees;
+  }
+
+  function nodeVolume(node, degree) {
+    const connectionCount = Number.isFinite(Number(degree)) ? Math.max(0, Number(degree)) : 0;
+    const weight = Number.isFinite(Number(node?.weight)) ? Number(node.weight) : 1;
+    const hierarchyAdjustment = Math.max(0, Math.min(2, weight - 1)) * 0.08;
+    const radiusScale = Math.max(
+      1,
+      Math.min(2.65, 1 + Math.sqrt(connectionCount) * 0.38 + hierarchyAdjustment),
+    );
+    return radiusScale ** 3;
+  }
+
   function distanceBetween(position, target) {
     return Math.hypot(
       position.x - target.x,
@@ -105,7 +127,9 @@
     distanceBetween,
     endpointId,
     filterGraph,
+    nodeDegrees,
     nodeMatches,
+    nodeVolume,
     normalizeText,
     rotatePosition,
     translationMagnitude,

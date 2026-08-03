@@ -1,0 +1,350 @@
+schema_version: 1
+actions:
+  - id: classify-food-form
+    order: 1
+    title: 先判断肉的形态与风险类别
+    stage: 判断
+    do:
+      - 确认是完整整肌、绞肉、注射、机械嫩化、卷制、填馅还是禽肉。
+      - 阅读包装标签；不确定时按更高风险形态处理，并记录判断依据。
+    why: 同一物种因表面是否进入内部而具有不同的最冷点和安全底线；形态判断先于口感设计。
+    observe:
+      - 标签中的 mechanically tenderized 或 injected
+      - 刀孔、针孔、卷入内部的原表面和填馅
+      - 是否绞碎或混合多个原料批次
+    physics:
+      - 切碎、针刺和卷制改变污染位置，却不会让热自动更快到达最冷点。
+      - 几何形状和接触界面决定热传导距离，物种名称不能替代厚度与形态。
+    chemistry:
+      - 这一步主要是危害与结构分类；颜色或气味不是病原体灭活程度的化学指示剂。
+      - 后续蛋白变性和褐变可能改变外观，但不能反推安全完成。
+    failure_modes:
+      - 把机械嫩化牛排当完整整肌低温处理
+      - 把粉红或褐色当作安全检测
+    numeric_fact_ids: [intact-red-meat-minimum, ground-red-meat-minimum, poultry-minimum, mechanically-tenderized-beef-minimum]
+    pages: [safety/intact-ground-injected.md, safety/safe-temperatures.md]
+
+  - id: weigh-and-map-geometry
+    order: 2
+    title: 称重、量厚度并画出结构地图
+    stage: 准备
+    do:
+      - 记录原始质量、最大与最小厚度、带骨状态、脂肪盖和明显肌缝。
+      - 大块肉标出至少两个温度位置；整羊腿、整鸡和牛胸按不同区域分别命名。
+    why: 质量决定配方基准，厚度和形状决定热与盐需要走多远；同重量不代表同加热时间。
+    observe:
+      - 最厚与最薄处的毫米数
+      - 骨旁、脂肪缝、空腔和卷制缝隙
+      - flat 与 point 或羊腿不同肌群的边界
+    physics:
+      - 肉内部以非稳态传导为主，特征升温时间通常随传热距离增大而显著增长。
+      - 骨、脂肪、空气缝隙和不规则表面改变局部热流，单一中心点不能描述整个物体。
+    chemistry:
+      - 部位的胶原、肌原纤维蛋白和脂肪含量不同，导致相同温度历史产生不同质构。
+      - 称重本身不改变化学状态，却为盐、糖与成品率计算提供可复现的质量基准。
+    failure_modes:
+      - 只记录重量不记录厚度
+      - 探针插入脂肪缝或接触骨头
+      - 把多肌肉整块当成均匀材料
+    numeric_fact_ids: [pork-dry-air-100c-time-to-75c, pork-steam-100c-time-to-75c]
+    pages: [protocols/measurement.md, cuts/brisket.md, cuts/lamb-leg.md]
+
+  - id: calculate-seasoning-mass
+    order: 3
+    title: 把盐和功能性成分换算成质量
+    stage: 调味
+    do:
+      - 用原料肉质量乘目标质量百分比，称出盐的克数。
+      - 酱油、发酵酱料和注射液中的盐分单独计入总盐；记录盐水质量和腌后增重。
+    why: 勺数和“盖满表面”无法跨肉块复现；总盐必须把所有来源放在同一质量守恒账本中。
+    observe:
+      - 肉质量、每种配料质量和标签钠或盐含量
+      - 腌前与腌后质量变化
+      - 表面是否出现大量游离液体
+    physics:
+      - 盐的宏观迁移受扩散距离、温度、时间、纤维方向与组织屏障共同控制。
+      - 注射和绞碎缩短传质距离，但同时改变风险形态和浓度均匀性。
+    chemistry:
+      - 氯化钠改变离子强度、蛋白间相互作用、肌原纤维蛋白提取和持水行为。
+      - pH 与磷酸盐等成分会改变蛋白净电荷，因此同盐量在不同配方中不一定同效。
+    failure_modes:
+      - 把盐水浓度直接当成肉最终盐百分比
+      - 忘记酱料中的隐藏盐
+      - 把模型蛋白实验剂量当家庭最佳配方
+    numeric_fact_ids: [pork-sodium-diffusion-21c, chicken-salt-study-range]
+    pages: [ingredients/salt-brines-injection.md, science/water-salt-ph.md]
+
+  - id: control-treatment-temperature
+    order: 4
+    title: 腌制、解冻和等待时控制温度
+    stage: 准备
+    do:
+      - 腌制和缓慢解冻在冷藏条件下进行，记录开始与结束时间及产品温度。
+      - 解冻后擦去可测量的表面游离液体，分别记录解冻损失和后续蒸煮损失。
+    why: 时间既推动扩散和酶反应，也允许微生物增长；温度必须和时间成对记录。
+    observe:
+      - 冷藏空气温度与肉中心是否仍有冰晶
+      - 包装内滴水质量和表面温度
+      - 是否出现局部微波过热或边缘先熟
+    physics:
+      - 冰融化需要相变能，解冻前沿与表面到中心的热路径造成明显温度梯度。
+      - 冻结速率、冰晶位置和解冻速率会改变细胞外空间与滴水路径。
+    chemistry:
+      - 冻融可伴随蛋白变性、脂质和蛋白氧化；这些变化不等于单纯水分重新分布。
+      - 酶活性与反应速率受温度影响，室温加速并不只意味着更快入味。
+    failure_modes:
+      - 室温长时间解冻大块肉
+      - 把解冻损失和蒸煮损失混成一个数字
+      - 用外表变软判断中心完全解冻
+    numeric_fact_ids: [pork-freeze-thaw-loss-range, household-refrigeration-window, household-hot-weather-refrigeration-window]
+    pages: [science/freezing-thawing.md, safety/high-risk-processes.md]
+
+  - id: characterize-heat-source
+    order: 5
+    title: 预热并测出设备真正的热环境
+    stage: 设备
+    do:
+      - 在肉旁测空气温度，不只看控制面板；锅面、烤架和辐射热源按方法另测或做热区图。
+      - 空载预热后记录加载肉前后恢复曲线、热区、冷区和周期波动。
+    why: 设定温度不是肉接收的热通量；空气湿度、风速、接触和辐射会让同一设定产生完全不同的升温速度。
+    observe:
+      - 肉旁空气温度的范围而非单点
+      - 加载后温度下跌和恢复时间
+      - 表面哪一侧先干燥、冒泡或褐变
+    physics:
+      - 表面同时接受对流、接触传导和辐射，内部主要靠传导继续向最冷点输送能量。
+      - 高湿蒸汽在较冷表面冷凝会释放能量并削弱蒸发冷却，从而提高有效换热。
+    chemistry:
+      - 更高表面温度会加快褐变与热降解，但中心蛋白变化仍取决于自身温度历史。
+      - 燃烧状态改变烟气中的酚类、羰基和刺激性产物，颜色不能单独代表烟质。
+    failure_modes:
+      - 把烤箱旋钮温度当肉旁空气温度
+      - 不记录湿度和包裹导致的换热变化
+      - 用中心温度解释表面焦化
+    numeric_fact_ids: [household-smoker-air-range, pork-dry-air-100c-time-to-75c, pork-steam-100c-time-to-75c]
+    pages: [science/fire-smoke-pit-control.md, science/heat-and-proteins.md, protocols/calibration-heat-map.md]
+
+  - id: prepare-surface
+    order: 6
+    title: 根据目标管理表面水分
+    stage: 准备
+    do:
+      - 需要褐变或脆皮时，吸干表面游离水；需要黏附 rub 时，记录所用薄层黏结介质。
+      - 不要把“擦干”理解为抽走肉内部全部水分；称重验证表面处理带来的真实变化。
+    why: 表面水先消耗能量升温和蒸发；持续潮湿会压低表面温度并延迟褐变。
+    observe:
+      - 表面是否有可见水膜
+      - 何时从湿亮转为干燥并开始快速着色
+      - rub 是否结块、流失或形成均匀薄层
+    physics:
+      - 水分蒸发带走能量并产生蒸发冷却，表面干燥后同样热通量可使温度更快上升。
+      - 包裹或加盖提高局部湿度，降低蒸发同时也会软化已形成的脆壳。
+    chemistry:
+      - 褐变反应需要氨基化合物、还原糖与合适的温度水分条件；它不是水的沸腾本身。
+      - 过量糖在高热通量下可能先发生强烈热降解并产生苦味。
+    failure_modes:
+      - 湿表面直接追求快速深色
+      - 以为煎封能锁住内部肉汁
+      - 过早包裹导致树皮软化
+    numeric_fact_ids: []
+    pages: [science/browning-resting.md, ingredients/sugar-browning.md]
+
+  - id: place-and-check-probes
+    order: 7
+    title: 校验探针并找到最冷可食位置
+    stage: 设备
+    do:
+      - 烹调前做冰水单点检查并记录偏差；探针避开骨、脂肪缝和空腔。
+      - 薄肉从侧面插入使感温区位于几何中心；大块肉用第二位置交叉检查。
+    why: 数值只有在知道测量位置、探针偏差和响应速度时才有意义；错误位置会制造虚假的精确度。
+    observe:
+      - 冰水稳定读数与等待时间
+      - 两支探针或两个位置的差值
+      - 拔出再插入附近位置时读数是否突变
+    physics:
+      - 探针感温区对周围局部温度做时空平均，粗探针本身也会扰动局部热场。
+      - 骨、金属烤针和空气缝隙可形成不同导热路径，使读数偏离最冷肉组织。
+    chemistry:
+      - 温度计不直接测蛋白变性、胶原溶解或病原体数量，只提供这些过程所需的时间温度输入。
+      - 探针接触生肉后可能成为交叉污染载体，必须清洗消毒再用于熟食。
+    failure_modes:
+      - 只相信显示到 0.1°C 的分辨率
+      - 探针尖端停在脂肪缝
+      - 用一次校验推断整个量程都准确
+    numeric_fact_ids: [thermometer-ice-point-check, thermometer-typical-accuracy, handwashing-minimum]
+    pages: [protocols/measurement.md, safety/cross-contamination-thermometer-hygiene.md]
+
+  - id: control-temperature-history
+    order: 8
+    title: 加热时记录温度历史而非只追终点
+    stage: 加热
+    do:
+      - 同时记录肉旁环境温度和一个或多个内部温度，标记翻面、加盖、包裹和换区时刻。
+      - 用固定间隔或连续记录保存曲线；终点后保留原始数据，不只抄最终数字。
+    why: 蛋白变性、肌纤维收缩、胶原变化、蒸发和病原体灭活都依赖时间与温度历史。
+    observe:
+      - 升温斜率、平台期和不同位置温差
+      - 表面颜色、失重和探针阻力是否同步变化
+      - 离火前后温度是否继续上升
+    physics:
+      - 外部热通量先建立表面到中心的梯度；厚度越大，中心响应越滞后。
+      - 表面蒸发、蒸汽冷凝和包裹会改变边界条件，因此平台期不是单一化学反应造成。
+    chemistry:
+      - 肌球蛋白、肌动蛋白、肌浆蛋白和胶原在重叠温区内发生变性、聚集或收缩。
+      - 同一终温若停留时间、pH、盐和升温速率不同，结构与保水结果可能不同。
+    failure_modes:
+      - 把一个终温当作所有蛋白的开关
+      - 只记录设定温度不记录实际环境
+      - 看到平台期就断言胶原正在溶解
+    numeric_fact_ids: [pork-dsc-peak-low, pork-dsc-peak-middle, pork-dsc-peak-high, chicken-myosin-denaturation-start, chicken-actin-myofibril-shrinkage-range]
+    pages: [science/heat-and-proteins.md, science/connective-tissue.md]
+
+  - id: switch-cooking-state
+    order: 9
+    title: 用信号决定包裹、加盖或换热源
+    stage: 加热
+    do:
+      - 预先写下切换条件，例如表面已定型、累计失重、内部温差或剩余时间，而不是固定第几小时。
+      - 每次切换只改变一个主要边界条件，并记录时刻、温度和质量。
+    why: 包裹、加盖和换热源会同时改变蒸发、表面湿度、热通量和表面质构，是状态转换而非单纯加速。
+    observe:
+      - 树皮是否轻触不脱落
+      - 包裹前后升温斜率和环境湿度变化
+      - 成品失重、表面硬度与内部软化的权衡
+    physics:
+      - 降低蒸发会减少潜热带走的能量，常使中心升温加快，但也提高表面水活度与软化倾向。
+      - 从低温到高热会改变温度梯度；高热收尾主要作用在表面而非瞬间改变中心。
+    chemistry:
+      - 湿润边界抑制表面快速升温，褐变速率与烟气沉积随之变化。
+      - 胶原变化继续受内部时间温度历史控制，包裹本身不是化学嫩化剂。
+    failure_modes:
+      - 固定第三小时包裹而不看表面状态
+      - 同时换温度、包裹和配方导致无法归因
+      - 只追快速升温忽略树皮代价
+    numeric_fact_ids: [beef-sous-vide-shear-sequential, brisket-85c-hold-yield, brisket-90c-hold-yield]
+    pages: [methods/compound-strategies.md, methods/smoking.md, cuts/brisket.md]
+
+  - id: separate-safety-and-texture
+    order: 10
+    title: 分开判断安全完成与口感完成
+    stage: 加热
+    do:
+      - 先按肉的风险形态检查最冷可食位置是否达到适用安全底线。
+      - 再用温度历史、探针阻力、切块结构和目标口感判断是否需要继续加热。
+    why: 安全底线回答能否即食，口感终点回答蛋白、胶原、水分与表面是否达到目标；两者不能互相替代。
+    observe:
+      - 最冷位置的时间温度
+      - 高胶原部位的探针阻力和切片完整性
+      - 瘦部位的失重和汁液状态
+    physics:
+      - 最冷点由几何和边界条件决定，外表焦脆不能证明内部完成。
+      - 继续加热会让热向中心扩散，同时增加表面蒸发和内部温度历史。
+    chemistry:
+      - 病原体灭活、肌原纤维收缩和胶原溶解是不同动力学过程，没有共同的单一开关温度。
+      - 颜色受肌红蛋白状态、pH、气体和加热历史影响，不能作为安全测量。
+    failure_modes:
+      - 用粉红色判定未熟或用褐色判定安全
+      - 达到安全底线就假设牛胸胶原已经完成
+      - 为追软烂让瘦部位持续严重失水
+    numeric_fact_ids: [intact-red-meat-minimum, ground-red-meat-minimum, poultry-minimum, brisket-flat-collagen-solubility-75c, brisket-point-collagen-solubility-75c]
+    pages: [safety/safe-temperatures.md, science/myoglobin-color-doneness.md, science/connective-tissue.md]
+
+  - id: rest-and-measure-carryover
+    order: 11
+    title: 离火后测余热再决定何时切
+    stage: 收尾
+    do:
+      - 离火后保持探针位置，记录温度峰值、达到峰值时间和切片时温度。
+      - 记录静置环境、是否覆盖、静置前后质量和切下第一刀时的流出液体。
+    why: 静置是温度梯度继续重新分配的阶段，不是固定分钟数魔法；覆盖还会改变表面湿度。
+    observe:
+      - 中心是否继续升温及持续多久
+      - 表面是否因覆盖回潮
+      - 不同静置时长的切片汁液与总失重
+    physics:
+      - 表层较热区域继续向较冷中心传导，同时整块向环境散热，二者竞争决定余热曲线。
+      - 小薄切块热容量低且散热快，大块肉的内部梯度和余热持续更久。
+    chemistry:
+      - 离火后温度仍可能处于蛋白变化区间，但静置不会逆转已经发生的强烈变性与失水。
+      - 表面褐变产物不会因静置消失，覆盖冷凝却会改变脆度和香气释放。
+    failure_modes:
+      - 对所有厚度固定静置十分钟
+      - 紧密覆盖导致脆皮回软
+      - 不测余热却预先按固定温度提前离火
+    numeric_fact_ids: [intact-red-meat-minimum]
+    pages: [science/browning-resting.md, protocols/measurement.md]
+
+  - id: separate-muscles-and-slice
+    order: 12
+    title: 先分肌肉再逆纹切片
+    stage: 收尾
+    do:
+      - 沿天然肌缝分开纤维方向不同的区域，再逐块确认纹理并横切。
+      - 记录切片厚度；同一对照实验保持刀具、方向和厚度一致。
+    why: 咀嚼时需要切断的连续纤维长度会随切片角度和厚度改变，错误切法可掩盖烹调本身的效果。
+    observe:
+      - flat 与 point、羊腿各肌群的纹理转向
+      - 切面纤维呈长线还是短点
+      - 同一块肉顺纹与逆纹样片的咀嚼差异
+    physics:
+      - 横切缩短承受拉伸和剪切的有效纤维长度，改变牙齿需要完成的机械功。
+      - 切片厚度改变弯曲、压缩和冷却速度，因此感官比较必须固定。
+    chemistry:
+      - 切片不会改变已经形成的胶原交联或蛋白变性程度，只改变宏观破坏路径。
+      - 表面暴露后氧和挥发物交换加快，长时间摆放会改变颜色与香气。
+    failure_modes:
+      - 整羊腿只用一个切片方向
+      - 用切得极薄掩盖未完成的胶原
+      - 对照组切片厚度不同
+    numeric_fact_ids: []
+    pages: [science/muscle-and-tenderness.md, cuts/brisket.md, cuts/lamb-leg.md]
+
+  - id: cool-store-and-reheat
+    order: 13
+    title: 快速冷却、冷藏并受控再加热
+    stage: 保存
+    do:
+      - 大块熟肉分成更浅、更小的单元并使用浅容器；记录从热状态进入冷藏到达各温度节点的时间。
+      - 标记日期，按适用家庭或零售模型储存；再加热时检查多个最冷点。
+    why: 大块肉中心散热慢，表面进入冷藏不代表中心已冷却；再加热也会重新建立温度梯度。
+    observe:
+      - 容器深度、单份质量和中心降温曲线
+      - 冰箱加载后空气温度变化
+      - 再加热时中心与边缘温差
+    physics:
+      - 减小厚度、增加表面积和减少容器深度能缩短中心到冷源的传热距离。
+      - 紧密堆叠与大量热负荷会削弱对流并抬高冰箱局部温度。
+    chemistry:
+      - 冷却不会让已形成的氧化产物消失；反复加热可能继续推动脂质氧化和挥发物变化。
+      - 微生物风险由时间温度历史与卫生共同决定，气味正常不能证明安全。
+    failure_modes:
+      - 整锅或整块深容器直接冷藏不测中心
+      - 把两段零售冷却时限相加
+      - 反复只加热要吃的部分却污染整批
+    numeric_fact_ids: [household-refrigeration-window, household-leftovers-refrigerated-life, retail-cooling-first-stage, retail-cooling-total, leftovers-reheat-minimum]
+    pages: [safety/cooling-holding-reheating.md]
+
+  - id: diagnose-with-one-variable
+    order: 14
+    title: 用原始数据和单变量实验复盘
+    stage: 复盘
+    do:
+      - 保存原始质量、尺寸、配方、时间温度曲线、操作时刻、成品质量和感官评分。
+      - 针对失败写出至少三个可区分假设；下一轮只改变一个主要变量并设置对照。
+    why: “更嫩”可能来自盐、温度历史、切片或样品差异；不保留原始条件就无法知道哪一个动作有效。
+    observe:
+      - 失重发生在哪个阶段
+      - 韧是长纤维、胶原未完成还是肌原纤维过度收缩
+      - 失败是否只发生在某个区域或某次设备波动
+    physics:
+      - 温度曲线、质量守恒和几何测量能把热传递与水分迁移的假设变成可比较证据。
+      - 重复测量暴露设备波动和样品差异，单次漂亮成品不能估计变异。
+    chemistry:
+      - pH、盐、蛋白变性、胶原和氧化等机制需要不同观测量，不能用一个感官词证明。
+      - 机制推断必须与直接测量分开记录，避免把相关性写成化学因果。
+    failure_modes:
+      - 一次同时改盐、温度、时间和包裹
+      - 只拍成品不保存原始数字
+      - 把研究均值当作自己设备的预测保证
+    numeric_fact_ids: [beef-sous-vide-shear-45c-3h, beef-sous-vide-shear-65c-3h, lamb-knuckle-grill-liking, lamb-knuckle-roast-liking]
+    pages: [protocols/controlled-experiments.md, protocols/sensory-scoring.md, examples/index.md, examples/failure-diagnosis.md]

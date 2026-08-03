@@ -357,3 +357,66 @@
   source_type: government
   year: null
   used_for: 家庭填馅禽肉的即时烹饪、最低烤箱设定与馅料中心安全温度
+
+- id: pork-air-steam-2010
+  title: Apparent thermal diffusivity estimation for the heat transfer modelling of pork loin under air steam cooking treatments
+  authors_or_organization: Rinaldi Chiavaro and Massini
+  url: https://academic.oup.com/ijfst/article/45/9/1909/7865148
+  doi: 10.1111/j.1365-2621.2010.02360.x
+  source_type: research-article
+  year: 2010
+  used_for: 猪里脊在明确几何、干空气与蒸汽组合条件下的中心升温时间和传热模型
+
+- id: pork-sodium-diffusion-2007
+  title: Sodium diffusion in cured pork determined by 22Na radiology
+  authors_or_organization: Vestergaard Andersen and Adler-Nissen
+  url: https://orbit.dtu.dk/en/publications/sodium-diffusion-in-cured-pork-determined-by-22na-radiology/
+  doi: 10.1016/j.meatsci.2006.11.007
+  source_type: research-article
+  year: 2007
+  used_for: 规定圆柱样品与单向扩散条件下猪肉中钠的扩散系数量级
+
+- id: fsis-mechanically-tenderized-beef
+  title: Mechanically Tenderized Beef
+  authors_or_organization: USDA Food Safety and Inspection Service
+  url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/meat/mechanically-tenderized-beef
+  doi: null
+  source_type: government
+  year: null
+  used_for: 针刺或刀片嫩化牛肉的标签、内部污染风险、家庭测温和最低时间温度
+
+- id: fsis-ground-beef-safety
+  title: Ground Beef and Food Safety
+  authors_or_organization: USDA Food Safety and Inspection Service
+  url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/meat/ground-beef-and-food-safety
+  doi: null
+  source_type: government
+  year: null
+  used_for: 绞牛肉最低中心温度、手部卫生和交叉污染控制
+
+- id: fsis-ground-beef-color
+  title: Color of Cooked Ground Beef as It Relates to Doneness
+  authors_or_organization: USDA Food Safety and Inspection Service
+  url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/meat-fish/color-cooked-ground-beef-it-relates
+  doi: null
+  source_type: government
+  year: null
+  used_for: 说明熟绞牛肉内部颜色不能替代中心温度测量
+
+- id: beef-delayed-chilling-1978
+  title: Delayed Chilling of Beef A Review
+  authors_or_organization: Labropoulos and Kelly
+  url: https://pubmed.ncbi.nlm.nih.gov/30795159/
+  doi: 10.4315/0362-028X-41.6.483
+  source_type: research-article
+  year: 1978
+  used_for: 宰后 pH 下降、冷却速度、冷缩和牛肉嫩度之间的条件关系
+
+- id: pork-freeze-thaw-2014
+  title: Quality Evaluation of Pork with Various Freezing and Thawing Methods
+  authors_or_organization: Ku Jeong Park Kim and Kim
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4662221/
+  doi: 10.5851/kosfa.2014.34.5.597
+  source_type: research-article
+  year: 2014
+  used_for: 特定猪腹与猪腿样品的冷冻、解冻、滴水、蒸煮损失和含水量比较

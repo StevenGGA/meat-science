@@ -33,6 +33,26 @@ test("connections supports both string and mutated object endpoints", () => {
   );
 });
 
+test("nodeDegrees counts direct links with string and object endpoints", () => {
+  const degrees = atlas.nodeDegrees(DATA.nodes, [
+    ...DATA.links,
+    { id: "c", source: { id: "home" }, target: "smoking" },
+    { id: "ignored", source: "missing", target: "home" },
+  ]);
+  assert.deepEqual(Object.fromEntries(degrees), { home: 3, brisket: 2, smoking: 2 });
+});
+
+test("nodeVolume grows sublinearly with degree and has a visual ceiling", () => {
+  const leaf = atlas.nodeVolume({ weight: 1 }, 1);
+  const hub = atlas.nodeVolume({ weight: 1 }, 5);
+  const root = atlas.nodeVolume({ weight: 2.4 }, 21);
+  const extreme = atlas.nodeVolume({ weight: 99 }, 10000);
+  assert.ok(leaf < hub);
+  assert.ok(hub < root);
+  assert.equal(extreme, 2.65 ** 3);
+  assert.ok(atlas.nodeVolume({ weight: 1.4 }, 5) > hub);
+});
+
 test("camera rotation preserves distance from its target", () => {
   const target = { x: 2, y: -3, z: 4 };
   const position = { x: 2, y: -3, z: 104 };

@@ -61,6 +61,7 @@ nav:
   - 开始:
       - 阅读方法: getting-started/how-to-read.md
       - 七站学习路线: getting-started/bbq-mastery-path.md
+      - 从动作到理论: getting-started/action-reasoning.md
       - 测量工具: getting-started/measurement-toolkit.md
       - 数值事实索引: getting-started/numeric-facts.md
       - 百科覆盖与建设进度: getting-started/encyclopedia-coverage.md
@@ -116,19 +117,26 @@ nav:
       - 脂肪、风味与多汁感: science/fat-flavor-juiciness.md
       - 褐变与静置: science/browning-resting.md
       - 火、燃料、烟与烤炉控制: science/fire-smoke-pit-control.md
+      - 宰后僵直、冷缩与熟成: science/postmortem-aging.md
+      - 肌红蛋白、肉色与熟度误判: science/myoglobin-color-doneness.md
+      - 冷冻、解冻与滴水损失: science/freezing-thawing.md
       - 香肠科学: science/sausage-science.md
   - 实践与安全:
       - 问题与案例:
           - 问题索引: examples/index.md
+          - 六类失败机制诊断: examples/failure-diagnosis.md
           - 可复现实验: examples/common-experiments.md
       - 测量与实验:
           - 质量、尺寸与温度: protocols/measurement.md
+          - 温度计校准与烤炉热区图: protocols/calibration-heat-map.md
           - 感官评分: protocols/sensory-scoring.md
           - 对照实验设计: protocols/controlled-experiments.md
           - 实验索引: experiments/index.md
           - EXP-001 带盖与不带盖牛胸: experiments/EXP-001-covered-vs-uncovered-brisket/README.md
       - 安全边界:
           - 即食安全温度: safety/safe-temperatures.md
+          - 完整整肌、绞肉、注射与机械嫩化: safety/intact-ground-injected.md
+          - 交叉污染与温度计卫生: safety/cross-contamination-thermometer-hygiene.md
           - 保温、冷却、储存与再加热: safety/cooling-holding-reheating.md
           - 高风险处理: safety/high-risk-processes.md
   - 互动探索:

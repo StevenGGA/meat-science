@@ -22,6 +22,24 @@ def test_fact_ids_are_unique_and_ranges_are_ordered() -> None:
         canonical = fact["canonical"]
         if canonical["kind"] == "range":
             assert canonical["min"] <= canonical["max"], fact["id"]
+        for condition in fact.get("conditions", []):
+            quantity = condition["quantity"]
+            if quantity["kind"] == "range":
+                assert quantity["min"] <= quantity["max"], fact["id"]
+
+
+def test_numeric_registry_has_depth_and_source_locators() -> None:
+    facts = load_numeric_facts(ROOT)["facts"]
+    assert len(facts) >= 40
+    assert sum(bool(fact.get("conditions")) for fact in facts) >= 20
+    assert all(fact["source_locator"].strip() for fact in facts)
+    species = {
+        item
+        for fact in facts
+        if isinstance(fact["species"], list)
+        for item in fact["species"]
+    }
+    assert {"beef", "pork", "lamb", "chicken"} <= species
 
 
 def test_fact_pages_and_citations_exist() -> None:

@@ -269,3 +269,47 @@ USDA Food Safety and Inspection Service。用于家庭鸡肉冷藏与解冻、�
 
 USDA Food Safety and Inspection Service。用于家庭填馅禽肉的即时烹饪、最低烤箱设定与馅料中心安全温度；不替代产品包装说明或专业危害控制。
 [USDA FSIS 页面](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/poultry/stuffing-and-food-safety)
+
+## 传热、传质、宰后变化、冻融与风险形态
+
+<a id="pork-air-steam-2010"></a>
+### 猪里脊干空气与蒸汽组合传热
+
+Rinaldi、Chiavaro、Massini，2010，DOI: 10.1111/j.1365-2621.2010.02360.x。使用 30×30×60 mm 猪背最长肌样品，在 100、110、120、140°C 的强制对流或蒸汽组合烤箱中加热到中心 75°C，建立表观热扩散模型。时间结果只适用于该几何、风速、湿度、初温和设备。
+[Oxford Academic 全文](https://academic.oup.com/ijfst/article/45/9/1909/7865148)
+
+<a id="pork-sodium-diffusion-2007"></a>
+### 22Na 示踪的猪肉钠扩散
+
+Vestergaard、Andersen、Adler-Nissen，2007，DOI: 10.1016/j.meatsci.2006.11.007。在规定圆柱几何、单端扩散和 21°C 条件下得到 5–7×10⁻¹⁰ m²/s 的钠扩散系数量级，并报告不同动物样品间变异；不能直接当作任意家庭腌肉时间公式。
+[DTU Research Database](https://orbit.dtu.dk/en/publications/sodium-diffusion-in-cured-pork-determined-by-22na-radiology/)
+
+<a id="fsis-mechanically-tenderized-beef"></a>
+### FSIS Mechanically Tenderized Beef
+
+USDA Food Safety and Inspection Service。用于针刺或刀片嫩化牛肉的标签识别、表面细菌可能进入内部的风险模型，以及家庭 62.8°C、静置 3 分钟的最低时间温度。
+[USDA FSIS 页面](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/meat/mechanically-tenderized-beef)
+
+<a id="fsis-ground-beef-safety"></a>
+### FSIS Ground Beef and Food Safety
+
+USDA Food Safety and Inspection Service。用于绞牛肉 71.1°C 家庭最低中心温度、处理生肉后的 20 秒洗手和交叉污染控制。
+[USDA FSIS 页面](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/meat/ground-beef-and-food-safety)
+
+<a id="fsis-ground-beef-color"></a>
+### 熟绞牛肉颜色与熟度
+
+USDA Food Safety and Inspection Service。说明熟绞牛肉达到安全温度后仍可能粉红、未达到安全温度前也可能褐变，因此内部颜色不能替代中心温度测量。
+[USDA FSIS 页面](https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/meat-fish/color-cooked-ground-beef-it-relates)
+
+<a id="beef-delayed-chilling-1978"></a>
+### Delayed Chilling of Beef 综述
+
+Labropoulos、Kelly，1978，DOI: 10.4315/0362-028X-41.6.483。用于说明宰后 pH 下降、冷却速度、冷缩、冷藏处理与牛肉嫩度的条件关系；这篇早期综述不提供家庭熟成或延迟冷藏操作建议。
+[PubMed 摘要](https://pubmed.ncbi.nlm.nih.gov/30795159/)
+
+<a id="pork-freeze-thaw-2014"></a>
+### 猪肉冷冻与解冻方法比较
+
+Ku、Jeong、Park、Kim、Kim，2014，DOI: 10.5851/kosfa.2014.34.5.597。比较约 500 g、厚 50–70 mm 猪腹与猪腿样品的两种冷冻和四种解冻方法，并测量滴水、蒸煮损失、保水和含水量；结果不能脱离部位、设备和样品几何外推。
+[PMC 全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4662221/)

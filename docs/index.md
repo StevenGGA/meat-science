@@ -14,7 +14,7 @@ hide: [toc]
   <h1>别背菜谱。<br>理解肉。</h1>
   <p class="ms-hero__lead">从部位结构到火候、调料与安全边界，把一次烹饪拆成可以观察、测量和复现的系统。</p>
   <div class="ms-hero__actions">
-    <a class="ms-button ms-button--primary" href="getting-started/bbq-mastery-path/">开始七站学习路线 <span aria-hidden="true">→</span></a>
+    <a class="ms-button ms-button--primary" href="getting-started/action-reasoning/">从动作开始理解 <span aria-hidden="true">→</span></a>
     <a class="ms-button" href="explore/knowledge-map/">探索知识图</a>
   </div>
   <p class="ms-hero__scope"><span>核心物种</span> 牛 · 猪 · 羊 · 鸡 <i aria-hidden="true"></i> <span>核心方法</span> 机制 · 数值 · 实验</p>
@@ -37,9 +37,9 @@ hide: [toc]
     <span><strong>解决失败</strong><small>从柴、韧、出水等现象反推原因</small></span>
     <span class="ms-entry__arrow" aria-hidden="true">↗</span>
   </a>
-  <a class="ms-entry" href="getting-started/bbq-mastery-path/">
+  <a class="ms-entry" href="getting-started/action-reasoning/">
     <span class="ms-entry__number">03</span>
-    <span><strong>系统学习</strong><small>沿七站路线建立完整知识框架</small></span>
+    <span><strong>系统学习</strong><small>从怎么做到物理化学逐层深入</small></span>
     <span class="ms-entry__arrow" aria-hidden="true">↗</span>
   </a>
 </nav>
@@ -56,6 +56,8 @@ hide: [toc]
 </div>
 
 ## 一次烹饪的逻辑
+
+<p class="ms-section-intro">下面五步是极简视图；完整的 14 个动作、观察信号、数值和失败边界见<a href="getting-started/action-reasoning/">从动作到理论</a>。</p>
 
 <ol class="ms-pipeline">
   <li><strong>识别</strong><span>结构、尺寸、骨与脂肪</span></li>

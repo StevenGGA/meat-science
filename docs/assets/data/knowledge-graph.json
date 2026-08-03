@@ -71,6 +71,41 @@
       ]
     },
     {
+      "id": "action-reasoning",
+      "title": "从动作到理论：完整烹饪推理链",
+      "category": "root",
+      "url": "../../getting-started/action-reasoning/",
+      "summary": "按实际操作顺序解释每个动作怎么做、为什么、看什么信号，以及背后的物理、化学、数值和失败边界。",
+      "keywords": [
+        "动作推理",
+        "物理",
+        "化学",
+        "操作顺序"
+      ],
+      "weight": 2.3,
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "citation_ids": [
+        "fsis-safe-temperature",
+        "fsis-mechanically-tenderized-beef",
+        "pork-air-steam-2010",
+        "pork-sodium-diffusion-2007",
+        "chicken-salt-dose-2013",
+        "pork-freeze-thaw-2014",
+        "fsis-leftovers",
+        "fsis-smoking",
+        "fsis-food-thermometers",
+        "fsis-ground-beef-safety",
+        "pork-protein-dsc-2006",
+        "heat-chicken-proteins-2021",
+        "sous-vide-beef-2018",
+        "brisket-endpoint-hold-2025",
+        "fda-food-code-2022",
+        "lamb-leg-cooking-2023"
+      ]
+    },
+    {
       "id": "beef-map",
       "title": "牛肉完整部位地图",
       "category": "species",
@@ -502,7 +537,8 @@
       "citation_ids": [
         "salt-myofibrillar-2021",
         "salt-transport-2022",
-        "bicarbonate-2022"
+        "bicarbonate-2022",
+        "pork-sodium-diffusion-2007"
       ]
     },
     {
@@ -525,7 +561,8 @@
         "heat-chicken-proteins-2021",
         "connective-whc-2022",
         "chicken-sous-vide-2023",
-        "pork-protein-dsc-2006"
+        "pork-protein-dsc-2006",
+        "pork-air-steam-2010"
       ]
     },
     {
@@ -611,6 +648,70 @@
         "salt-myofibrillar-2021",
         "fsis-smoking",
         "fsis-safe-temperature",
+        "fsis-leftovers"
+      ]
+    },
+    {
+      "id": "postmortem-aging",
+      "title": "宰后僵直、冷缩与熟成",
+      "category": "science",
+      "url": "../../science/postmortem-aging/",
+      "summary": "从 ATP 耗竭、肌动球蛋白结合、pH 下降、冷却速度和内源酶解释宰后肉为何先僵硬再逐步嫩化。",
+      "keywords": [
+        "僵直",
+        "冷缩",
+        "熟成",
+        "pH"
+      ],
+      "weight": 1.15,
+      "x": -25.412,
+      "y": 146.2,
+      "z": 66.976,
+      "citation_ids": [
+        "beef-delayed-chilling-1978",
+        "sarcomere-shear-2013"
+      ]
+    },
+    {
+      "id": "myoglobin-color-doneness",
+      "title": "肌红蛋白、肉色与熟度误判",
+      "category": "science",
+      "url": "../../science/myoglobin-color-doneness/",
+      "summary": "解释氧合、氧化、pH 和加热怎样改变肉色，并明确颜色为何不能替代最冷点温度与时间测量。",
+      "keywords": [
+        "肌红蛋白",
+        "肉色",
+        "熟度",
+        "氧化"
+      ],
+      "weight": 1.15,
+      "x": -48.0,
+      "y": 188.365,
+      "z": 24.812,
+      "citation_ids": [
+        "fsis-ground-beef-color",
+        "fsis-ground-beef-safety",
+        "fsis-safe-temperature"
+      ]
+    },
+    {
+      "id": "freezing-thawing",
+      "title": "冷冻、解冻与滴水损失",
+      "category": "science",
+      "url": "../../science/freezing-thawing/",
+      "summary": "从冰晶形成、相变、温度梯度、水分迁移和蛋白氧化解释冻结与解冻为何会改变滴水、质构和加热表现。",
+      "keywords": [
+        "冷冻",
+        "解冻",
+        "冰晶",
+        "滴水"
+      ],
+      "weight": 1.15,
+      "x": -37.082,
+      "y": 153.353,
+      "z": 13.141,
+      "citation_ids": [
+        "pork-freeze-thaw-2014",
         "fsis-leftovers"
       ]
     },
@@ -976,6 +1077,49 @@
       ]
     },
     {
+      "id": "intact-ground-injected",
+      "title": "完整整肌、绞肉、注射与机械嫩化",
+      "category": "safety",
+      "url": "../../safety/intact-ground-injected/",
+      "summary": "按表面是否进入内部区分肉的风险形态，并把每种形态连接到正确的探针位置和家庭安全底线。",
+      "keywords": [
+        "完整整肌",
+        "绞肉",
+        "注射",
+        "机械嫩化"
+      ],
+      "weight": 1.2,
+      "x": 75.306,
+      "y": -230.894,
+      "z": -22.012,
+      "citation_ids": [
+        "fsis-safe-temperature",
+        "fsis-mechanically-tenderized-beef",
+        "fsis-ground-beef-safety"
+      ]
+    },
+    {
+      "id": "cross-contamination-thermometer-hygiene",
+      "title": "交叉污染与温度计卫生",
+      "category": "safety",
+      "url": "../../safety/cross-contamination-thermometer-hygiene/",
+      "summary": "把手、砧板、夹子、探针、包装滴水和熟食接触面视为一条污染路径，并给出可执行的分区与清洁检查。",
+      "keywords": [
+        "交叉污染",
+        "探针",
+        "洗手",
+        "生熟分区"
+      ],
+      "weight": 1.2,
+      "x": 73.424,
+      "y": -216.212,
+      "z": 2.082,
+      "citation_ids": [
+        "fsis-ground-beef-safety",
+        "fsis-food-thermometers"
+      ]
+    },
+    {
       "id": "measurement-toolkit",
       "title": "家庭测量工具",
       "category": "protocol",
@@ -1056,6 +1200,26 @@
       "citation_ids": []
     },
     {
+      "id": "calibration-heat-map",
+      "title": "温度计校准与烤炉热区图",
+      "category": "protocol",
+      "url": "../../protocols/calibration-heat-map/",
+      "summary": "用原始读数、位置网格和时间曲线检查探针偏差、响应与烤炉空间波动，而不是只相信设备设定值。",
+      "keywords": [
+        "温度计校准",
+        "冰水",
+        "热区图",
+        "原始曲线"
+      ],
+      "weight": 1.0,
+      "x": -110.835,
+      "y": -163.459,
+      "z": 62.882,
+      "citation_ids": [
+        "fsis-food-thermometers"
+      ]
+    },
+    {
       "id": "common-experiments",
       "title": "十二个可复现实验",
       "category": "experiment",
@@ -1118,6 +1282,32 @@
       "citation_ids": []
     },
     {
+      "id": "failure-diagnosis",
+      "title": "六类常见失败的机制诊断",
+      "category": "diagnosis",
+      "url": "../../examples/failure-diagnosis/",
+      "summary": "从症状出发区分互斥原因，用温度、质量、几何和感官信号设计最小验证实验。",
+      "keywords": [
+        "失水",
+        "胶原",
+        "树皮",
+        "烟味",
+        "出油",
+        "过熟层"
+      ],
+      "weight": 1.1,
+      "x": -248.729,
+      "y": -47.071,
+      "z": 68.729,
+      "citation_ids": [
+        "heat-chicken-proteins-2021",
+        "connective-whc-2022",
+        "smoke-aroma-2020",
+        "searing-beef-2020",
+        "fsis-safe-temperature"
+      ]
+    },
+    {
       "id": "numeric-facts",
       "title": "数值事实索引",
       "category": "resource",
@@ -1135,17 +1325,78 @@
       "z": 167.824,
       "citation_ids": [
         "fsis-safe-temperature",
+        "fsis-mechanically-tenderized-beef",
         "fsis-leftovers",
         "fda-food-code-2022",
+        "fsis-ground-beef-safety",
         "fsis-smoking",
         "fsis-food-thermometers",
         "pork-protein-dsc-2006",
+        "heat-chicken-proteins-2021",
+        "chicken-sous-vide-2023",
+        "sous-vide-beef-2018",
+        "pork-sodium-diffusion-2007",
         "chicken-salt-dose-2013",
-        "brisket-endpoint-hold-2025"
+        "pork-air-steam-2010",
+        "pork-freeze-thaw-2014",
+        "brisket-endpoint-hold-2025",
+        "lamb-leg-cooking-2023"
       ]
     }
   ],
   "links": [
+    {
+      "id": "route-includes-action-reasoning",
+      "source": "bbq-mastery-path",
+      "target": "action-reasoning",
+      "relation": "guides",
+      "relation_label": "指导实践",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "七站学习路线以动作推理链作为贯穿主线。",
+      "note": "来源页面显式链接该条目。",
+      "source_url": "../../getting-started/bbq-mastery-path/",
+      "citation_ids": []
+    },
+    {
+      "id": "route-includes-postmortem",
+      "source": "bbq-mastery-path",
+      "target": "postmortem-aging",
+      "relation": "includes_topic",
+      "relation_label": "学习路线包含",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "第一站中的宰后结构变化主题。",
+      "note": "来源页面显式链接该条目。",
+      "source_url": "../../getting-started/bbq-mastery-path/",
+      "citation_ids": []
+    },
+    {
+      "id": "route-includes-myoglobin",
+      "source": "bbq-mastery-path",
+      "target": "myoglobin-color-doneness",
+      "relation": "includes_topic",
+      "relation_label": "学习路线包含",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "第一站中的颜色与熟度误判主题。",
+      "note": "来源页面显式链接该条目。",
+      "source_url": "../../getting-started/bbq-mastery-path/",
+      "citation_ids": []
+    },
+    {
+      "id": "route-includes-freezing",
+      "source": "bbq-mastery-path",
+      "target": "freezing-thawing",
+      "relation": "includes_topic",
+      "relation_label": "学习路线包含",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "第一站中的冷冻解冻主题。",
+      "note": "来源页面显式链接该条目。",
+      "source_url": "../../getting-started/bbq-mastery-path/",
+      "citation_ids": []
+    },
     {
       "id": "route-includes-beef-map",
       "source": "bbq-mastery-path",
@@ -1417,6 +1668,170 @@
       "scope": "毕业项目所需的实验设计协议。",
       "note": "来源页面显式链接该条目。",
       "source_url": "../../getting-started/bbq-mastery-path/",
+      "citation_ids": []
+    },
+    {
+      "id": "action-guides-measurement",
+      "source": "action-reasoning",
+      "target": "measurement-protocol",
+      "relation": "guides",
+      "relation_label": "指导实践",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "动作链要求先测质量、几何、温度与原始曲线。",
+      "note": "测量是动作推理的可复现基础。",
+      "source_url": "../../getting-started/action-reasoning/",
+      "citation_ids": []
+    },
+    {
+      "id": "action-guides-heat",
+      "source": "action-reasoning",
+      "target": "heat-and-proteins",
+      "relation": "guides",
+      "relation_label": "指导实践",
+      "claim_class": "mechanism",
+      "claim_label": "机制关系",
+      "scope": "动作链把温度历史连接到蛋白变化与水分迁移。",
+      "note": "数值锚点保留样品与不可外推边界。",
+      "source_url": "../../getting-started/action-reasoning/",
+      "citation_ids": [
+        "heat-chicken-proteins-2021",
+        "pork-air-steam-2010"
+      ]
+    },
+    {
+      "id": "action-guides-water-salt",
+      "source": "action-reasoning",
+      "target": "water-salt-ph",
+      "relation": "guides",
+      "relation_label": "指导实践",
+      "claim_class": "mechanism",
+      "claim_label": "机制关系",
+      "scope": "动作链把称量、盐扩散、离子强度和 pH 放入同一配方账本。",
+      "note": "不把盐水浓度写成组织最终盐度。",
+      "source_url": "../../getting-started/action-reasoning/",
+      "citation_ids": [
+        "pork-sodium-diffusion-2007"
+      ]
+    },
+    {
+      "id": "action-guides-failure-diagnosis",
+      "source": "action-reasoning",
+      "target": "failure-diagnosis",
+      "relation": "guides",
+      "relation_label": "指导实践",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "动作链以失败模式和单变量证伪完成复盘。",
+      "note": "现象必须对应多个可区分假设。",
+      "source_url": "../../getting-started/action-reasoning/",
+      "citation_ids": []
+    },
+    {
+      "id": "postmortem-modifies-muscle-tenderness",
+      "source": "postmortem-aging",
+      "target": "muscle-and-tenderness",
+      "relation": "modifies",
+      "relation_label": "影响机制",
+      "claim_class": "mechanism",
+      "claim_label": "机制关系",
+      "scope": "ATP 耗竭、冷却与宰后收缩影响肌肉结构和嫩度。",
+      "note": "不提供家庭延迟冷却操作建议。",
+      "source_url": "../../science/postmortem-aging/",
+      "citation_ids": [
+        "beef-delayed-chilling-1978",
+        "sarcomere-shear-2013"
+      ]
+    },
+    {
+      "id": "myoglobin-requires-temperature-boundary",
+      "source": "myoglobin-color-doneness",
+      "target": "safe-temperatures",
+      "relation": "requires_boundary",
+      "relation_label": "需要安全边界",
+      "claim_class": "safety",
+      "claim_label": "安全规则",
+      "scope": "熟肉颜色不能替代最冷可食位置的时间温度测量。",
+      "note": "粉红与褐色都不是安全放行测试。",
+      "source_url": "../../science/myoglobin-color-doneness/",
+      "citation_ids": [
+        "fsis-ground-beef-color",
+        "fsis-safe-temperature"
+      ]
+    },
+    {
+      "id": "freezing-modifies-water-state",
+      "source": "freezing-thawing",
+      "target": "water-salt-ph",
+      "relation": "modifies",
+      "relation_label": "影响机制",
+      "claim_class": "mechanism",
+      "claim_label": "机制关系",
+      "scope": "冻结、解冻、冰晶和蛋白状态共同改变滴水与后续保水。",
+      "note": "特定猪肉研究不外推为所有肉种的最佳解冻法。",
+      "source_url": "../../science/freezing-thawing/",
+      "citation_ids": [
+        "pork-freeze-thaw-2014"
+      ]
+    },
+    {
+      "id": "intact-ground-indexes-safe-temperatures",
+      "source": "intact-ground-injected",
+      "target": "safe-temperatures",
+      "relation": "indexes",
+      "relation_label": "索引条目",
+      "claim_class": "safety",
+      "claim_label": "安全规则",
+      "scope": "依表面是否进入内部选择家庭安全底线。",
+      "note": "标签和产品构型优先于外观猜测。",
+      "source_url": "../../safety/intact-ground-injected/",
+      "citation_ids": [
+        "fsis-safe-temperature",
+        "fsis-mechanically-tenderized-beef"
+      ]
+    },
+    {
+      "id": "hygiene-guides-measurement",
+      "source": "cross-contamination-thermometer-hygiene",
+      "target": "measurement-protocol",
+      "relation": "guides",
+      "relation_label": "指导实践",
+      "claim_class": "safety",
+      "claim_label": "安全规则",
+      "scope": "探针既是测量工具也是可能的接触转移路径。",
+      "note": "校验准确度不能替代探针清洁消毒。",
+      "source_url": "../../safety/cross-contamination-thermometer-hygiene/",
+      "citation_ids": [
+        "fsis-food-thermometers",
+        "fsis-ground-beef-safety"
+      ]
+    },
+    {
+      "id": "calibration-guides-measurement",
+      "source": "calibration-heat-map",
+      "target": "measurement-protocol",
+      "relation": "guides",
+      "relation_label": "指导实践",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "冰水偏差、响应速度与烤炉空间时间波动的测量协议。",
+      "note": "原始时间序列必须保留以便重算派生指标。",
+      "source_url": "../../protocols/calibration-heat-map/",
+      "citation_ids": [
+        "fsis-food-thermometers"
+      ]
+    },
+    {
+      "id": "failure-guides-common-experiments",
+      "source": "failure-diagnosis",
+      "target": "common-experiments",
+      "relation": "guides",
+      "relation_label": "指导实践",
+      "claim_class": "practice",
+      "claim_label": "实践近似",
+      "scope": "从六类症状进入可区分假设与最小对照实验。",
+      "note": "不把单一症状锁定为单一机制。",
+      "source_url": "../../examples/failure-diagnosis/",
       "citation_ids": []
     },
     {

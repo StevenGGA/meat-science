@@ -26,6 +26,7 @@ jobs:
       - run: python scripts/calculate_metrics.py docs/experiments/EXP-001-covered-vs-uncovered-brisket/results.csv --check
       - run: python scripts/build_experiment_index.py --check
       - run: python scripts/build_fact_index.py --check
+      - run: python scripts/build_action_index.py --check
       - run: python scripts/build_coverage_index.py --check
       - run: python scripts/build_knowledge_graph.py --check
       - run: python scripts/build_atlas_page.py --check

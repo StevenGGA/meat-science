@@ -49,7 +49,7 @@ def test_nodes_are_unique_published_canonical_pages() -> None:
     category_ids = [category["id"] for category in data["categories"]]
     node_ids = [node["id"] for node in data["nodes"]]
     assert len(category_ids) == len(set(category_ids))
-    assert len(node_ids) == len(set(node_ids)) == 51
+    assert len(node_ids) == len(set(node_ids)) == 59
     assert {"fish-seafood", "turkey-duck-btw"}.isdisjoint(node_ids)
     for node in data["nodes"]:
         assert node["category"] in category_ids
@@ -85,7 +85,7 @@ def test_renderer_json_has_directory_urls_and_stable_coordinates() -> None:
     first = build_knowledge_graph(ROOT)
     second = build_knowledge_graph(ROOT)
     assert first == second
-    assert len(first["nodes"]) == 51
+    assert len(first["nodes"]) == 59
     for node in first["nodes"]:
         assert node["url"].startswith("../../") and node["url"].endswith("/")
         assert ".md" not in node["url"]

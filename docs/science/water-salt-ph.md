@@ -5,7 +5,7 @@ title: 水、盐与 pH
 type: science
 status: published
 summary: 从蛋白质电荷、离子强度和组织空间理解保水，而不是把腌制简化为单向渗透。
-citation_ids: [salt-myofibrillar-2021, salt-transport-2022, bicarbonate-2022]
+citation_ids: [salt-myofibrillar-2021, salt-transport-2022, bicarbonate-2022, pork-sodium-diffusion-2007]
 ---
 
 # 水、盐与 pH
@@ -23,6 +23,31 @@ citation_ids: [salt-myofibrillar-2021, salt-transport-2022, bicarbonate-2022]
 ## 为什么重要
 
 同样 10 g 盐，用在 500 g 肉和 2 kg 肉上不是同一处理。湿盐水的浓度也不能直接当作肉最终盐百分比，因为吸收量未知。
+
+## 先会算：把所有盐放进同一个质量账本
+
+```text
+目标盐质量 (g) = 原料肉质量 (g) × 目标盐质量百分比 ÷ 100
+腌后增重 (%) = (腌后沥干质量 - 腌前质量) ÷ 腌前质量 × 100
+熟制成品率 (%) = 静置后成品质量 ÷ 原料质量 × 100
+```
+
+例：1000 g 肉按原料质量的 1.0% 加盐，盐质量是 10 g。若还加入含盐酱料，不能仍额外加入完整 10 g 后宣称“总盐 1.0%”；应按产品标签把隐藏盐或钠换算并明确计算假设。
+
+## 物理底层：扩散为什么让厚度变得关键
+
+在理想扩散模型中，扩散距离与时间不是线性关系；要走更深的距离，所需时间通常增长得更快。Vestergaard 等人用规定圆柱几何和单端扩散的 22Na 示踪实验，在 21°C 得到约 **5–7×10⁻¹⁰ m²/s** 的钠扩散系数量级。
+
+这个数字可以帮助理解“小时级处理主要改变有限深度”，但不能直接计算家庭腌肉完成时间。真实肉块的纤维方向、筋膜、脂肪、个体差异、温度和表面浓度都改变迁移；该研究还观察到不同动物来源带来的变异。
+
+注射、绞碎和按摩会缩短传质距离或改变界面，却也改变原料形态与安全前提。不能只拿“更快入味”评价动作。
+
+## 化学底层：盐、pH 与水不是三条独立旋钮
+
+- 氯化钠提高离子强度，改变肌原纤维蛋白之间的静电作用、溶解/提取、膨胀与加热凝胶。
+- pH 改变蛋白净电荷；接近净电荷较低的区域时，蛋白间排斥减弱，结构空间和持水可能改变。
+- 碳酸氢钠提高 pH，同时会改变颜色、表面褐变与味道；不能把保水提升视为没有代价。
+- 加热引发的蛋白变性与收缩会重新分配水，因此腌前增重不等于熟后仍保留同样水量。
 
 ## 关键数值与适用范围
 
@@ -66,10 +91,12 @@ citation_ids: [salt-myofibrillar-2021, salt-transport-2022, bicarbonate-2022]
 
 干腌优先按肉质量称盐。比较湿腌时记录盐水总质量和腌后增重，不要只记录“泡了一夜”。
 
+动作、观测信号和失败边界见[从动作到理论](../getting-started/action-reasoning.md)；研究数值的完整实验条件见[数值事实索引](../getting-started/numeric-facts.md)。
+
 ## 建议实验
 
 将等厚鸡胸分为 0%、0.8% 和 1.2% 盐三组，保持加热终点一致，比较腌后增重、静置后成品率、咸度和多汁感。
 
 ## 参考
 
-参见 [盐与肌原纤维蛋白](../references.md#salt-myofibrillar-2021)、[盐迁移](../references.md#salt-transport-2022)和[碳酸氢钠研究](../references.md#bicarbonate-2022)。
+参见 [盐与肌原纤维蛋白](../references.md#salt-myofibrillar-2021)、[盐迁移](../references.md#salt-transport-2022)、[钠的一维扩散研究](../references.md#pork-sodium-diffusion-2007)和[碳酸氢钠研究](../references.md#bicarbonate-2022)。

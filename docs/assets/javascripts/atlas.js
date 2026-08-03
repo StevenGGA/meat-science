@@ -96,6 +96,7 @@
     const cleanups = [];
     let graph = null;
     let graphData = null;
+    let nodeDegrees = new Map();
     let visibleData = { nodes: [], links: [] };
     let categories = new Map();
     let selectedId = "";
@@ -364,7 +365,7 @@
         .backgroundColor("rgba(0,0,0,0)")
         .showNavInfo(false)
         .nodeId("id")
-        .nodeVal((node) => node.weight || 1)
+        .nodeVal((node) => core.nodeVolume(node, nodeDegrees.get(node.id)))
         .nodeResolution(coarsePointer.matches ? 6 : 10)
         .nodeOpacity(0.92)
         .nodeColor((node) => {
@@ -376,7 +377,8 @@
         .nodeLabel((node) => {
           const tooltip = document.createElement("div");
           tooltip.className = "atlas-tooltip";
-          tooltip.textContent = node.title;
+          const degree = nodeDegrees.get(node.id) || 0;
+          tooltip.textContent = `${node.title} · ${degree} 条直接关系`;
           return tooltip;
         })
         .linkColor((link) => {
@@ -451,7 +453,12 @@
       });
       setView("3d");
       renderDetail(selectedId, false);
-      window.setTimeout(() => graph.zoomToFit(reducedMotion.matches ? 0 : 500, 74), 180);
+      if (coarsePointer.matches) {
+        cameraTarget = { x: 0, y: 0, z: 0 };
+        graph.cameraPosition({ x: 0, y: 0, z: 520 }, cameraTarget, 0);
+      } else {
+        window.setTimeout(() => graph.zoomToFit(reducedMotion.matches ? 0 : 500, 74), 180);
+      }
 
       resizeObserver = new ResizeObserver(() => {
         if (!graph || !stage.clientWidth || !stage.clientHeight) return;
@@ -495,6 +502,7 @@
       const response = await fetch(root.dataset.graphUrl, { credentials: "same-origin" });
       if (!response.ok) throw new Error(`知识图数据加载失败：HTTP ${response.status}`);
       graphData = await response.json();
+      nodeDegrees = core.nodeDegrees(graphData.nodes, graphData.links);
       categories = categoryMap(graphData.categories);
       rootId = graphData.nodes.find((node) => node.category === "root")?.id || graphData.nodes[0]?.id || "";
       selectedId = rootId;

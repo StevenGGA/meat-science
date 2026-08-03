@@ -61,23 +61,23 @@ domains:
         title: 宰后僵直、冷缩与熟成
         tier: core
         priority: p1
-        status: planned
-        page: null
-        gaps: [完整条目]
+        status: usable
+        page: science/postmortem-aging.md
+        gaps: [加入现代熟成条件研究和供应链差异]
       - id: myoglobin-color
         title: 肌红蛋白、肉色与熟度误判
         tier: core
         priority: p1
-        status: planned
-        page: null
-        gaps: [完整条目]
+        status: usable
+        page: science/myoglobin-color-doneness.md
+        gaps: [加入受控 pH 和包装气氛颜色数据]
       - id: freezing-thawing
         title: 冷冻、解冻与滴水损失
         tier: core
         priority: p1
-        status: planned
-        page: null
-        gaps: [完整条目]
+        status: usable
+        page: science/freezing-thawing.md
+        gaps: [加入牛羊鸡冻融对照和家庭冷藏解冻曲线]
       - id: oxidation-warmed-over
         title: 脂质氧化与隔夜肉异味
         tier: core
@@ -259,9 +259,9 @@ domains:
         title: 完整整肌、绞肉、注射与机械嫩化
         tier: core
         priority: p1
-        status: planned
-        page: null
-        gaps: [完整条目]
+        status: usable
+        page: safety/intact-ground-injected.md
+        gaps: [补充更多产品标签实例]
       - id: cooling-holding-reheating
         title: 保温、冷却、储存与再加热
         tier: core
@@ -273,9 +273,9 @@ domains:
         title: 交叉污染与温度计卫生
         tier: core
         priority: p1
-        status: planned
-        page: null
-        gaps: [完整条目]
+        status: usable
+        page: safety/cross-contamination-thermometer-hygiene.md
+        gaps: [加入厨房动线照片或示意图]
       - id: curing-salts
         title: 亚硝酸盐腌制盐与烟
         tier: core
@@ -298,48 +298,55 @@ domains:
         title: 柴与失水
         tier: core
         priority: p1
-        status: planned
-        page: null
-        gaps: [诊断条目]
+        status: usable
+        page: examples/failure-diagnosis.md
+        gaps: [加入实测失败案例]
       - id: tough-meat
         title: 韧与胶原未完成
         tier: core
         priority: p1
-        status: planned
-        page: null
-        gaps: [诊断条目]
+        status: usable
+        page: examples/failure-diagnosis.md
+        gaps: [加入实测失败案例]
       - id: soft-bark
         title: 树皮软或脱落
         tier: core
         priority: p1
-        status: planned
-        page: null
-        gaps: [诊断条目]
+        status: usable
+        page: examples/failure-diagnosis.md
+        gaps: [加入实测失败案例]
       - id: weak-smoke
         title: 烟味弱或刺激
         tier: core
         priority: p1
-        status: planned
-        page: null
-        gaps: [诊断条目]
+        status: usable
+        page: examples/failure-diagnosis.md
+        gaps: [加入实测失败案例]
       - id: sausage-fat-out
         title: 香肠出油与结构松散
         tier: core
         priority: p1
-        status: planned
-        page: null
-        gaps: [诊断条目]
+        status: usable
+        page: examples/failure-diagnosis.md
+        gaps: [加入实测失败案例]
       - id: uneven-doneness
         title: 熟度不均与过熟层
         tier: core
         priority: p1
-        status: planned
-        page: null
-        gaps: [诊断条目]
+        status: usable
+        page: examples/failure-diagnosis.md
+        gaps: [加入实测失败案例]
 
   - id: measurement-experiments
     title: 测量与实验
     entries:
+      - id: action-reasoning
+        title: 从动作到物理化学推理链
+        tier: core
+        priority: p0
+        status: usable
+        page: getting-started/action-reasoning.md
+        gaps: [为更多切块加入动作级实测案例]
       - id: measurement-toolkit
         title: 家庭测量工具
         tier: core
@@ -379,9 +386,9 @@ domains:
         title: 温度计校准与烤炉热区图
         tier: core
         priority: p1
-        status: planned
-        page: null
-        gaps: [完整协议]
+        status: usable
+        page: protocols/calibration-heat-map.md
+        gaps: [加入示例原始曲线与热区图]
       - id: experiment-library
         title: 原始数据与可复现实验库
         tier: core

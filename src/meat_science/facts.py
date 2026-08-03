@@ -54,9 +54,16 @@ def _format_canonical(fact: dict[str, Any]) -> str:
         else:
             rendered = f"{_format_number(canonical['value'])} {unit}"
     else:
-        rendered = (
-            f"{_format_number(canonical['min'])}–{_format_number(canonical['max'])} {unit}"
-        )
+        if unit == "s":
+            rendered = (
+                f"{_format_seconds(canonical['min'])}–"
+                f"{_format_seconds(canonical['max'])}"
+            )
+        else:
+            rendered = (
+                f"{_format_number(canonical['min'])}–"
+                f"{_format_number(canonical['max'])} {unit}"
+            )
     if fact.get("approximate", False):
         rendered = f"约 {rendered}"
     duration_seconds = fact.get("duration_seconds")
@@ -64,6 +71,33 @@ def _format_canonical(fact: dict[str, Any]) -> str:
         return rendered
     duration = _format_seconds(duration_seconds)
     return f"{rendered}；{fact['duration_label']} {duration}"
+
+
+def _format_quantity(quantity: dict[str, Any]) -> str:
+    unit = quantity["unit"]
+    if quantity["kind"] == "scalar":
+        if unit == "s":
+            return _format_seconds(quantity["value"])
+        return f"{_format_number(quantity['value'])} {unit}"
+    if unit == "s":
+        return (
+            f"{_format_seconds(quantity['min'])}–"
+            f"{_format_seconds(quantity['max'])}"
+        )
+    return (
+        f"{_format_number(quantity['min'])}–"
+        f"{_format_number(quantity['max'])} {unit}"
+    )
+
+
+def _format_conditions(fact: dict[str, Any]) -> str:
+    conditions = fact.get("conditions", [])
+    if not conditions:
+        return "—"
+    return "；".join(
+        f"{condition['label']} {_format_quantity(condition['quantity'])}"
+        for condition in conditions
+    )
 
 
 def _format_species(species: str | list[str]) -> str:
@@ -115,16 +149,25 @@ def render_numeric_facts(root: Path) -> str:
             [
                 f"## {TYPE_LABELS[fact_type]}",
                 "",
-                "| 事实 | 物种 / 形态 | 规范数值 | 条件与边界 |",
-                "| --- | --- | --- | --- |",
+                "| 事实 | 物种 / 形态 | 规范数值 | 对应条件 | 条件与边界 |",
+                "| --- | --- | --- | --- | --- |",
             ]
         )
         for fact in selected:
             title = f"[{fact['title']}](../{fact['page']})"
             source = f"[来源](../references.md#{fact['source_citation_id']})"
             species_and_form = f"{_format_species(fact['species'])} / `{fact['food_form']}`"
-            boundary = f"{fact['context']} **不可外推：**{fact['non_extrapolation']} {source}"
-            cells = [title, species_and_form, _format_canonical(fact), boundary]
+            boundary = (
+                f"{fact['context']} **定位：**{fact['source_locator']} "
+                f"**不可外推：**{fact['non_extrapolation']} {source}"
+            )
+            cells = [
+                title,
+                species_and_form,
+                _format_canonical(fact),
+                _format_conditions(fact),
+                boundary,
+            ]
             lines.append("| " + " | ".join(_escape_cell(cell) for cell in cells) + " |")
         lines.append("")
     lines.extend(

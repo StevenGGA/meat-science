@@ -19,7 +19,7 @@ hide: [toc]
   data-library-url="../../assets/vendor/3d-force-graph/1.80.0/3d-force-graph.min.js">
   <div class="atlas-intro">
     <p>拖动空白区域旋转，滚轮或捏合缩放，拖动节点重新布置；选中节点后查看有类型、有来源的直接关系。</p>
-    <span class="atlas-count" aria-live="polite">51 个节点 · 54 条关系</span>
+    <span class="atlas-count" aria-live="polite">59 个节点 · 69 条关系</span>
   </div>
 
   <div class="atlas-controls atlas-js-only" aria-label="知识图筛选">
@@ -81,6 +81,7 @@ hide: [toc]
       <h3>决策系统</h3>
       <ul>
         <li><a class="atlas-directory-link" href="../../getting-started/bbq-mastery-path/" data-node="bbq-mastery-path">BBQ 理论大师学习路径</a></li>
+        <li><a class="atlas-directory-link" href="../../getting-started/action-reasoning/" data-node="action-reasoning">从动作到理论：完整烹饪推理链</a></li>
       </ul>
     </section>
     <section class="atlas-directory-group" data-directory-category="species">
@@ -113,10 +114,13 @@ hide: [toc]
     <section class="atlas-directory-group" data-directory-category="science">
       <h3>肉类科学</h3>
       <ul>
+        <li><a class="atlas-directory-link" href="../../science/freezing-thawing/" data-node="freezing-thawing">冷冻、解冻与滴水损失</a></li>
         <li><a class="atlas-directory-link" href="../../science/heat-and-proteins/" data-node="heat-and-proteins">加热与蛋白质</a></li>
+        <li><a class="atlas-directory-link" href="../../science/postmortem-aging/" data-node="postmortem-aging">宰后僵直、冷缩与熟成</a></li>
         <li><a class="atlas-directory-link" href="../../science/water-salt-ph/" data-node="water-salt-ph">水、盐与 pH</a></li>
         <li><a class="atlas-directory-link" href="../../science/fire-smoke-pit-control/" data-node="fire-smoke-pit-control">火、燃料、烟与烤炉控制</a></li>
         <li><a class="atlas-directory-link" href="../../science/connective-tissue/" data-node="connective-tissue">结缔组织、胶原与明胶</a></li>
+        <li><a class="atlas-directory-link" href="../../science/myoglobin-color-doneness/" data-node="myoglobin-color-doneness">肌红蛋白、肉色与熟度误判</a></li>
         <li><a class="atlas-directory-link" href="../../science/muscle-and-tenderness/" data-node="muscle-and-tenderness">肌肉结构与嫩度</a></li>
         <li><a class="atlas-directory-link" href="../../science/fat-flavor-juiciness/" data-node="fat-flavor-juiciness">脂肪、风味与多汁感</a></li>
         <li><a class="atlas-directory-link" href="../../science/browning-resting/" data-node="browning-and-resting">褐变与静置</a></li>
@@ -150,7 +154,9 @@ hide: [toc]
     <section class="atlas-directory-group" data-directory-category="safety">
       <h3>安全边界</h3>
       <ul>
+        <li><a class="atlas-directory-link" href="../../safety/cross-contamination-thermometer-hygiene/" data-node="cross-contamination-thermometer-hygiene">交叉污染与温度计卫生</a></li>
         <li><a class="atlas-directory-link" href="../../safety/cooling-holding-reheating/" data-node="cooling-holding-reheating">保温、冷却、储存与再加热</a></li>
+        <li><a class="atlas-directory-link" href="../../safety/intact-ground-injected/" data-node="intact-ground-injected">完整整肌、绞肉、注射与机械嫩化</a></li>
         <li><a class="atlas-directory-link" href="../../safety/safe-temperatures/" data-node="safe-temperatures">家庭即食肉类的安全温度</a></li>
         <li><a class="atlas-directory-link" href="../../safety/high-risk-processes/" data-node="high-risk-processes">高风险处理边界</a></li>
       </ul>
@@ -161,6 +167,7 @@ hide: [toc]
         <li><a class="atlas-directory-link" href="../../getting-started/measurement-toolkit/" data-node="measurement-toolkit">家庭测量工具</a></li>
         <li><a class="atlas-directory-link" href="../../protocols/controlled-experiments/" data-node="controlled-experiment-protocol">对照实验设计</a></li>
         <li><a class="atlas-directory-link" href="../../protocols/sensory-scoring/" data-node="sensory-scoring">感官评分协议</a></li>
+        <li><a class="atlas-directory-link" href="../../protocols/calibration-heat-map/" data-node="calibration-heat-map">温度计校准与烤炉热区图</a></li>
         <li><a class="atlas-directory-link" href="../../protocols/measurement/" data-node="measurement-protocol">质量、尺寸与温度测量</a></li>
       </ul>
     </section>
@@ -174,6 +181,7 @@ hide: [toc]
     <section class="atlas-directory-group" data-directory-category="diagnosis">
       <h3>失败诊断</h3>
       <ul>
+        <li><a class="atlas-directory-link" href="../../examples/failure-diagnosis/" data-node="failure-diagnosis">六类常见失败的机制诊断</a></li>
         <li><a class="atlas-directory-link" href="../../examples/" data-node="example-index">常见问题与例子</a></li>
       </ul>
     </section>
@@ -191,6 +199,10 @@ hide: [toc]
       <p class="atlas-detail-summary">从肌肉材料、部位地图、火与烟、调料化学、复合工艺、安全和实验诊断逐级建立完整 BBQ 理论。</p>
       <h3 class="atlas-detail-relations-heading">直接关系</h3>
       <ul class="atlas-related-list">
+        <li class="atlas-relation-card"><a class="atlas-relation-target" href="../../getting-started/action-reasoning/"><span class="atlas-relation-label">指导实践</span><span class="atlas-claim-label">实践近似</span><strong>从动作到理论：完整烹饪推理链</strong><span class="atlas-relation-scope">七站学习路线以动作推理链作为贯穿主线。</span></a><a class="atlas-relation-source" href="../../getting-started/bbq-mastery-path/">查看关系来源 →</a></li>
+        <li class="atlas-relation-card"><a class="atlas-relation-target" href="../../science/postmortem-aging/"><span class="atlas-relation-label">学习路线包含</span><span class="atlas-claim-label">实践近似</span><strong>宰后僵直、冷缩与熟成</strong><span class="atlas-relation-scope">第一站中的宰后结构变化主题。</span></a><a class="atlas-relation-source" href="../../getting-started/bbq-mastery-path/">查看关系来源 →</a></li>
+        <li class="atlas-relation-card"><a class="atlas-relation-target" href="../../science/myoglobin-color-doneness/"><span class="atlas-relation-label">学习路线包含</span><span class="atlas-claim-label">实践近似</span><strong>肌红蛋白、肉色与熟度误判</strong><span class="atlas-relation-scope">第一站中的颜色与熟度误判主题。</span></a><a class="atlas-relation-source" href="../../getting-started/bbq-mastery-path/">查看关系来源 →</a></li>
+        <li class="atlas-relation-card"><a class="atlas-relation-target" href="../../science/freezing-thawing/"><span class="atlas-relation-label">学习路线包含</span><span class="atlas-claim-label">实践近似</span><strong>冷冻、解冻与滴水损失</strong><span class="atlas-relation-scope">第一站中的冷冻解冻主题。</span></a><a class="atlas-relation-source" href="../../getting-started/bbq-mastery-path/">查看关系来源 →</a></li>
         <li class="atlas-relation-card"><a class="atlas-relation-target" href="../../cuts/beef-map/"><span class="atlas-relation-label">学习路线包含</span><span class="atlas-claim-label">实践近似</span><strong>牛肉完整部位地图</strong><span class="atlas-relation-scope">七站学习路线的物种入口。</span></a><a class="atlas-relation-source" href="../../getting-started/bbq-mastery-path/">查看关系来源 →</a></li>
         <li class="atlas-relation-card"><a class="atlas-relation-target" href="../../cuts/pork-map/"><span class="atlas-relation-label">学习路线包含</span><span class="atlas-claim-label">实践近似</span><strong>猪肉完整部位地图</strong><span class="atlas-relation-scope">七站学习路线的物种入口。</span></a><a class="atlas-relation-source" href="../../getting-started/bbq-mastery-path/">查看关系来源 →</a></li>
         <li class="atlas-relation-card"><a class="atlas-relation-target" href="../../cuts/lamb-map/"><span class="atlas-relation-label">学习路线包含</span><span class="atlas-claim-label">实践近似</span><strong>羊肉完整部位地图</strong><span class="atlas-relation-scope">七站学习路线的物种入口。</span></a><a class="atlas-relation-source" href="../../getting-started/bbq-mastery-path/">查看关系来源 →</a></li>
@@ -224,7 +236,7 @@ hide: [toc]
 
 ## 如何阅读这张图
 
-- 节点大小只表示导航层级，不表示证据强弱或推荐程度。
+- 节点越大表示全图中的直接关系越多；条目层级只作小幅修正，不表示证据强弱或推荐程度。
 - 连线详情会标出关系类型；安全、研究、机制和实践不能互相替代。
 - 火鸡和鸭仍是未来 BTW 补充；鱼和海鲜不属于当前图谱范围。
 - 想按顺序学习而不是自由探索，请走[七站学习路线](../getting-started/bbq-mastery-path.md)。

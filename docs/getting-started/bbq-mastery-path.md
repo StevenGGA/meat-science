@@ -13,6 +13,8 @@ hide: [toc]
 
 “理论大师”不是能背出一张时间—温度表，而是看到陌生切块、陌生烤炉或失败成品时，能从结构与过程推导原因，明确哪些是事实、哪些是近似，并设计下一次可验证的改进。
 
+在进入七站前，先把[从动作到理论](action-reasoning.md)作为主线：每到一站，都回到“怎么做 → 为什么 → 观察什么 → 数值条件 → 物理 → 化学 → 如何证伪”。这条主线负责操作顺序，七站负责逐层补足知识。
+
 <div class="mastery-shell" data-mastery-root>
   <section class="mastery-progress" data-mastery-panel hidden aria-labelledby="mastery-progress-title">
     <div class="mastery-progress__copy">
@@ -52,10 +54,10 @@ hide: [toc]
           </div>
           <button class="mastery-card__toggle" type="button" data-mastery-toggle hidden aria-pressed="false">标记掌握</button>
         </header>
-        <p class="mastery-card__lesson">先学<a href="../../science/muscle-and-tenderness/">肌肉纤维与嫩度</a>、<a href="../../science/connective-tissue/">结缔组织与胶原</a>、<a href="../../science/water-salt-ph/">水盐 pH</a>、<a href="../../science/heat-and-proteins/">加热与蛋白质</a>、<a href="../../science/fat-flavor-juiciness/">脂肪与多汁感</a>以及<a href="../../science/browning-resting/">褐变与静置</a>。</p>
+        <p class="mastery-card__lesson">先学<a href="../../science/muscle-and-tenderness/">肌肉纤维与嫩度</a>、<a href="../../science/connective-tissue/">结缔组织与胶原</a>、<a href="../../science/water-salt-ph/">水盐 pH</a>、<a href="../../science/heat-and-proteins/">加热与蛋白质</a>、<a href="../../science/postmortem-aging/">宰后僵直与熟成</a>、<a href="../../science/myoglobin-color-doneness/">肉色误判</a>、<a href="../../science/freezing-thawing/">冷冻解冻</a>、<a href="../../science/fat-flavor-juiciness/">脂肪与多汁感</a>以及<a href="../../science/browning-resting/">褐变与静置</a>。</p>
         <div class="mastery-card__goal">
           <strong>完成标准</strong>
-          <p>能够解释为什么“高胶原需要时间”和“长时间又会失水”可以同时成立；能够区分嫩度、多汁感、成品率、风味和安全。</p>
+          <p>能够解释为什么“高胶原需要时间”和“长时间又会失水”可以同时成立；能够区分嫩度、多汁感、成品率、风味和安全，并说明颜色为何不能证明熟度。</p>
         </div>
       </article>
     </li>
@@ -160,7 +162,7 @@ hide: [toc]
           </div>
           <button class="mastery-card__toggle" type="button" data-mastery-toggle hidden aria-pressed="false">标记掌握</button>
         </header>
-        <p class="mastery-card__lesson">使用<a href="../../protocols/measurement/">测量协议</a>、<a href="../../protocols/sensory-scoring/">感官评分</a>和<a href="../../protocols/controlled-experiments/">对照实验设计</a>。每次只改变一个主要变量，保留原始质量、厚度、温度曲线和失败照片。</p>
+        <p class="mastery-card__lesson">使用<a href="../../protocols/measurement/">测量协议</a>、<a href="../../protocols/calibration-heat-map/">温度计校准与热区图</a>、<a href="../../protocols/sensory-scoring/">感官评分</a>、<a href="../../protocols/controlled-experiments/">对照实验设计</a>和<a href="../../examples/failure-diagnosis/">失败机制诊断</a>。每次只改变一个主要变量，保留原始质量、厚度、温度曲线和失败照片。</p>
         <div class="mastery-card__goal">
           <strong>完成标准</strong>
           <p>遇到“柴、韧、无烟味、树皮软、香肠出油”时，能提出至少三个互斥假设，并设计最小实验区分它们。</p>
@@ -174,13 +176,14 @@ hide: [toc]
 
 ## 七站阅读索引
 
-- 第一站：[肌肉纤维与嫩度](../science/muscle-and-tenderness.md)、[结缔组织与胶原](../science/connective-tissue.md)、[水盐 pH](../science/water-salt-ph.md)、[加热与蛋白质](../science/heat-and-proteins.md)、[脂肪与多汁感](../science/fat-flavor-juiciness.md)、[褐变与静置](../science/browning-resting.md)
+- 主线：[从动作到理论](action-reasoning.md)
+- 第一站：[肌肉纤维与嫩度](../science/muscle-and-tenderness.md)、[结缔组织与胶原](../science/connective-tissue.md)、[水盐 pH](../science/water-salt-ph.md)、[加热与蛋白质](../science/heat-and-proteins.md)、[宰后僵直、冷缩与熟成](../science/postmortem-aging.md)、[肌红蛋白、肉色与熟度误判](../science/myoglobin-color-doneness.md)、[冷冻、解冻与滴水损失](../science/freezing-thawing.md)、[脂肪与多汁感](../science/fat-flavor-juiciness.md)、[褐变与静置](../science/browning-resting.md)
 - 第二站：[牛肉完整部位地图](../cuts/beef-map.md)、[猪肉完整部位地图](../cuts/pork-map.md)、[羊肉完整部位地图](../cuts/lamb-map.md)、[鸡肉完整部位地图](../cuts/chicken-map.md)
 - 第三站：[火、燃料、烟与烤炉控制](../science/fire-smoke-pit-control.md)、[干热](../methods/dry-heat.md)、[湿热与压力](../methods/moist-heat.md)、[烟熏](../methods/smoking.md)、[低温慢煮](../methods/sous-vide.md)
 - 第四站：[调料作用矩阵](../ingredients/index.md)
 - 第五站：[复合烹饪策略](../methods/compound-strategies.md)
 - 第六站：[香肠科学](../science/sausage-science.md)、[腌制盐与烟](../ingredients/curing-salts-and-smoke.md)、[高风险处理](../safety/high-risk-processes.md)
-- 第七站：[测量协议](../protocols/measurement.md)、[感官评分](../protocols/sensory-scoring.md)、[对照实验设计](../protocols/controlled-experiments.md)
+- 第七站：[测量协议](../protocols/measurement.md)、[温度计校准与烤炉热区图](../protocols/calibration-heat-map.md)、[感官评分](../protocols/sensory-scoring.md)、[对照实验设计](../protocols/controlled-experiments.md)、[失败机制诊断](../examples/failure-diagnosis.md)
 
 ## 毕业项目 {#mastery-graduation}
 

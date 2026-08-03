@@ -19,6 +19,11 @@ nodes:
     page: getting-started/bbq-mastery-path.md
     keywords: [BBQ, 决策系统, 学习路线, 七站]
     weight: 2.0
+  - id: action-reasoning
+    category: root
+    page: getting-started/action-reasoning.md
+    keywords: [动作推理, 物理, 化学, 操作顺序]
+    weight: 2.3
 
   - id: beef-map
     category: species
@@ -147,6 +152,21 @@ nodes:
     page: science/sausage-science.md
     keywords: [香肠, 蛋白提取, 脂肪, 肠衣]
     weight: 1.15
+  - id: postmortem-aging
+    category: science
+    page: science/postmortem-aging.md
+    keywords: [僵直, 冷缩, 熟成, pH]
+    weight: 1.15
+  - id: myoglobin-color-doneness
+    category: science
+    page: science/myoglobin-color-doneness.md
+    keywords: [肌红蛋白, 肉色, 熟度, 氧化]
+    weight: 1.15
+  - id: freezing-thawing
+    category: science
+    page: science/freezing-thawing.md
+    keywords: [冷冻, 解冻, 冰晶, 滴水]
+    weight: 1.15
 
   - id: dry-heat-methods
     category: method
@@ -235,6 +255,16 @@ nodes:
     page: safety/high-risk-processes.md
     keywords: [高风险, 腌制, 真空, 发酵]
     weight: 1.2
+  - id: intact-ground-injected
+    category: safety
+    page: safety/intact-ground-injected.md
+    keywords: [完整整肌, 绞肉, 注射, 机械嫩化]
+    weight: 1.2
+  - id: cross-contamination-thermometer-hygiene
+    category: safety
+    page: safety/cross-contamination-thermometer-hygiene.md
+    keywords: [交叉污染, 探针, 洗手, 生熟分区]
+    weight: 1.2
 
   - id: measurement-toolkit
     category: protocol
@@ -256,6 +286,11 @@ nodes:
     page: protocols/controlled-experiments.md
     keywords: [对照实验, 变量, 重复, 假设]
     weight: 1.0
+  - id: calibration-heat-map
+    category: protocol
+    page: protocols/calibration-heat-map.md
+    keywords: [温度计校准, 冰水, 热区图, 原始曲线]
+    weight: 1.0
 
   - id: common-experiments
     category: experiment
@@ -273,6 +308,11 @@ nodes:
     page: examples/index.md
     keywords: [失败诊断, 柴, 韧, 树皮]
     weight: 1.0
+  - id: failure-diagnosis
+    category: diagnosis
+    page: examples/failure-diagnosis.md
+    keywords: [失水, 胶原, 树皮, 烟味, 出油, 过熟层]
+    weight: 1.1
 
   - id: numeric-facts
     category: resource
@@ -281,6 +321,42 @@ nodes:
     weight: 1.0
 
 links:
+  - id: route-includes-action-reasoning
+    source: bbq-mastery-path
+    target: action-reasoning
+    relation: guides
+    claim_class: practice
+    source_page: getting-started/bbq-mastery-path.md
+    scope: 七站学习路线以动作推理链作为贯穿主线。
+    note: 来源页面显式链接该条目。
+    citation_ids: []
+  - id: route-includes-postmortem
+    source: bbq-mastery-path
+    target: postmortem-aging
+    relation: includes_topic
+    claim_class: practice
+    source_page: getting-started/bbq-mastery-path.md
+    scope: 第一站中的宰后结构变化主题。
+    note: 来源页面显式链接该条目。
+    citation_ids: []
+  - id: route-includes-myoglobin
+    source: bbq-mastery-path
+    target: myoglobin-color-doneness
+    relation: includes_topic
+    claim_class: practice
+    source_page: getting-started/bbq-mastery-path.md
+    scope: 第一站中的颜色与熟度误判主题。
+    note: 来源页面显式链接该条目。
+    citation_ids: []
+  - id: route-includes-freezing
+    source: bbq-mastery-path
+    target: freezing-thawing
+    relation: includes_topic
+    claim_class: practice
+    source_page: getting-started/bbq-mastery-path.md
+    scope: 第一站中的冷冻解冻主题。
+    note: 来源页面显式链接该条目。
+    citation_ids: []
   - id: route-includes-beef-map
     source: bbq-mastery-path
     target: beef-map
@@ -469,6 +545,107 @@ links:
     source_page: getting-started/bbq-mastery-path.md
     scope: 毕业项目所需的实验设计协议。
     note: 来源页面显式链接该条目。
+    citation_ids: []
+
+  - id: action-guides-measurement
+    source: action-reasoning
+    target: measurement-protocol
+    relation: guides
+    claim_class: practice
+    source_page: getting-started/action-reasoning.md
+    scope: 动作链要求先测质量、几何、温度与原始曲线。
+    note: 测量是动作推理的可复现基础。
+    citation_ids: []
+  - id: action-guides-heat
+    source: action-reasoning
+    target: heat-and-proteins
+    relation: guides
+    claim_class: mechanism
+    source_page: getting-started/action-reasoning.md
+    scope: 动作链把温度历史连接到蛋白变化与水分迁移。
+    note: 数值锚点保留样品与不可外推边界。
+    citation_ids: [heat-chicken-proteins-2021, pork-air-steam-2010]
+  - id: action-guides-water-salt
+    source: action-reasoning
+    target: water-salt-ph
+    relation: guides
+    claim_class: mechanism
+    source_page: getting-started/action-reasoning.md
+    scope: 动作链把称量、盐扩散、离子强度和 pH 放入同一配方账本。
+    note: 不把盐水浓度写成组织最终盐度。
+    citation_ids: [pork-sodium-diffusion-2007]
+  - id: action-guides-failure-diagnosis
+    source: action-reasoning
+    target: failure-diagnosis
+    relation: guides
+    claim_class: practice
+    source_page: getting-started/action-reasoning.md
+    scope: 动作链以失败模式和单变量证伪完成复盘。
+    note: 现象必须对应多个可区分假设。
+    citation_ids: []
+
+  - id: postmortem-modifies-muscle-tenderness
+    source: postmortem-aging
+    target: muscle-and-tenderness
+    relation: modifies
+    claim_class: mechanism
+    source_page: science/postmortem-aging.md
+    scope: ATP 耗竭、冷却与宰后收缩影响肌肉结构和嫩度。
+    note: 不提供家庭延迟冷却操作建议。
+    citation_ids: [beef-delayed-chilling-1978, sarcomere-shear-2013]
+  - id: myoglobin-requires-temperature-boundary
+    source: myoglobin-color-doneness
+    target: safe-temperatures
+    relation: requires_boundary
+    claim_class: safety
+    source_page: science/myoglobin-color-doneness.md
+    scope: 熟肉颜色不能替代最冷可食位置的时间温度测量。
+    note: 粉红与褐色都不是安全放行测试。
+    citation_ids: [fsis-ground-beef-color, fsis-safe-temperature]
+  - id: freezing-modifies-water-state
+    source: freezing-thawing
+    target: water-salt-ph
+    relation: modifies
+    claim_class: mechanism
+    source_page: science/freezing-thawing.md
+    scope: 冻结、解冻、冰晶和蛋白状态共同改变滴水与后续保水。
+    note: 特定猪肉研究不外推为所有肉种的最佳解冻法。
+    citation_ids: [pork-freeze-thaw-2014]
+  - id: intact-ground-indexes-safe-temperatures
+    source: intact-ground-injected
+    target: safe-temperatures
+    relation: indexes
+    claim_class: safety
+    source_page: safety/intact-ground-injected.md
+    scope: 依表面是否进入内部选择家庭安全底线。
+    note: 标签和产品构型优先于外观猜测。
+    citation_ids: [fsis-safe-temperature, fsis-mechanically-tenderized-beef]
+  - id: hygiene-guides-measurement
+    source: cross-contamination-thermometer-hygiene
+    target: measurement-protocol
+    relation: guides
+    claim_class: safety
+    source_page: safety/cross-contamination-thermometer-hygiene.md
+    scope: 探针既是测量工具也是可能的接触转移路径。
+    note: 校验准确度不能替代探针清洁消毒。
+    citation_ids: [fsis-food-thermometers, fsis-ground-beef-safety]
+  - id: calibration-guides-measurement
+    source: calibration-heat-map
+    target: measurement-protocol
+    relation: guides
+    claim_class: practice
+    source_page: protocols/calibration-heat-map.md
+    scope: 冰水偏差、响应速度与烤炉空间时间波动的测量协议。
+    note: 原始时间序列必须保留以便重算派生指标。
+    citation_ids: [fsis-food-thermometers]
+  - id: failure-guides-common-experiments
+    source: failure-diagnosis
+    target: common-experiments
+    relation: guides
+    claim_class: practice
+    source_page: examples/failure-diagnosis.md
+    scope: 从六类症状进入可区分假设与最小对照实验。
+    note: 不把单一症状锁定为单一机制。
     citation_ids: []
 
   - id: beef-map-indexes-brisket
